@@ -1,0 +1,28 @@
+{
+  "date": "2026-11-29 (KST)",
+  "status": "illustrative figures; arithmetic only; not a measurement",
+  "source": "lean-ai.md v0.3.0, section 5, When review is the bottleneck",
+  "formula": "speedup = 1 / (r + (1 - r) / s); ceiling = 1 / r",
+  "inputs": {
+    "minutes per item by hand": 100,
+    "production speedup s": 10,
+    "drafts per day": 30,
+    "reviews per day": 10,
+    "days": 5
+  },
+  "figures": {
+    "r at 20 minutes of review": "20%",
+    "minutes per item, 20 of review, 10x": "28",
+    "speedup, 20 of review, 10x": "3.57x",
+    "ceiling, 20 of review": "5x",
+    "speedup, 40 of review, 10x": "2.17x",
+    "ceiling, 40 of review": "2.5x",
+    "unreviewed per day": 20,
+    "unreviewed after the week": 100,
+    "minutes per item, review halved to 10, 10x": "18",
+    "speedup, review halved to 10, 10x": "5.56x"
+  },
+  "all displayed figures reproduce": true,
+  "mismatches": {},
+  "displayed figures absent from the module": []
+}

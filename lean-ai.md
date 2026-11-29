@@ -12,19 +12,21 @@ CEO, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v0.2.0 | 2026-11-25 (KST) | WIP (work in progress): documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
+| v0.3.0 | 2026-11-29 (KST) | WIP (work in progress): documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
 
 **Final Liability rests with the Human.**
 
-> **Status: WIP.** This module is a work in progress, first issued at v0.1.0 and open to revision. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), and at v0.2.0, 25 November 2026 (KST), this status is unchanged.
+> **Status: WIP.** This module is a work in progress, first issued at v0.1.0 and open to revision. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), at v0.2.0, 25 November 2026 (KST), and at v0.3.0, 29 November 2026 (KST), this status is unchanged.
 
 > **Scope note.** This module adds an economic operating practice to the Kitchen. It adds no doctrine, step, gate, tier, role or rule. The [doctrine canon](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) governs, and where a formulation below and DOCTRINE.md differ, DOCTRINE.md controls. No claim of novelty or of exclusive ownership of the term "Lean AI" is made.
 
-> **Link currency.** The three policy sources under [Sources](#sources-and-integration-references) were read on 15 November 2026 (KST), and the help article [V1] on 25 November 2026 (KST). All other links are internal to the account.
+> **Link currency.** The three policy sources under [Sources](#sources-and-integration-references) were read on 15 November 2026 (KST), the help article [V1] on 25 November 2026 (KST) and the arXiv page of [O1] on 29 November 2026 (KST). All other links are internal to the account.
 
 **Amendment, 17 November 2026 (KST), v0.1.1.** Sources and integration references gains one line, a pointer to the working paper *The Boundary and the Limit* in AI-Governance-Academy, which sets out the theory behind this module. No section, measure, record or status changes.
 
 **Amendment, 25 November 2026 (KST), v0.2.0.** Purpose and boundary gains the order of the two pillars. Section 4 gains two subsections: The owner's hours, the oversight load per owner and the governed share, with an invented illustration that `lean-ai/tools/oversight.py` recomputes; and Reading a vendor's usage analytics. Section 9 names the new script and Sources gains [V1]. The [pilot protocol](./lean-ai/pilot-protocol.md), at v0.2.0, gains the record of an owner's hours. No doctrine, step, gate, tier, role or rule is added, and no saving is established.
+
+**Amendment, 29 November 2026 (KST), v0.3.0.** Section 5 gains two subsections. When review is the bottleneck applies Amdahl's Law to the owner's review, with illustrative figures that `lean-ai/tools/amdahl.py` recomputes. What *Organizing Intelligence* models, and what it leaves out cites Imas, Koh and Legg (2026) to distinguish it, reads it through *The Core and the Capability* and states one hypothesis with what would count against it. Sources gains [O1], [Q1] and [A1]; section 9 names the new script. No doctrine, step, gate, tier, role or rule is added, and no saving is established.
 
 ---
 
@@ -204,6 +206,44 @@ Measure one material intervention at a time where practical. Where changes must 
 
 A routing policy is itself part of the evaluated configuration. Test the selection decision, the downstream result and the escalation route. Do not deploy a router merely because each model performed well when humans selected its tasks.
 
+### When review is the bottleneck
+
+Amdahl's Law, from computing, sets the ceiling. If a share r of the time it takes to deliver one item is review that cannot be sped up, and the rest is sped up by a factor s, the item is delivered faster by
+
+**speedup = 1 / (r + (1 − r) / s)**
+
+and never by more than 1 / r, however fast the rest becomes. Here r is the owner's review: the part of the work that the power to stop requires.
+
+**An illustration, with illustrative figures.** An item takes 100 minutes by hand: 80 to produce it and 20 to review it, so r is 20%. AI that produces ten times faster brings the item to 28 minutes, a speedup of 3.57x, and no AI can take it past 5x. Where review takes 40 of the 100 minutes, the speedup at ten times is 2.17x and the ceiling is 2.5x.
+
+The ceiling is the better case. Amdahl holds the workload fixed. When the AI is given more work because it can produce more, the review grows with the output. A servant that drafts 30 items a day for an owner who can review 10 leaves 20 a day unreviewed, 100 after a five-day week. In Lean terms that is overproduction, and the backlog is inventory waiting for a person. Read it with [the owner's hours](#the-owners-hours): the drafts raise D and leave O where it was.
+
+Lean AI moves the ceiling by lowering the review cost of each accepted outcome, never by removing review. The definition of done is set before the work. Each step carries its own check, so that the owner's minutes go to the items that need a person. The depth of review follows the consequence of the item, as the Tolerances primitive of **GRCnext™** already provides. Work is drawn by the owner's capacity and not pushed at it. In the illustration, halving review to 10 minutes brings the item to 18 minutes and the speedup to 5.56x, past the old ceiling. Removing review would raise the figure further and leave no one to answer for the item. r is the price of the power to stop.
+
+Speedup is counted in accepted outcomes, not in outputs. A dashboard that reports drafts per hour reports the numerator of the wrong ratio. The figures here are illustrative; `lean-ai/tools/amdahl.py` recomputes them and checks each one against this page. The first servant's Run is where r is to be measured for one workflow.
+
+### What *Organizing Intelligence* models, and what it leaves out
+
+Imas, Koh and Legg's *Organizing Intelligence* [O1] separates two capabilities that are usually blurred. Competence shifts a firm's productivity; coordination governs how that productivity scales with size. The authors ask that AI be measured by how output scales as identical copies are added. Their model has no term for acceptance, error or answerability: output meets demand at a price, and no one in the firm accepts it or answers for it.[^aotl]
+
+The paper is cited here to be distinguished, in the lawyer's sense. A court that distinguishes a precedent does not say the earlier case was wrongly decided. It finds a material fact on which that case turned, shows that the case before it differs on that fact and holds that the earlier rule does not govern. The precedent stands on its own facts. So here: on its premises the paper's results stand, and this module does not dispute them. The material fact is that the paper's firm has no owner who must accept the work and can stop it. Lean AI's unit is the accepted outcome, so the paper's conclusions about firm size and wages do not carry over without that term.
+
+Read through Quinn and Drucker, as *The Core and the Capability* reads them [Q1], the difference has a shape. Of the three responsibilities that essay draws from Drucker, the paper models one.
+
+| Responsibility | In the paper |
+|---|---|
+| Entrepreneurial direction: whom to serve and why | Absent: demand is assumed |
+| Operating design: which people and systems, in what combination | The subject: firm size and composition are solved for |
+| Governance and assurance: what the combination may do and who can intervene | Absent: coordination is one number per agent |
+
+The assumed demand is a gap in the model, not evidence for this module. Quinn's inner line, between directing work and executing it, does appear in the paper with a price on it: in one illustrated allocation, human coordinators who work with AI earn 0.48 against the specialists' 0.39 [O1, p. 11]. The paper then takes it back. As AI coordination improves, some coordinators in the illustrated niche market become unemployed, because their value in coordinating AI is made redundant [O1, p. 12]. On the paper's economics the human coordinator is temporary, and this module does not cite it for the contrary.
+
+The core rests on answerability, not on coordination. *The Boundary and the Limit* argues this in its Section 10.2 and names the condition under which it fails: outcomes coming to attach to something other than a person. In the author's words: "In an enterprise, the middle manager is where work is accepted as done, where it can be stopped and whose name is on the call" [A1]. His comment on the same post sets two films beside the paper: in *Modern Times* no one in the middle says stop, and in *Brazil* every handoff works as designed and the wrong man dies. "One film has competence with no one in the middle. The other has coordination with no owner" [A1]. Lean AI works in the space between.
+
+**A hypothesis, not a finding.** A firm can be supercooperative in output and still be capped in accepted outcomes by its owner's hours. What would count against it: a logged Run in which the oversight share of the cost per accepted outcome falls as output rises.
+
+[^aotl]: The account's vernacular for the question the paper leaves out is AOTL, "ass on the line": not whether a human sits in a loop but whose name is on the line before the run. It is a register and not a doctrine ([DOCTRINE.md, section 6](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#6-register-note)).
+
 ## 6. Put the resource envelope in the authorization
 
 Use W10 and the Take-Out service ticket to record maximum attempts, tool calls, wall time, concurrent work and expenditure. Separate an alert from an enforceable limit. Name the person authorized to change the envelope and the conditions for doing so.
@@ -256,6 +296,8 @@ This supports a narrow conclusion: output consumption and acceptance can differ 
 
 **From v0.2.0.** `lean-ai/tools/oversight.py` recomputes the invented figures of [The owner's hours](#the-owners-hours), checks each against this page and writes `lean-ai/evidence/oversight-illustration.json`, dated 25 November 2026 (KST). It needs no captured sources and changes neither the twenty checks nor the record of 15 November 2026.
 
+**From v0.3.0.** `lean-ai/tools/amdahl.py` recomputes the illustrative figures of [When review is the bottleneck](#when-review-is-the-bottleneck), checks each against this page and writes `lean-ai/evidence/amdahl-illustration.json`, dated 29 November 2026 (KST). It needs no sources and changes nothing else.
+
 **Empirical enterprise validation: pending.** No new model benchmark and no enterprise pilot was run for this issue.
 
 ## 10. Operate and learn
@@ -274,6 +316,9 @@ Use the Service Record to identify who gained time and who inherited more work. 
 - [P2] White House, [Promoting Advanced Artificial Intelligence Innovation and Security](https://www.whitehouse.gov/presidential-actions/2026/06/promoting-advanced-artificial-intelligence-innovation-and-security/), 2 June 2026, section 3(c). Read 15 November 2026.
 - [P3] Department of Homeland Security, [notice concerning DeepSeek exclusion and removal](https://www.govinfo.gov/content/pkg/FR-2026-10-20/html/2026-21447.htm), 91 FR 66346, 20 October 2026, summary and supplementary information. Read 15 November 2026. This module does not interpret the full signed order or its application to a particular contractor.
 - [V1] Anthropic, [Get started with smart reports](https://support.claude.com/en/articles/16893491-get-started-with-smart-reports), Claude Help Center, read in full on 25 November 2026 (KST); the page gives no publication date. A dated description of a vendor feature, cited as an example, not as a recommendation.
+- [O1] Alex Imas, Andrew Koh and Shane Legg, [*Organizing Intelligence*](https://arxiv.org/abs/2611.05417), arXiv:2611.05417v1 [econ.TH], submitted 31 October 2026, CC BY 4.0; the arXiv page read in the browser and the PDF read on 29 November 2026 (KST). Page numbers are the paper's printed pages. The authors present scenarios, not forecasts. Cited to be distinguished, not as support.
+- [Q1] Son-U Michael Paik, [*The Core and the Capability*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-core-and-the-capability.md), AI-Governance-Academy, 15 November 2026, Sections 3 and 4: the reading of Quinn and Drucker used here, on that essay's own source basis.
+- [A1] Son-U Michael Paik, "The Rise and Fall of the Middle Manager.", LinkedIn post and its four comments, 29 November 2026 (KST); quoted from the text as posted.
 - [E1] [GRCnext prompt evaluation cases](https://github.com/rolldabones/GRCnext-Copilot/blob/main/tests/prompt-evaluation-cases.md), R2 of 27 October 2026, and associated run manifests and transcripts. The captured inventory and the calculations are under [lean-ai/evidence/](./lean-ai/README.md).
 - [Kitchen method](https://github.com/rolldabones/slow-ai-kitchen/blob/main/README.md); [F24](https://github.com/rolldabones/slow-ai-kitchen/blob/main/primer-workbook/artifacts/F24-cost-model-and-unit-economics-sheet.md); [W15](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/30-w15-measurement-protocol.md); [W16](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/31-w16-case-observation-record.md); [W17](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/32-w17-results-and-business-value.md); [Service Record](https://github.com/rolldabones/slow-ai-kitchen/blob/main/service-record.md); [Take-Out](https://github.com/rolldabones/slow-ai-kitchen/blob/main/take-out-delivery-and-vending-machines.md).
 - [Computational Drafting](https://github.com/rolldabones/computational-drafting); [Definition of Done: Trade-Offs](https://github.com/rolldabones/definition-of-done/blob/main/05-trade-offs.md); [GRCnext methodology](https://github.com/rolldabones/GRCnext-Copilot/blob/main/methodology/method-and-logic.md).

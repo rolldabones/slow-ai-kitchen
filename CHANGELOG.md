@@ -2,6 +2,17 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.10.0 (2026-11-29)
+
+Minor release: Lean AI unit 2, the first Lean Sunday (`lean-ai/PLAN.md`, cycle 1), on Michael Paik's approval of the gate of 29 November 2026 and his rulings of 26 to 28 November 2026 on the Amdahl's Law analysis and *Organizing Intelligence*. Prepared with Claude, approved by Michael Paik.
+
+- **`lean-ai.md` v0.3.0.** Section 5 gains When review is the bottleneck: Amdahl's Law with the owner's review as the serial fraction r, the ceiling 1 / r, the backlog when review load grows with output, and what moves the ceiling without removing review; illustrative figures only (3.57x and a 5x ceiling at 20% review; 2.17x and 2.5x at 40%; 20 a day unreviewed; 5.56x with review halved). Section 5 also gains What *Organizing Intelligence* models, and what it leaves out: Imas, Koh and Legg (arXiv:2611.05417v1, submitted 31 October 2026, CC BY 4.0, the arXiv page read in the browser) cited to be distinguished, with an account of distinguishing as a court does it; the Drucker table and Quinn's inner line through *The Core and the Capability*; his post's fourth comment on *Modern Times* and *Brazil*; the paper's own ending (some coordinators become unemployed as AI coordination improves, printed p. 12) stated plainly; answerability and the falsifier of *The Boundary and the Limit* Section 10.2; one hypothesis with what would count against it; AOTL in a footnote as a register (DOCTRINE.md section 6). No figure the paper relays from other studies is used. Sources gains [O1], [Q1] and [A1]; section 9, masthead, status and link currency to v0.3.0.
+- **`lean-ai/tools/amdahl.py`** (new) recomputes the illustrative figures, checks each against the module's page and writes **`lean-ai/evidence/amdahl-illustration.json`** (new). Standard library only, no sources.
+- **`lean-ai/PLAN.md`**: the work moves to Sundays (rules 1 and 8); the cycle is re-dated, unit 2 is this revision, every later unit moves by one and the third servant, Specified, moves to cycle 2; the log row for unit 2 with its carried-in sources; the author's oversight log, second row.
+- **`lean-ai/README.md`** to v0.3.0.
+- `README.md` title block, the `lean-ai.md` row, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.10.0. The Primer stays a dated edition at v2.2.2.
+- Not in scope, logged as inbox rows for the sweep of 7 December 2026: MAINTENANCE.md still names Wednesdays; the Kitchen application's Lean AI page; the Section 10.2 addition and the Procter & Gamble amendment in AI-Governance-Academy; governance as coordination, an open question for Chapter 9. No doctrine, step, gate, tier, role or rule is added, and no saving is claimed.
+
 ## v3.9.1 (2026-11-26)
 
 Patch release: pointers and wording only. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik. The method is unchanged: no step, gate, tier, role, principle, Pantry source or module changes, and no file is added, removed, renamed or moved.
