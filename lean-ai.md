@@ -12,11 +12,11 @@ CEO, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v0.3.0 | 2026-11-29 (KST) | WIP (work in progress): documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
+| v0.3.1 | 2026-11-29 (KST) | WIP (work in progress): documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
 
 **Final Liability rests with the Human.**
 
-> **Status: WIP.** This module is a work in progress, first issued at v0.1.0 and open to revision. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), at v0.2.0, 25 November 2026 (KST), and at v0.3.0, 29 November 2026 (KST), this status is unchanged.
+> **Status: WIP.** This module is a work in progress, first issued at v0.1.0 and open to revision. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), at v0.2.0, 25 November 2026 (KST), and at v0.3.0 and v0.3.1, 29 November 2026 (KST), this status is unchanged.
 
 > **Scope note.** This module adds an economic operating practice to the Kitchen. It adds no doctrine, step, gate, tier, role or rule. The [doctrine canon](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) governs, and where a formulation below and DOCTRINE.md differ, DOCTRINE.md controls. No claim of novelty or of exclusive ownership of the term "Lean AI" is made.
 
@@ -27,6 +27,8 @@ CEO, GRC Solutions Korea
 **Amendment, 25 November 2026 (KST), v0.2.0.** Purpose and boundary gains the order of the two pillars. Section 4 gains two subsections: The owner's hours, the oversight load per owner and the governed share, with an invented illustration that `lean-ai/tools/oversight.py` recomputes; and Reading a vendor's usage analytics. Section 9 names the new script and Sources gains [V1]. The [pilot protocol](./lean-ai/pilot-protocol.md), at v0.2.0, gains the record of an owner's hours. No doctrine, step, gate, tier, role or rule is added, and no saving is established.
 
 **Amendment, 29 November 2026 (KST), v0.3.0.** Section 5 gains two subsections. When review is the bottleneck applies Amdahl's Law to the owner's review, with illustrative figures that `lean-ai/tools/amdahl.py` recomputes. What *Organizing Intelligence* models, and what it leaves out cites Imas, Koh and Legg (2026) to distinguish it, reads it through *The Core and the Capability* and states one hypothesis with what would count against it. Sources gains [O1], [Q1] and [A1]; section 9 names the new script. No doctrine, step, gate, tier, role or rule is added, and no saving is established.
+
+**Amendment, 29 November 2026 (KST), v0.3.1.** On the author's ruling of the same day, one sentence of What *Organizing Intelligence* models, and what it leaves out names the term the paper lacks as AOTL in the text, where v0.3.0 carried it only in the footnote. The footnote still records AOTL as a register and not a doctrine (DOCTRINE.md section 6). No figure, section, source or status changes.
 
 ---
 
@@ -224,7 +226,7 @@ Speedup is counted in accepted outcomes, not in outputs. A dashboard that report
 
 ### What *Organizing Intelligence* models, and what it leaves out
 
-Imas, Koh and Legg's *Organizing Intelligence* [O1] separates two capabilities that are usually blurred. Competence shifts a firm's productivity; coordination governs how that productivity scales with size. The authors ask that AI be measured by how output scales as identical copies are added. Their model has no term for acceptance, error or answerability: output meets demand at a price, and no one in the firm accepts it or answers for it.[^aotl]
+Imas, Koh and Legg's *Organizing Intelligence* [O1] separates two capabilities that are usually blurred. Competence shifts a firm's productivity; coordination governs how that productivity scales with size. The authors ask that AI be measured by how output scales as identical copies are added. Their model has no term for acceptance, error or answerability, and no AOTL: output meets demand at a price, and no one in the firm accepts it or answers for it.[^aotl]
 
 The paper is cited here to be distinguished, in the lawyer's sense. A court that distinguishes a precedent does not say the earlier case was wrongly decided. It finds a material fact on which that case turned, shows that the case before it differs on that fact and holds that the earlier rule does not govern. The precedent stands on its own facts. So here: on its premises the paper's results stand, and this module does not dispute them. The material fact is that the paper's firm has no owner who must accept the work and can stop it. Lean AI's unit is the accepted outcome, so the paper's conclusions about firm size and wages do not carry over without that term.
 
@@ -242,7 +244,7 @@ The core rests on answerability, not on coordination. *The Boundary and the Limi
 
 **A hypothesis, not a finding.** A firm can be supercooperative in output and still be capped in accepted outcomes by its owner's hours. What would count against it: a logged Run in which the oversight share of the cost per accepted outcome falls as output rises.
 
-[^aotl]: The account's vernacular for the question the paper leaves out is AOTL, "ass on the line": not whether a human sits in a loop but whose name is on the line before the run. It is a register and not a doctrine ([DOCTRINE.md, section 6](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#6-register-note)).
+[^aotl]: AOTL, "ass on the line", is the account's vernacular for the question the paper leaves out: not whether a human sits in a loop but whose name is on the line before the run. It is a register and not a doctrine ([DOCTRINE.md, section 6](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#6-register-note)).
 
 ## 6. Put the resource envelope in the authorization
 

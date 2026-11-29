@@ -10,7 +10,7 @@ CEO, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.10.0 | 2026-11-29 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.10.1 | 2026-11-29 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
 A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, six derivation modules and Lean AI (in progress). It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
@@ -584,7 +584,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.10.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.10.1. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -606,8 +606,8 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.10.0 (2026-11-29)**.
-Minor release: [Lean AI](./lean-ai.md) v0.3.0, unit 2 of its program, the first Lean Sunday. Review as the serial fraction of Amdahl's Law, with illustrative figures recomputed by script, and *Organizing Intelligence* (Imas, Koh and Legg, 2026) distinguished and read through Quinn and Drucker. No step, gate, tier, role or rule of the method changes, and no saving is claimed.
+Current version: **v3.10.1 (2026-11-29)**.
+Patch release: in [Lean AI](./lean-ai.md) v0.3.1, the distinction of *Organizing Intelligence* names the missing term as AOTL in its text, on the author's ruling of the same day. v3.10.0, the same day, was Lean AI v0.3.0: review as the serial fraction of Amdahl's Law and *Organizing Intelligence* distinguished. No step, gate, tier, role or rule of the method changes, and no saving is claimed.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 
 ---

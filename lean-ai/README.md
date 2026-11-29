@@ -1,6 +1,6 @@
 # Lean AI: Plan, Book, Tiny Servants and Evidence
 
-**Slow AI Kitchen · the working folder of [Lean AI](../lean-ai.md) · v0.3.0 · 2026-11-29 (KST) · WIP (work in progress)**
+**Slow AI Kitchen · the working folder of [Lean AI](../lean-ai.md) · v0.3.1 · 2026-11-29 (KST) · WIP (work in progress)**
 
 The module is [../lean-ai.md](../lean-ai.md). This folder holds what stands behind it and what is being built from it: the plan, a book in progress, sample workflows called Lean Tiny Servants, the plan for the pilot that has not been run and the record of the checks that have. All of it is a work in progress. The report, its evidence and its three tools were issued with the module's v0.1.0 on 15 November 2026 (KST) and are unchanged; the report keeps v0.1.0 as the dated record of that day. At v0.2.0, 25 November 2026 (KST), the module and the pilot protocol gain the owner's hours, and `tools/oversight.py` recomputes the module's invented figures for them. At v0.3.0, 29 November 2026 (KST), the module gains review as the serial fraction of Amdahl's Law and a distinction of *Organizing Intelligence*, and `tools/amdahl.py` recomputes its illustrative figures.
 

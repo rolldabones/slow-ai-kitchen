@@ -2,6 +2,14 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.10.1 (2026-11-29)
+
+Patch release: one sentence, on Michael Paik's ruling of 29 November 2026 that AOTL be used where appropriate. Prepared with Claude, approved by Michael Paik.
+
+- **`lean-ai.md` v0.3.1.** What *Organizing Intelligence* models, and what it leaves out: "Their model has no term for acceptance, error or answerability" gains ", and no AOTL", so the term the paper lacks is named in the text and not only in the footnote; the footnote is reworded to lead with AOTL and still records it as a register and not a doctrine (DOCTRINE.md section 6). Masthead, status and a dated amendment line to v0.3.1. No figure, section, source or status changes; `lean-ai/tools/amdahl.py` reproduces every figure unchanged.
+- **`lean-ai/README.md`** to v0.3.1; **`lean-ai/PLAN.md`**, the unit 2 log row names this release.
+- `README.md` title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.10.1.
+
 ## v3.10.0 (2026-11-29)
 
 Minor release: Lean AI unit 2, the first Lean Sunday (`lean-ai/PLAN.md`, cycle 1), on Michael Paik's approval of the gate of 29 November 2026 and his rulings of 26 to 28 November 2026 on the Amdahl's Law analysis and *Organizing Intelligence*. Prepared with Claude, approved by Michael Paik.
