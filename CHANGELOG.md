@@ -2,6 +2,13 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.10.2 (2026-12-01)
+
+Patch release: one line on where the name Slow AI comes from, on Michael Paik's ruling of 1 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+
+- **`README.md`, What Slow AI Kitchen Is:** "**Where the name Slow AI comes from.** The phrase began as a passing remark by Rory Sutherland at Nudgestock 2024. The doctrine is mine." The two sentences after the lead-in are the author's, as he approved them; the spelling Nudgestock is his ruling of the same day.
+- `README.md` title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.10.2. No other file changes; no file is added, removed, renamed or moved.
+
 ## v3.10.1 (2026-11-29)
 
 Patch release: one sentence, on Michael Paik's ruling of 29 November 2026 that AOTL be used where appropriate. Prepared with Claude, approved by Michael Paik.

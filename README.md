@@ -10,7 +10,7 @@ CEO, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.10.1 | 2026-11-29 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.10.2 | 2026-12-01 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
 A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, six derivation modules and Lean AI (in progress). It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
@@ -109,6 +109,8 @@ Most organizations do not fail because they lack AI access. They fail because th
 The method is a disciplined operating framework for using artificial intelligence in professional work without outsourcing judgment. It is designed for knowledge work, operational work and team-based decision support. It works for one professional working alone, a cross-functional team producing a shared deliverable or a corporate workshop teaching proper AI use.
 
 It is called a kitchen because a kitchen is not a theory space. It is a production space. Ingredients must be prepared. Order matters. Heat must be controlled. Hygiene matters. Standards matter. The thing that leaves the counter must be fit to serve. And in any real kitchen, the chef (the human) is responsible for what goes out the pass. When the kitchen scales to feed an organization, the kitchen becomes a feast: planned, staffed and governed as an event, not improvised as a series of individual meals.
+
+**Where the name Slow AI comes from.** The phrase began as a passing remark by Rory Sutherland at Nudgestock 2024. The doctrine is mine.
 
 **Final Liability rests with the Human.**
 
@@ -584,7 +586,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.10.1. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.10.2. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -606,8 +608,8 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.10.1 (2026-11-29)**.
-Patch release: in [Lean AI](./lean-ai.md) v0.3.1, the distinction of *Organizing Intelligence* names the missing term as AOTL in its text, on the author's ruling of the same day. v3.10.0, the same day, was Lean AI v0.3.0: review as the serial fraction of Amdahl's Law and *Organizing Intelligence* distinguished. No step, gate, tier, role or rule of the method changes, and no saving is claimed.
+Current version: **v3.10.2 (2026-12-01)**.
+Patch release: a line in [What Slow AI Kitchen Is](#what-slow-ai-kitchen-is) on where the name Slow AI comes from, on the author's ruling of 1 December 2026. v3.10.1 named the missing term in [Lean AI](./lean-ai.md) as AOTL.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 
 ---
