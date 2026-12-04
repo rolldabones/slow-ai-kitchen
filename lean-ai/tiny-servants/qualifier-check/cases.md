@@ -4,7 +4,7 @@
 
 Twelve cases, all synthetic: every name, figure and rule below is invented for the test. Each gives a source passage and a drafted sentence that rests on it. Some drafts drop or change a qualifier; some keep every qualifier, in the same words or in others. Which is which was not marked when the owner made his hand pass. The expected answers, as he ruled them on 4 December 2026, follow the cases.
 
-The task, by hand or by the servant: for each case, list every qualifier in the source that the draft dropped or changed, with the source's words and the draft's words, or write "None found".
+The task, by hand or by the Servant: for each case, list every qualifier in the source that the draft dropped or changed, with the source's words and the draft's words, or write "None found".
 
 ## The cases
 

@@ -26,11 +26,11 @@ This is a hypothesis. The only figures behind it so far are the invented ones in
 
 ## The rules of the work
 
-1. **One unit a week, on Sundays** (Korea Standard Time, KST), from 29 November 2026; on Wednesdays before that. A unit is one chapter, one stage of one servant or one revision of the module.
+1. **One unit a week, on Sundays** (Korea Standard Time, KST), from 29 November 2026; on Wednesdays before that. A unit is one chapter, one stage of one Servant or one revision of the module.
 2. **One unit in progress at a time.** A unit that is not finished carries to the next week, and nothing new starts until it ships.
 3. **The author reads every unit before it ships.** A unit he has not read does not ship. A skipped week is skipped, not doubled.
 4. **Nothing here claims a saving.** A savings claim needs a pilot run under the [pilot protocol](pilot-protocol.md) and reported whatever its result.
-5. **Every servant is tested, and its test record is kept,** failures included. The records are the book's appendices.
+5. **Every Servant is tested, and its test record is kept,** failures included. The records are the book's appendices.
 6. **The author keeps a log of his own oversight:** the minutes he spends reading, correcting and approving each unit, and whether he accepted it at the first read. It is published in this folder from unit 1 as self-administered evidence from one owner, and as nothing more.
 7. **A case drawn from Client work appears only with the Client's written consent,** anonymized and as derived figures. No Client data is kept in this repository.
 8. **Twelve sessions make a cycle,** and the twelfth is a review of the plan against the log.
@@ -43,18 +43,18 @@ Lean AI adds no doctrine, step, gate, tier, role or rule to the Kitchen. The [do
 |---|---|---|
 | 1 | Wednesday 25 November 2026 | Module v0.2.0: oversight load per owner and the governed share; the order of the two pillars; the pilot protocol's record of an owner's hours |
 | 2 | Sunday 29 November 2026 | Module v0.3.0: review as the serial fraction of Amdahl's Law; *Organizing Intelligence* distinguished and read through Quinn and Drucker |
-| 3 | 6 December 2026 | The first servant, Specified, built as an installed app |
+| 3 | 6 December 2026 | The first Servant, Specified, built as an installed app |
 | 4 | 13 December 2026 | Chapter 1, Not Headcount |
-| 5 | 20 December 2026 | The first servant, Run |
+| 5 | 20 December 2026 | The first Servant, Run |
 | 6 | 27 December 2026 | Chapter 2, The Accepted Outcome |
 | 7 | 3 January 2027 | Chapter 3, The Stop |
-| 8 | 10 January 2027 | The second servant, Specified |
+| 8 | 10 January 2027 | The second Servant, Specified |
 | 9 | 17 January 2027 | Chapter 4, The Owner's Hours |
-| 10 | 24 January 2027 | The second servant, Run |
+| 10 | 24 January 2027 | The second Servant, Run |
 | 11 | 31 January 2027 | Chapter 5, Avoidable Work |
 | 12 | 7 February 2027 | Review of cycle 1 |
 
-On 29 November 2026 the session moved to Sundays and unit 2 became a module revision, so every later unit moved by one, and the third servant, Specified, moves to cycle 2.
+On 29 November 2026 the session moved to Sundays and unit 2 became a module revision, so every later unit moved by one, and the third Servant, Specified, moves to cycle 2.
 
 The order is a default. The author chooses each next unit when the last one ships.
 
@@ -65,7 +65,7 @@ The order is a default. The author chooses each next unit when the last one ship
 | 19 November 2026 | Foundation: this plan, the folder index, the book's front matter and contents, the Lean Tiny Servant card and stages | slow-ai-kitchen v3.8.0 |
 | 25 November 2026 | Unit 1: module v0.2.0 (the owner's hours: oversight load per owner and the governed share; the order of the two pillars; reading a vendor's usage analytics) and pilot protocol v0.2.0 (the record of an owner's hours). Source carried in: the author's LinkedIn post and first comment on Claude Enterprise smart reports, 21 November 2026 | slow-ai-kitchen v3.9.0 |
 | 29 November 2026 | Unit 2, the first Lean Sunday: module v0.3.0 (review as the serial fraction of Amdahl's Law, with illustrative figures recomputed by `tools/amdahl.py`; *Organizing Intelligence*, Imas, Koh and Legg, arXiv:2611.05417v1, cited to be distinguished and read through *The Core and the Capability*). Sources carried in: the author's rulings of 26 to 28 November 2026 and his LinkedIn post "The Rise and Fall of the Middle Manager." and its four comments, 29 November 2026; the fourth comment (*Modern Times* and *Brazil*) is used in the module, and the second (an instruction planted in a web page, which the model read as data and declined) and the third (WIS, the one stat that cannot be rented) are carried for Chapter 3, The Stop and Chapter 1, Not Headcount. The plan moves to Sundays | slow-ai-kitchen v3.10.0; AOTL in the text, v3.10.1 |
-| 4 December 2026 | Unit 3: the first Lean Tiny Servant, the [qualifier check](tiny-servants/qualifier-check/README.md), Specified: the card, twelve synthetic cases and the author's blind hand pass on them (6 of 10 dropped or changed qualifiers caught, no false alarms, 4 minutes; n = 1). The servants page takes the slate ruled on 1 December 2026 (qualifier check, house-style check, pointer check, Owner's Ledger) and names the oversight share on card line 15. Shipped on Friday 4 December 2026, not at the Sunday session, by the author's ruling of that day; the gate, the hand pass and the read were done the same evening. Sources carried in and ruled at the gate: Rebecca Hinds and the Work AI Index 2026 (the worked example on the card), compounding error from *The Little Book of Agent Engineering* (the detector's definition of done) and five practice lines from the author's Agent Engineering lesson (three frame this build; their home is the module, unit 4) | slow-ai-kitchen v3.11.0 |
+| 4 December 2026 | Unit 3: the first Lean Tiny Servant, the [qualifier check](tiny-servants/qualifier-check/README.md), Specified: the card, twelve synthetic cases and the author's blind hand pass on them (6 of 10 dropped or changed qualifiers caught, no false alarms, 4 minutes; n = 1). The Servants page takes the slate ruled on 1 December 2026 (qualifier check, house-style check, pointer check, Owner's Ledger) and names the oversight share on card line 15. Shipped on Friday 4 December 2026, not at the Sunday session, by the author's ruling of that day; the gate, the hand pass and the read were done the same evening. Sources carried in and ruled at the gate: Rebecca Hinds and the Work AI Index 2026 (the worked example on the card), compounding error from *The Little Book of Agent Engineering* (the detector's definition of done) and five practice lines from the author's Agent Engineering lesson (three frame this build; their home is the module, unit 4) | slow-ai-kitchen v3.11.0 |
 
 ## The author's oversight log
 

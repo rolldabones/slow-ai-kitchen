@@ -12,11 +12,11 @@ CEO, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v0.3.1 | 2026-11-29 (KST) | WIP (work in progress): documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
+| v0.3.2 | 2026-12-04 (KST) | WIP (work in progress): documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
 
 **Final Liability rests with the Human.**
 
-> **Status: WIP.** This module is a work in progress, first issued at v0.1.0 and open to revision. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), at v0.2.0, 25 November 2026 (KST), and at v0.3.0 and v0.3.1, 29 November 2026 (KST), this status is unchanged.
+> **Status: WIP.** This module is a work in progress, first issued at v0.1.0 and open to revision. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), at v0.2.0, 25 November 2026 (KST), at v0.3.0 and v0.3.1, 29 November 2026 (KST), and at v0.3.2, 4 December 2026 (KST), this status is unchanged.
 
 > **Scope note.** This module adds an economic operating practice to the Kitchen. It adds no doctrine, step, gate, tier, role or rule. The [doctrine canon](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) governs, and where a formulation below and DOCTRINE.md differ, DOCTRINE.md controls. No claim of novelty or of exclusive ownership of the term "Lean AI" is made.
 
@@ -27,6 +27,8 @@ CEO, GRC Solutions Korea
 **Amendment, 25 November 2026 (KST), v0.2.0.** Purpose and boundary gains the order of the two pillars. Section 4 gains two subsections: The owner's hours, the oversight load per owner and the governed share, with an invented illustration that `lean-ai/tools/oversight.py` recomputes; and Reading a vendor's usage analytics. Section 9 names the new script and Sources gains [V1]. The [pilot protocol](./lean-ai/pilot-protocol.md), at v0.2.0, gains the record of an owner's hours. No doctrine, step, gate, tier, role or rule is added, and no saving is established.
 
 **Amendment, 29 November 2026 (KST), v0.3.0.** Section 5 gains two subsections. When review is the bottleneck applies Amdahl's Law to the owner's review, with illustrative figures that `lean-ai/tools/amdahl.py` recomputes. What *Organizing Intelligence* models, and what it leaves out cites Imas, Koh and Legg (2026) to distinguish it, reads it through *The Core and the Capability* and states one hypothesis with what would count against it. Sources gains [O1], [Q1] and [A1]; section 9 names the new script. No doctrine, step, gate, tier, role or rule is added, and no saving is established.
+
+**Amendment, 4 December 2026 (KST), v0.3.2.** On the author's ruling of the same day, "Servant" is capitalized wherever it names a Lean Tiny Servant. No meaning changes.
 
 **Amendment, 29 November 2026 (KST), v0.3.1.** On the author's ruling of the same day, one sentence of What *Organizing Intelligence* models, and what it leaves out names the term the paper lacks as AOTL in the text, where v0.3.0 carried it only in the footnote. The footnote still records AOTL as a register and not a doctrine (DOCTRINE.md section 6). No figure, section, source or status changes.
 
@@ -218,11 +220,11 @@ and never by more than 1 / r, however fast the rest becomes. Here r is the owner
 
 **An illustration, with illustrative figures.** An item takes 100 minutes by hand: 80 to produce it and 20 to review it, so r is 20%. AI that produces ten times faster brings the item to 28 minutes, a speedup of 3.57x, and no AI can take it past 5x. Where review takes 40 of the 100 minutes, the speedup at ten times is 2.17x and the ceiling is 2.5x.
 
-The ceiling is the better case. Amdahl holds the workload fixed. When the AI is given more work because it can produce more, the review grows with the output. A servant that drafts 30 items a day for an owner who can review 10 leaves 20 a day unreviewed, 100 after a five-day week. In Lean terms that is overproduction, and the backlog is inventory waiting for a person. Read it with [the owner's hours](#the-owners-hours): the drafts raise D and leave O where it was.
+The ceiling is the better case. Amdahl holds the workload fixed. When the AI is given more work because it can produce more, the review grows with the output. A Servant that drafts 30 items a day for an owner who can review 10 leaves 20 a day unreviewed, 100 after a five-day week. In Lean terms that is overproduction, and the backlog is inventory waiting for a person. Read it with [the owner's hours](#the-owners-hours): the drafts raise D and leave O where it was.
 
 Lean AI moves the ceiling by lowering the review cost of each accepted outcome, never by removing review. The definition of done is set before the work. Each step carries its own check, so that the owner's minutes go to the items that need a person. The depth of review follows the consequence of the item, as the Tolerances primitive of **GRCnext™** already provides. Work is drawn by the owner's capacity and not pushed at it. In the illustration, halving review to 10 minutes brings the item to 18 minutes and the speedup to 5.56x, past the old ceiling. Removing review would raise the figure further and leave no one to answer for the item. r is the price of the power to stop.
 
-Speedup is counted in accepted outcomes, not in outputs. A dashboard that reports drafts per hour reports the numerator of the wrong ratio. The figures here are illustrative; `lean-ai/tools/amdahl.py` recomputes them and checks each one against this page. The first servant's Run is where r is to be measured for one workflow.
+Speedup is counted in accepted outcomes, not in outputs. A dashboard that reports drafts per hour reports the numerator of the wrong ratio. The figures here are illustrative; `lean-ai/tools/amdahl.py` recomputes them and checks each one against this page. The first Servant's Run is where r is to be measured for one workflow.
 
 ### What *Organizing Intelligence* models, and what it leaves out
 

@@ -1,6 +1,6 @@
 # Lean AI: Plan, Book, Tiny Servants and Evidence
 
-**Slow AI Kitchen · the working folder of [Lean AI](../lean-ai.md) · v0.3.1 · 2026-11-29 (KST) · WIP (work in progress)**
+**Slow AI Kitchen · the working folder of [Lean AI](../lean-ai.md) · v0.3.2 · 2026-12-04 (KST) · WIP (work in progress)**
 
 The module is [../lean-ai.md](../lean-ai.md). This folder holds what stands behind it and what is being built from it: the plan, a book in progress, sample workflows called Lean Tiny Servants, the plan for the pilot that has not been run and the record of the checks that have. All of it is a work in progress. The report, its evidence and its three tools were issued with the module's v0.1.0 on 15 November 2026 (KST) and are unchanged; the report keeps v0.1.0 as the dated record of that day. At v0.2.0, 25 November 2026 (KST), the module and the pilot protocol gain the owner's hours, and `tools/oversight.py` recomputes the module's invented figures for them. At v0.3.0, 29 November 2026 (KST), the module gains review as the serial fraction of Amdahl's Law and a distinction of *Organizing Intelligence*, and `tools/amdahl.py` recomputes its illustrative figures.
 
@@ -8,7 +8,7 @@ The module is [../lean-ai.md](../lean-ai.md). This folder holds what stands behi
 |---|---|---|
 | [PLAN.md](PLAN.md) | What is being built, in what order and under what rules, with the log of what has shipped | You want to know where the work stands and what comes next |
 | [book/](book/README.md) | *Slow AI, Lean AI: The Owner's Acceptance and the Power to Stop*, a book in progress: its thesis, its contents and, as they are written, its chapters | You want the argument at length |
-| [tiny-servants/](tiny-servants/README.md) | The Lean Tiny Servants: what one is, the card each carries, the two stages each passes and, as they are built, the servants and their test records | You want a small workflow that you can read, run and check |
+| [tiny-servants/](tiny-servants/README.md) | The Lean Tiny Servants: what one is, the card each carries, the two stages each passes and, as they are built, the Servants and their test records | You want a small workflow that you can read, run and check |
 | [pilot-protocol.md](pilot-protocol.md) | A ready-to-complete extension of W15 to W17: charter, three candidate workflow families, data model, the record of an owner's hours, execution steps and eleven adversarial cases | You have one authorized workflow and want to test whether a Lean change saves anything |
 | [audit-and-validation-report.md](audit-and-validation-report.md) | What was checked on 15 November 2026 (KST), what was found and what was not done | You want to know what the module's evidence does and does not establish |
 | [evidence/](evidence/) | The derived records: the captured inventory of 1,658 files in 22 repositories, the per-file and per-link results, the token records of six published runs and the results of the twenty checks; from v0.2.0 also the invented figures of the module's owner's hours, and from v0.3.0 its illustrative Amdahl figures | You want to check a figure in the module or the report |

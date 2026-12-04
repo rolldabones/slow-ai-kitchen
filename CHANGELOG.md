@@ -2,6 +2,13 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.11.1 (2026-12-04)
+
+Patch release: capitalization only, on Michael Paik's ruling of 4 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+
+- "Servant" is capitalized wherever it names a Lean Tiny Servant, in `lean-ai.md` (to v0.3.2, with a dated amendment line), `lean-ai/README.md` (to v0.3.2), `lean-ai/PLAN.md`, `lean-ai/tiny-servants/README.md` and the qualifier check's card and cases. Folder names and paths (`tiny-servants/`) are unchanged, and earlier changelog entries are not rewritten. No meaning changes.
+- `README.md` title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.11.1.
+
 ## v3.11.0 (2026-12-04)
 
 Minor release: Lean AI unit 3, the first Lean Tiny Servant at the Specified stage (`lean-ai/PLAN.md`, cycle 1), on Michael Paik's approval of the unit 3 gate and his rulings of 4 December 2026 (KST). Shipped on a Friday by his ruling of that day, ahead of the Sunday session. Prepared with Claude, approved by Michael Paik.
