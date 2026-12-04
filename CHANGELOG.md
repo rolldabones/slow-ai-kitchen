@@ -2,6 +2,16 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.11.0 (2026-12-04)
+
+Minor release: Lean AI unit 3, the first Lean Tiny Servant at the Specified stage (`lean-ai/PLAN.md`, cycle 1), on Michael Paik's approval of the unit 3 gate and his rulings of 4 December 2026 (KST). Shipped on a Friday by his ruling of that day, ahead of the Sunday session. Prepared with Claude, approved by Michael Paik.
+
+- **`lean-ai/tiny-servants/qualifier-check/README.md`** (new): the card of the qualifier check, which lists the qualifiers a drafted sentence dropped or changed from its source; how done is judged (caught share and false alarms); the hand pass; a worked example from the record, not a test case. No instruction text ships at this stage, so it is not an instrument.
+- **`lean-ai/tiny-servants/qualifier-check/cases.md`** (new): twelve synthetic cases, the expected answers as the author ruled them and his blind hand pass (6 of 10 caught, no false alarms, 4 minutes; n = 1).
+- **`lean-ai/tiny-servants/README.md`**: card line 15 names the share of the cost per accepted outcome that was oversight; the slate takes the order ruled on 1 December 2026; the index lists the qualifier check.
+- **`lean-ai/PLAN.md`**: the unit 3 log row and the author's oversight log, third row.
+- `README.md` title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.11.0. The Primer stays a dated edition at v2.2.2. No doctrine, step, gate, tier, role or rule is added, and no saving is claimed.
+
 ## v3.10.2 (2026-12-01)
 
 Patch release: one line on where the name Slow AI comes from, on Michael Paik's ruling of 1 December 2026 (KST). Prepared with Claude, approved by Michael Paik.

@@ -1,10 +1,10 @@
 # Lean Tiny Servants
 
-**Slow AI Kitchen · [Lean AI](../../lean-ai.md) · sample workflows for the workplace · 2026-11-19 (KST) · WIP (work in progress): none specified yet**
+**Slow AI Kitchen · [Lean AI](../../lean-ai.md) · sample workflows for the workplace · 2026-12-04 (KST) · WIP (work in progress): one specified, none run**
 
 **Tiny Servants** are narrow AI services with one purpose, clear boundaries and a named owner, which do one useful task well and then stop ([profile README](https://github.com/rolldabones/rolldabones#definitions)). A Lean Tiny Servant is a Tiny Servant published with its ledger: what one accepted outcome costs, what it asks of its owner and how it stops. A servant of this kind is a tool with a named owner. It is not a person and should not be taken for one.
 
-This folder will hold the servants as they are built, one at a time, under the [plan](../PLAN.md). Each is a small workflow for a real kind of work, written so that a reader can read every instruction, run it and check the result. None exists yet.
+This folder holds the servants as they are built, one at a time, under the [plan](../PLAN.md). Each is a small workflow for a real kind of work, written so that a reader can read every instruction, run it and check the result. The first, the [qualifier check](qualifier-check/README.md), is specified; none has been run.
 
 *GRC Solutions Korea is not affiliated with Anthropic, and Anthropic has not reviewed or endorsed these samples. Claude is Anthropic's product name, used here to refer to the product.*
 
@@ -18,7 +18,7 @@ Every servant carries one card. Lines 1 to 10 are the ten-line Tiny Servant spec
 | 12 | Means | What ordinary software does, what a model does and the smallest configuration that clears the cases |
 | 13 | Envelope | Maximum attempts, tool calls, time and spend; where each limit is enforced |
 | 14 | Stop | The abnormalities it detects, what it does at each and the fallback |
-| 15 | Ledger | Cost per accepted outcome and which cost view it is; for the owner, the items, the routine minutes per item, the share of items needing a person, the minutes each of those takes and the standing hours; time to exit |
+| 15 | Ledger | Cost per accepted outcome and which cost view it is; the share of that cost that was oversight; for the owner, the items, the routine minutes per item, the share of items needing a person, the minutes each of those takes and the standing hours; time to exit |
 
 The card is the specification, not the authorization. A servant that uses tools also carries the [service ticket](../../take-out-delivery-and-vending-machines.md#write-the-ticket), and a human who meets the five authorizer conditions of [Informed Intent](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#2-informed-intent) authorizes it before it runs.
 
@@ -42,18 +42,18 @@ A servant that fails its run ships as not accepted, with its failures disclosed,
 
 ## The slate
 
-The servants are drawn from the kinds of work that vendors now package for whole job functions. [*Claude's Plugin Families and The Slow AI Kitchen*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/claude-plugin-families-and-the-slow-ai-kitchen.md) maps one such shelf. That map is a reading of published files, and its Section 12 says so: nothing was run. The servants are where one workflow of each kind is run, tested and costed.
+The servants are ordered by how many of the owner's minutes each one takes off finding errors, not by how much each one produces (the author's ruling of 1 December 2026). Each helps the owner check AI output; none produces work of its own.
 
-| Order | Kind of work | Working name |
-|---|---|---|
-| 1 | Legal | Non-disclosure agreement (NDA) triage |
-| 2 | Operations | Vendor review |
-| 3 | Finance | Reconciliation check |
-| 4 | Customer support | Ticket triage |
-| 5 | Manufacturing | Production report |
-| 6 | Productivity | Weekly status summary |
+| Order | Servant | What it does | Model |
+|---|---|---|---|
+| 1 | Qualifier check | Lists the qualifiers a drafted sentence dropped or changed from its source | Only to judge whether a qualifier survives in other words |
+| 2 | House-style check | Checks length, the house punctuation rules, the GRCnext™ form and the closing line | None |
+| 3 | Pointer check | Opens every link and citation in a draft and confirms that the quoted words appear on the page | One bounded call, for matching |
+| 4 | Owner's Ledger | Prints one owner's week in three columns: time, acceptance and flow | None |
 
-The order and the names are working ones. The first is a legal workflow because its author is qualified to accept or refuse its output: an hour of oversight counts only from someone who can judge the work.
+The first is a drafting check its author is qualified to accept or refuse: a dropped qualifier is a legal drafting error as much as a writing one, and an hour of oversight counts only from someone who can judge the work. The order and the names are working ones.
+
+Later, the kinds of work that vendors now package for whole job functions, as mapped in [*Claude's Plugin Families and The Slow AI Kitchen*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/claude-plugin-families-and-the-slow-ai-kitchen.md): non-disclosure agreement (NDA) triage, vendor review, reconciliation check, ticket triage, production report and weekly status summary. That map is a reading of published files, and its Section 12 says so: nothing was run.
 
 ## Rules
 
@@ -66,6 +66,8 @@ The order and the names are working ones. The first is a legal workflow because 
 
 ## Index
 
-None yet. The first servant is due at unit 3 of the [plan](../PLAN.md).
+| Servant | Stage | Status |
+|---|---|---|
+| [Qualifier check](qualifier-check/README.md) | Specified, 4 December 2026 (unit 3) | Not an instrument: no instruction text ships at this stage |
 
 **Final Liability rests with the Human.**

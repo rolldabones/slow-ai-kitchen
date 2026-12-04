@@ -1,16 +1,16 @@
 # Lean AI: Plan and Log
 
-**Slow AI Kitchen · [Lean AI](../lean-ai.md) · the plan for this folder and the log of what has shipped · 2026-11-29 (KST) · WIP (work in progress)**
+**Slow AI Kitchen · [Lean AI](../lean-ai.md) · the plan for this folder and the log of what has shipped · 2026-12-04 (KST) · WIP (work in progress)**
 
 Lean AI is being developed in the open, one unit a week. This page says what is being built, in what order and under what rules, and it logs each unit as it ships. It is a plan, so it will change, and each change is dated in the log.
 
 ## What is being built
 
-| Piece | What it is | Where | State on 29 November 2026 |
+| Piece | What it is | Where | State on 4 December 2026 |
 |---|---|---|---|
 | The module | The operating practice: the cost of one accepted outcome, counted once | [../lean-ai.md](../lean-ai.md) | v0.3.0 (unit 2): review as the serial fraction of Amdahl's Law; *Organizing Intelligence* distinguished. v0.2.0 (unit 1): the owner's hours, the order of the two pillars and a vendor's usage analytics |
 | The book | *Slow AI, Lean AI: The Owner's Acceptance and the Power to Stop* | [book/](book/README.md) | Title, thesis and contents set. No chapter drafted |
-| The Lean Tiny Servants | Sample workflows for the workplace, each specified, then run and tested | [tiny-servants/](tiny-servants/README.md) | The card and the two stages set. None specified |
+| The Lean Tiny Servants | Sample workflows for the workplace, each specified, then run and tested | [tiny-servants/](tiny-servants/README.md) | The first, the [qualifier check](tiny-servants/qualifier-check/README.md), Specified (unit 3). None run |
 | The pilot protocol and the evidence | The plan for a pilot and the dated record behind the module | [pilot-protocol.md](pilot-protocol.md), [audit-and-validation-report.md](audit-and-validation-report.md) | The protocol at v0.2.0 (unit 1), with the record of an owner's hours; the report and evidence as issued on 15 November 2026. No pilot run |
 | The theory | *The Boundary and the Limit*, a working paper | [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md) | Version 1.4. On the theory, the paper governs |
 
@@ -65,6 +65,7 @@ The order is a default. The author chooses each next unit when the last one ship
 | 19 November 2026 | Foundation: this plan, the folder index, the book's front matter and contents, the Lean Tiny Servant card and stages | slow-ai-kitchen v3.8.0 |
 | 25 November 2026 | Unit 1: module v0.2.0 (the owner's hours: oversight load per owner and the governed share; the order of the two pillars; reading a vendor's usage analytics) and pilot protocol v0.2.0 (the record of an owner's hours). Source carried in: the author's LinkedIn post and first comment on Claude Enterprise smart reports, 21 November 2026 | slow-ai-kitchen v3.9.0 |
 | 29 November 2026 | Unit 2, the first Lean Sunday: module v0.3.0 (review as the serial fraction of Amdahl's Law, with illustrative figures recomputed by `tools/amdahl.py`; *Organizing Intelligence*, Imas, Koh and Legg, arXiv:2611.05417v1, cited to be distinguished and read through *The Core and the Capability*). Sources carried in: the author's rulings of 26 to 28 November 2026 and his LinkedIn post "The Rise and Fall of the Middle Manager." and its four comments, 29 November 2026; the fourth comment (*Modern Times* and *Brazil*) is used in the module, and the second (an instruction planted in a web page, which the model read as data and declined) and the third (WIS, the one stat that cannot be rented) are carried for Chapter 3, The Stop and Chapter 1, Not Headcount. The plan moves to Sundays | slow-ai-kitchen v3.10.0; AOTL in the text, v3.10.1 |
+| 4 December 2026 | Unit 3: the first Lean Tiny Servant, the [qualifier check](tiny-servants/qualifier-check/README.md), Specified: the card, twelve synthetic cases and the author's blind hand pass on them (6 of 10 dropped or changed qualifiers caught, no false alarms, 4 minutes; n = 1). The servants page takes the slate ruled on 1 December 2026 (qualifier check, house-style check, pointer check, Owner's Ledger) and names the oversight share on card line 15. Shipped on Friday 4 December 2026, not at the Sunday session, by the author's ruling of that day; the gate, the hand pass and the read were done the same evening. Sources carried in and ruled at the gate: Rebecca Hinds and the Work AI Index 2026 (the worked example on the card), compounding error from *The Little Book of Agent Engineering* (the detector's definition of done) and five practice lines from the author's Agent Engineering lesson (three frame this build; their home is the module, unit 4) | slow-ai-kitchen v3.11.0 |
 
 ## The author's oversight log
 
@@ -74,5 +75,6 @@ Rule 6: the author's own minutes on each unit, reading, correcting and approving
 |---|---|---:|---:|---:|---|
 | 25 November 2026 | Unit 1, module v0.2.0 | 30, reading and approving together | 0 | in the 30 | Yes, after working through it with a second AI model (Astra 6.2) |
 | 29 November 2026 | Unit 2, module v0.3.0 | 10, reading and approving together | 0 | in the 10 | Yes |
+| 4 December 2026 | Unit 3, the qualifier check, Specified | 5, reading and approving together | 0 | in the 5 | Yes |
 
 **Final Liability rests with the Human.**
