@@ -12,15 +12,15 @@ CEO, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v0.3.2 | 2026-12-04 (KST) | WIP (work in progress): documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
+| v0.4.0 | 2026-12-06 (KST) | WIP (work in progress): documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
 
 **Final Liability rests with the Human.**
 
-> **Status: WIP.** This module is a work in progress, first issued at v0.1.0 and open to revision. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), at v0.2.0, 25 November 2026 (KST), at v0.3.0 and v0.3.1, 29 November 2026 (KST), and at v0.3.2, 4 December 2026 (KST), this status is unchanged.
+> **Status: WIP.** This module is a work in progress, first issued at v0.1.0 and open to revision. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), at v0.2.0, 25 November 2026 (KST), at v0.3.0 and v0.3.1, 29 November 2026 (KST), at v0.3.2, 4 December 2026 (KST), and at v0.4.0, 6 December 2026 (KST), this status is unchanged.
 
 > **Scope note.** This module adds an economic operating practice to the Kitchen. It adds no doctrine, step, gate, tier, role or rule. The [doctrine canon](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) governs, and where a formulation below and DOCTRINE.md differ, DOCTRINE.md controls. No claim of novelty or of exclusive ownership of the term "Lean AI" is made.
 
-> **Link currency.** The three policy sources under [Sources](#sources-and-integration-references) were read on 15 November 2026 (KST), the help article [V1] on 25 November 2026 (KST) and the arXiv page of [O1] on 29 November 2026 (KST). All other links are internal to the account.
+> **Link currency.** The three policy sources under [Sources](#sources-and-integration-references) were read on 15 November 2026 (KST), the help article [V1] on 25 November 2026 (KST), the arXiv page of [O1] on 29 November 2026 (KST), [L1] and [B1] on 1 December 2026 (KST) and [G1], [D1], [C1] and [N1] on 6 December 2026 (KST). Each source line says how far the source was read. The link in [LB1] is as recorded in the Primer on 20 November 2026 (KST). All other links are internal to the account.
 
 **Amendment, 17 November 2026 (KST), v0.1.1.** Sources and integration references gains one line, a pointer to the working paper *The Boundary and the Limit* in AI-Governance-Academy, which sets out the theory behind this module. No section, measure, record or status changes.
 
@@ -31,6 +31,8 @@ CEO, GRC Solutions Korea
 **Amendment, 4 December 2026 (KST), v0.3.2.** On the author's ruling of the same day, "Servant" is capitalized wherever it names a Lean Tiny Servant. No meaning changes.
 
 **Amendment, 29 November 2026 (KST), v0.3.1.** On the author's ruling of the same day, one sentence of What *Organizing Intelligence* models, and what it leaves out names the term the paper lacks as AOTL in the text, where v0.3.0 carried it only in the footnote. The footnote still records AOTL as a register and not a doctrine (DOCTRINE.md section 6). No figure, section, source or status changes.
+
+**Amendment, 6 December 2026 (KST), v0.4.0.** On the author's rulings of 1, 4 and 6 December 2026. Purpose and boundary names Drucker's time record as a lineage. Section 4 gains three subsections: Escapes and the relied-upon outcome, which adds the cost per relied-upon outcome to the minimum result set; The owner as a queue, which reads the oversight load as a utilization and sets a planning ceiling of 0.8; and The Owner's Ledger, the module's one summary page. Section 5 splits review into detection and acceptance, distinguishes Choudary's article on the human in the loop and gains Drawing work at the owner's rate. Section 6 gains one field in the resource envelope, the items awaiting review, and Five practice rules. Section 9 names `lean-ai/tools/flow.py` and states five propositions, each with what would count against it. Sources gains [A2], [DR1], [L1], [K1], [B1], [G1], [F1], [D1], [C1], [N1] and [LB1]. The [pilot protocol](./lean-ai/pilot-protocol.md), at v0.3.0, gains the escape audit. No doctrine, step, gate, tier, role or rule of the method is added, and no saving is established.
 
 ---
 
@@ -50,7 +52,7 @@ Lean AI must remain within the purpose, authority, boundaries and exit already a
 
 **What goes in and what comes out.** In: the task brief and the definition of done (W03, W08), the measurement protocol (W15), the case observations (W16) and the billing or contract rates for the same cases. Out: the eligibility fields of section 2, the result set of section 4, the resource envelope of section 6 in the authorization (W10), the exit rehearsal record of section 7 and a decision under section 8 recorded in W17. A reader with one workflow and its W16 records can start at section 4.
 
-**Where it comes from.** Tiny Servants are narrow AI services with one purpose, clear boundaries and a named owner, which do one useful task well and then stop ([profile README](https://github.com/rolldabones/rolldabones#definitions)). A service specified that narrowly seldom needs the largest model for every task, and what it costs can be counted. Lean AI is the accounting for that claim, not a second argument for it. [*The Artificial Familiar*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-artificial-familiar.md) carries the vocabulary.
+**Where it comes from.** Tiny Servants are narrow AI services with one purpose, clear boundaries and a named owner, which do one useful task well and then stop ([profile README](https://github.com/rolldabones/rolldabones#definitions)). A service specified that narrowly seldom needs the largest model for every task, and what it costs can be counted. Lean AI is the accounting for that claim, not a second argument for it. [*The Artificial Familiar*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-artificial-familiar.md) carries the vocabulary. The time record is Peter F. Drucker's. His effective executives begin with where their time goes and not with their tasks: they record it, manage it and consolidate what is left into the largest blocks they can [DR1]. The owner's hours of section 4 and the author's oversight log in the [plan](./lean-ai/PLAN.md) are that record, kept by the owner on the owner's own time and not by a manager on a worker's. The author set the frame in two LinkedIn posts, "Drucker never wrote about agentic AI. He never needed to." and "Less Taylor. More Drucker." [A2].
 
 **When to use it.** At workflow selection, before the commercial readiness decision, after a material cost or eligibility change and at the existing operational review. Use the module proportionately. A personal task may need a short comparison; a consequential enterprise service needs recorded inputs, reproducible calculations and a tested continuity route.
 
@@ -144,9 +146,19 @@ F24's arithmetic combines attempt cost, attempts per completed task and reviewer
 
 F24 counts completed tasks and this module counts accepted outcomes. The two agree only where completion means acceptance under the definition of done. State which is meant before the figures are compared.
 
-**Minimum result set:** total cost; cost per accepted outcome; attempted and accepted counts; first-pass acceptance; final acceptance; material defects; mandatory control failures; active human effort; elapsed turnaround; difficult-case performance; missing data; continuing dependency and exit cost. Averages alone are insufficient.
+**Minimum result set:** total cost; cost per accepted outcome; cost per relied-upon outcome and the escapes behind it; attempted and accepted counts; first-pass acceptance; final acceptance; material defects; mandatory control failures; active human effort; elapsed turnaround; difficult-case performance; missing data; continuing dependency and exit cost. Averages alone are insufficient.
 
 Capacity released is not automatically cash saved. Identify the actual expense avoided, capacity redeployed or service improvement realized. Keep uncertain incident losses and disruption exposures in separate scenario analysis rather than burying speculative precision in the unit cost.
+
+### Escapes and the relied-upon outcome
+
+The cost per accepted outcome falls when more is accepted, and it cannot tell rigor from leniency. An owner under budget pressure lowers it by accepting work that should have gone back. The module's arithmetic needs the line that catches that: the defects that pass acceptance and are found after the outcome is relied upon. Quality accounting calls them external failures, the fourth of Feigenbaum's categories beside prevention, appraisal and internal failure [F1]. Read across, the definition of done is prevention, review is appraisal and rework is internal failure. The module already counted those three.
+
+**Cost per relied-upon outcome = (case-processing cost + escapes × cost per escape) / outcomes accepted**
+
+An escape is a material defect in an accepted outcome, found by an audit of a sample of accepted outcomes at an interval after reliance fixed in W15 before the cohort starts. The cost per escape is what correcting it cost once it was found: the people's minutes, any remedy owed to the recipient and any charge incurred. Uncertain losses stay in the separate scenario analysis of this section, as before. Bartolucci and Vivo make the same point from queueing: rework returns to the same people, and a workflow that pushes it out to customers or auditors looks artificially cheap [B1]. If no audit was run, the line is reported as not measured, never as zero.
+
+**The illustration again, with invented figures.** An audit of the month's 8 accepted outcomes finds 1 escape, costing 200.00 to correct after reliance. The cost per relied-upon outcome is 80.75 against 55.75 accepted, a rise of 44.8%. A fivefold model price raised the same figure by 23.3%. The expensive minute is the one nobody spent. The figures are invented to show the arithmetic; `lean-ai/tools/flow.py` recomputes them and checks each one against this page.
 
 ### The owner's hours
 
@@ -175,6 +187,46 @@ The terms come from records the Kitchen already keeps. W16's three oversight cat
 Two things the illustration shows. More than half of what an accepted outcome costs here is oversight, and a model that cost nothing would still leave 52.50 of the 55.75. And the owner is asked for half an hour more than the owner has, so 12.5% of the designed oversight cannot be performed as designed, whatever the unit cost says. The figures are invented to show the arithmetic; `lean-ai/tools/oversight.py` recomputes them and checks each one against this page.
 
 When the load passes one, the choice is the owner's or the management body's: fewer items, a better specification, more qualified hours or an accepted risk, with the name of the person who accepted it (the paper's Appendix C). Read the arithmetic with the paper's own limits (its Section 8.5). It has no term for errors that pass unseen, so it is read beside the material defects of the minimum result set. It counts hours and not competence. It is read at the peak, because work arrives in bursts. It cannot see one person who both operates and oversees a workflow. And it does not set the threshold. In the paper's words, "It has no equilibrium and it proves nothing."
+
+### The owner as a queue
+
+The oversight load D / O is a utilization: the share of the owner's qualified hours the workflows take. Read it as a single server's load and two results apply. Little's law says the items waiting equal the rate at which they arrive times the time each waits, for long-run averages when the means are finite [L1]; over a finite log it holds exactly, so a backlog can always be turned into a lead time. Kingman's approximation says the wait grows with the load as ρ / (1 − ρ) and with the variability of arrivals and of review time [K1]. Bartolucci and Vivo apply the same approximation to AI-assisted work and find two further things [B1]. AI can rescue a queue on the mean and damage it on the variance, because a thin tail of costly rework lengthens waits even when the average task gets faster. And under congestion a reviewer rationally checks less, so more drafts pass unchecked when load is highest. Their model has one pool of attention and no owner who must accept the work; this module adds the owner. It also differs on the reviewer's response to congestion. In their model, checking less under load is the rational choice of a reviewer pricing their own time. In Lean AI the depth of review is a tolerance set by consequence before the run, under the Tolerances primitive of **GRCnext™**, and congestion is met by drawing less work (the release rule of section 5), not by checking less. Their own calibration shows why: AI helps most when the manual queue is near saturation, which is where scrutiny drifts down unless it was fixed in advance. (Their r is review hours per draft; in this module r is the review fraction.)
+
+**An illustration, with illustrative figures.** An owner can review 10 items a day, so one review takes a tenth of a day. At a load of 0.80 the wait before review is 0.40 days when items arrive as a random stream and 1.00 days when drafts are released in batches. At 0.90 it is 0.90 and 2.25 days, with 20.3 items waiting when batched. At 0.95 it is 1.90 and 4.75 days, with 45.1 items waiting. `lean-ai/tools/flow.py` recomputes the figures and checks each one against this page.
+
+Three things the illustration shows. A load below one is not a safe load: the owner is the reason work waits well before the hours run out. And variability costs as much as volume: batched release multiplies the wait by 2.5 at every load. AI tends to deliver in bursts, so leveling its release is a control in its own right. And, on [B1]'s finding, a high load raises escapes as well as waits: the planning ceiling protects the relied-upon outcome, not only the lead time.
+
+**The planning ceiling is 0.8.** On the author's ruling of 1 December 2026, a design whose peak oversight load exceeds 0.8 is reported as over the ceiling, and the same choices as above follow: fewer items, a better specification, more qualified hours or an accepted risk, with the name of the person who accepted it. The figure is the author's planning choice, not one taken from a source, and the first Servant's Run is where it is first tested.
+
+### The Owner's Ledger
+
+The measures of this section and of section 5 are read together on one page: a ledger for one named owner and one week or month. On the author's ruling of 1 December 2026 it is this module's one summary instrument. It adds no measure. Every line is defined in this section or the next, and the ledger only sets them side by side.
+
+| Column | The question | The lines | Defined in |
+|---|---|---|---|
+| Time | Where did the owner's hours go? | Detection minutes, acceptance minutes and standing hours, against the qualified hours O | [Detection and acceptance](#when-review-is-the-bottleneck); [The owner's hours](#the-owners-hours) |
+| Acceptance | What did the owner stand behind, and did it hold? | Accepted, refused, abandoned and unresolved; escapes found; cost per accepted outcome and per relied-upon outcome | Section 4; [Escapes and the relied-upon outcome](#escapes-and-the-relied-upon-outcome) |
+| Flow | Did work wait for the owner? | Oversight load D / O against the ceiling of 0.8; items waiting; the wait | [The owner as a queue](#the-owner-as-a-queue) |
+
+The time column is Drucker's record [DR1], kept for one owner. The ledger is fourth on the Servants' [slate](./lean-ai/tiny-servants/README.md#the-slate), to be built as a script with no model in it.
+
+**The illustration again, as a ledger.** The month above, on one page. Initial review and correction are counted here as detection and final approval as acceptance. That simplifies: W16's categories are mostly, not wholly, one or the other.
+
+| Column | Line | Figure |
+|---|---|---:|
+| Time | Detection: initial review 100, correction and re-review 50 | 150 minutes |
+| Time | Acceptance: final approval | 30 minutes |
+| Time | Standing review | 1.0 hour |
+| Time | Demanded, D, against qualified hours, O | 4.0 against 3.5 hours |
+| Acceptance | Accepted, refused and abandoned, of 10 attempted | 8, 1 and 1 |
+| Acceptance | Escapes found by the audit | 1 |
+| Acceptance | Cost per accepted outcome and per relied-upon outcome | 55.75 and 80.75 |
+| Flow | Oversight load, against the ceiling of 0.8 | 1.14, over the ceiling |
+| Flow | Items waiting, and the wait | Not steady: above a load of one the backlog grows every period |
+
+One reading of the page: 83.3% of the review minutes went to finding what was wrong, which is where a check built into the step can take minutes off. The 30 minutes of acceptance are the owner's, and they stay. The figures are invented; `lean-ai/tools/flow.py` recomputes them and checks each one against this page. A one-session [exercise](./lean-ai/ledger-exercise.md), drafted for a graduate class, works a second invented example.
+
+The ledger records where the work now is. Producing a first version gets cheaper, and deciding, checking and answering for it become the larger part of the job. Nate B. Jones makes the labor-market case for the same shift in "You Learned AI. Now the Job Is Changing." (Nate's Newsletter, 1 December 2026). The post is paid, and recommended [N1]. It describes a log of exceptions that records the situation, the decision it required, who made it and what that person needed to know. The ledger's time column adds the minutes, which that log does not record; the minutes column is this module's addition. The post begins from job cuts and deferred hiring. This module is not about headcount, and a reader acting on staffing needs employment counsel.
 
 ### Reading a vendor's usage analytics
 
@@ -224,7 +276,17 @@ The ceiling is the better case. Amdahl holds the workload fixed. When the AI is 
 
 Lean AI moves the ceiling by lowering the review cost of each accepted outcome, never by removing review. The definition of done is set before the work. Each step carries its own check, so that the owner's minutes go to the items that need a person. The depth of review follows the consequence of the item, as the Tolerances primitive of **GRCnext™** already provides. Work is drawn by the owner's capacity and not pushed at it. In the illustration, halving review to 10 minutes brings the item to 18 minutes and the speedup to 5.56x, past the old ceiling. Removing review would raise the figure further and leave no one to answer for the item. r is the price of the power to stop.
 
+**Detection and acceptance.** Not all of r is the price of the power to stop. Write r = r_d + r_a. Detection review, r_d, is the minutes spent finding what is wrong; it is inspection, and Deming's third point, to cease depending on inspection to achieve quality and to remove the need for inspection on a mass basis by building quality in from the start, applies to it [D1]. Acceptance review, r_a, is the minutes the owner needs to put a name to work that is already right: to confirm it serves the purpose and to be able to explain it. That is AOTL in minutes, and it stays. The ceiling that matters is 1 / r_a. Checks built into each step and Servants that find defects before the owner reads lower r_d; a design that lowers r_a is removing the owner. In W16's terms, initial review and correction are mostly r_d and final approval is mostly r_a; the first Servant's Run measures the split.
+
+**The human in the loop, distinguished.** Sangeet Paul Choudary calls the human in the loop a fallacy [C1], and one of his points explains why detection review decays. A reviewer who grades only how coherent an answer reads is not grading whether it is right, and an AI system's failures read as fluently as its successes. So detection belongs in checks that run before the owner reads, and it shrinks as those checks improve. The article is cited here to be distinguished on one point. It names accountable owners and builds its strongest examples on them, and it also lists people who stay accountable where AI cannot be trusted among the gap-filling roles it criticizes. On this module's split the two come apart: detection shrinks, and acceptance does not. What the article does not name is acceptance as an act, or the owner's power to stop. The article is paid. It is paraphrased here and not quoted, and none of its figures is used.
+
 Speedup is counted in accepted outcomes, not in outputs. A dashboard that reports drafts per hour reports the numerator of the wrong ratio. The figures here are illustrative; `lean-ai/tools/amdahl.py` recomputes them and checks each one against this page. The first Servant's Run is where r is to be measured for one workflow.
+
+### Drawing work at the owner's rate
+
+Goldratt gives "pulled, not pushed" an operating rule [G1]. He reads Ford, Ohno and his own method as four concepts: flow is the primary objective; a practical mechanism tells the operation when not to produce; local efficiencies are abolished; a focusing process balances the flow. The mechanisms differ in their base. Ford limited space, Ohno limited inventory and Goldratt limits time, releasing material only a set buffer before the order is due. In his drum-buffer-rope the constraint sets the beat, the buffer turns due dates into release dates and the rope ties release to the beat. Here the owner's acceptance review is the drum. Drafts are released at the rate the owner reviews, and keeping the model busy is a local efficiency, never a reason to release. The envelope's cap on items awaiting review (section 6) is the inventory form of the mechanism, Ohno's; a release date set a fixed buffer before the owner's review slot is the time form, Goldratt's. Capacity at the drum is raised first by simple actions: no owner minute goes to a defect a check could have caught. After that it is raised only through W22, with more qualified hours, or by narrowing the scope. Goldratt states a limit: drum-buffer-rope assumes that touch time is under a tenth of lead time, and he calls it inappropriate for project environments. Where the owner's review of one item is long against the time the item waits, the rule does not transfer.
+
+In the illustration above, a Servant pushing 30 drafts a day at an owner who reviews 10 leaves 100 unreviewed after a five-day week. Released at the owner's rate behind a one-day buffer, at most 10 ever wait. The release rule is a limit on items awaiting review, enforced where section 6 puts limits, in the host or gateway, and not in a prompt. The figures are illustrative; `lean-ai/tools/flow.py` recomputes them and checks each one against this page.
 
 ### What *Organizing Intelligence* models, and what it leaves out
 
@@ -250,13 +312,23 @@ The core rests on answerability, not on coordination. *The Boundary and the Limi
 
 ## 6. Put the resource envelope in the authorization
 
-Use W10 and the Take-Out service ticket to record maximum attempts, tool calls, wall time, concurrent work and expenditure. Separate an alert from an enforceable limit. Name the person authorized to change the envelope and the conditions for doing so.
+Use W10 and the Take-Out service ticket to record maximum attempts, tool calls, wall time, concurrent work, expenditure and items awaiting review. Separate an alert from an enforceable limit. Name the person authorized to change the envelope and the conditions for doing so.
 
 Enforce material limits in the host, gateway or equivalent control layer. A prompt promising not to overspend is not an expenditure control. Where calls run concurrently, reserve capacity or funds for in-flight work before authorizing more. Reconcile actual charges and uncertain outcomes afterwards. Test the enforcement mechanism in its deployment; this module contains no production gateway implementation.
 
 State what happens when a limit is reached: stop the AI activity, preserve its record and enter the authorized fallback. Do not remove the reviewer to make the budget fit. Do not route around a denied permission. A timeout leaves an action's outcome uncertain until reconciled, not automatically failed and safe to repeat.
 
 For a critical service, stopping an AI run does not terminate the organization's service obligation. Fund and staff the fallback before relying on the limit. An uneconomic task may be deferred or retired only by the person who has authority over that service and its obligations.
+
+### Five practice rules
+
+Five rules for a workflow in which a model chooses its own next step. They restate, in this module's terms, the author's study notes on Chapter 1 of *The Little Book of Agent Engineering* [LB1]. This module is their one home in the account; other pages point here. They are practice, and they add no rule to the Kitchen's method.
+
+1. **Procure the model, engineer the harness, and know which half you keep: capability is absorbed by the next model; control stays yours.** The permission boundary, the limits of this section and the stop are the half that is kept.
+2. **Default to the least autonomy.** Each step toward more autonomy is justified on the book's four questions, and the justification is recorded in the AI system inventory or the impact assessment.
+3. **Feedback is a control.** Tests, validators, schema checks and tool errors that say what went wrong are what make a long task reliable. They are detection built into the step (section 5). Where no verifier exists, autonomy is lower.
+4. **Reversibility sets the blast radius.** Work in copies, drafts and sandboxes. An action with no way back, such as sending, paying or deleting, goes through an approval point with a named person.
+5. **Every quality claim is a rate.** A model's output varies from run to run, so one good demonstration proves little. Acceptance criteria are stated as success rates over repeated trials (section 8).
 
 ## 7. Test the exit that the economics assumes
 
@@ -302,7 +374,21 @@ This supports a narrow conclusion: output consumption and acceptance can differ 
 
 **From v0.3.0.** `lean-ai/tools/amdahl.py` recomputes the illustrative figures of [When review is the bottleneck](#when-review-is-the-bottleneck), checks each against this page and writes `lean-ai/evidence/amdahl-illustration.json`, dated 29 November 2026 (KST). It needs no sources and changes nothing else.
 
+**From v0.4.0.** `lean-ai/tools/flow.py` recomputes the invented and illustrative figures of [Escapes and the relied-upon outcome](#escapes-and-the-relied-upon-outcome), [The owner as a queue](#the-owner-as-a-queue), [The Owner's Ledger](#the-owners-ledger) and [Drawing work at the owner's rate](#drawing-work-at-the-owners-rate), checks each against this page and writes `lean-ai/evidence/flow-illustration.json`, dated 6 December 2026 (KST). It needs no sources and changes nothing else.
+
 **Empirical enterprise validation: pending.** No new model benchmark and no enterprise pilot was run for this issue.
+
+### Five propositions, and what would count against each
+
+The bias check of section 10 asks for the result that would disprove the preferred story. On the author's ruling of 1 December 2026 the module's claims are stated as five propositions, each with the result that would count against it and the test that could produce that result. None has been tested. They are hypotheses.
+
+| # | Proposition | What would count against it | Tested by |
+|---|---|---|---|
+| 1 | The owner's attention is the binding constraint | A logged Run in which output and accepted outcomes rise together while the owner's hours stay flat and escapes do not rise | The first Servant's Run |
+| 2 | A load below one is not a safe load: waiting rises before the hours run out | Waits that stay flat as D / O approaches 0.8 | The flow column of the Owner's Ledger, over four weeks |
+| 3 | The expensive minute is the one nobody spent: escapes cost more than the review that would have caught them | An escape audit that finds escapes cheaper per outcome than the review minutes saved | The escape audit of the pilot protocol |
+| 4 | Prevention shrinks detection, never acceptance: AI may lower detection, and only a Human accepts | A design that lowers r_a without a rise in escapes | Every Servant's Run, split by W16 category |
+| 5 | Work drawn at the owner's rate beats work pushed at the producer's rate | A pushed period with fewer escapes and shorter waits than a roped one | A pilot that alternates the two |
 
 ## 10. Operate and learn
 
@@ -323,6 +409,17 @@ Use the Service Record to identify who gained time and who inherited more work. 
 - [O1] Alex Imas, Andrew Koh and Shane Legg, [*Organizing Intelligence*](https://arxiv.org/abs/2611.05417), arXiv:2611.05417v1 [econ.TH], submitted 31 October 2026, CC BY 4.0; the arXiv page read in the browser and the PDF read on 29 November 2026 (KST). Page numbers are the paper's printed pages. The authors present scenarios, not forecasts. Cited to be distinguished, not as support.
 - [Q1] Son-U Michael Paik, [*The Core and the Capability*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-core-and-the-capability.md), AI-Governance-Academy, 15 November 2026, Sections 3 and 4: the reading of Quinn and Drucker used here, on that essay's own source basis.
 - [A1] Son-U Michael Paik, "The Rise and Fall of the Middle Manager.", LinkedIn post and its four comments, 29 November 2026 (KST); quoted from the text as posted.
+- [A2] Son-U Michael Paik, "Drucker never wrote about agentic AI. He never needed to.", LinkedIn post, 12 March 2026 (KST), and "Less Taylor. More Drucker.", LinkedIn post, 10 November 2026 (KST). Titles and dates as checked against the author's archive of his posts on 1 December 2026 (KST). Named here, not quoted.
+- [DR1] Peter F. Drucker, *The Effective Executive* (1967), chapter 2, "Know Thy Time", p. 25 in the HarperBusiness Essentials edition (ISBN 0-06-083345-9). The passage was confirmed by the author, who has read the book, and the page in an online scan of that edition on 1 December 2026 (KST). Paraphrased, not quoted.
+- [L1] John D. C. Little, "A Proof for the Queuing Formula: L = λW", *Operations Research* 9(3), 383 to 387 (1961), doi:10.1287/opre.9.3.383; the abstract read on 1 December 2026 (KST). Little's "Little's Law as Viewed on Its 50th Anniversary", *Operations Research* 59(3), 536 to 549 (2011), for exactness over a finite interval.
+- [K1] J. F. C. Kingman, "The single server queue in heavy traffic", *Proceedings of the Cambridge Philosophical Society* 57(4), 902 to 904 (1961), doi:10.1017/s0305004100036094, as the origin. Not read. The three-factor form is stated, with its origin in that paper, in [B1], Section 4.2.2, Eq. 21, which is cited for it.
+- [B1] Silvia Bartolucci and Pierpaolo Vivo, [*Queue & AI: When Faster Tasks Slow Down the Workflow*](https://arxiv.org/abs/2605.27202), arXiv:2605.27202 [cs.CY], submitted 26 May 2026. Sections 1 to 3 (introduction, results, discussion and conclusion) read in full in the browser on 1 December 2026 (KST); the derivations in section 4 not checked line by line. Cited as support, and distinguished on the reviewer's response to congestion.
+- [G1] Eliyahu M. Goldratt, "Standing on the shoulders of giants: production concepts versus production applications. The Hitachi Tool Engineering example", *Gestão & Produção* 16(3), 333 to 343 (2009), [doi:10.1590/S0104-530X2009000300002](https://doi.org/10.1590/S0104-530X2009000300002), open access; read in full in the browser on 6 December 2026 (KST). Cited for the four concepts of flow, for drum-buffer-rope and for its stated limit, without quotation. Goldratt and Fox, *The Race* (1986), and Goldratt's statement of the five focusing steps (1990) were not read and are not cited.
+- [F1] Armand V. Feigenbaum, "Total Quality Control", *Harvard Business Review* 34(6) (1956), for the four quality-cost categories. Attribution confirmed in secondary sources on 1 December 2026 (KST); the original not read.
+- [D1] W. Edwards Deming, *Out of the Crisis* (MIT Center for Advanced Engineering Study, 1986), point 3 of the fourteen points, at pp. 23 to 24 as cited by the W. Edwards Deming Institute, whose [page of the fourteen points](https://deming.org/explore/fourteen-points/) was read in the browser on 6 December 2026 (KST) and is the source of the wording relied on here. The book itself was not opened. Library catalogs date the book 1986; MIT Press describes the work as originally published in 1982, the year of Deming's *Quality, Productivity, and Competitive Position* from the same publisher. That the 1986 book revises the 1982 one is an inference.
+- [C1] Sangeet Paul Choudary, ["The 'Human-in-the-Loop' Fallacy"](https://hbr.org/2026/11/the-human-in-the-loop-fallacy), *Harvard Business Review* (digital), 2 November 2026; read in full in the browser on 6 December 2026 (KST). A paid article: it is paraphrased and not quoted, and none of its figures is used. The sources it relies on were not opened. Cited for one point and to be distinguished.
+- [N1] Nate B. Jones, ["You Learned AI. Now the Job Is Changing."](https://natesnewsletter.substack.com/p/how-ai-is-changing-jobs), Nate's Newsletter (Substack), 1 December 2026; read in full on 6 December 2026 (KST). A paid post: the public page shows a preview under the title "How AI Is Changing Jobs: 10 Shifts for Your 2027 Career". It is paraphrased and not quoted, and none of its figures is used. Its public companion video is ["How To Survive The Next Year Of AI At Work. 10 Changes I'm Seeing Inside Companies."](https://youtu.be/GHqxg1NWgZE), AI News & Strategy Daily; title and channel confirmed on 6 December 2026 (KST), the video not watched.
+- [LB1] Giuseppe A. Paleologo, *The Little Book of Agent Engineering*, credited "Gappy + Agents" (14 November 2026), shared in his public [LinkedIn post](https://www.linkedin.com/feed/update/urn:li:ugcPost:7527881140511068160/): Chapter 1 and its summary, and Section 1.5 for the book's four questions. The five rules restate the author's study notes on that chapter, and the book's wording is not reproduced. Its Chapter 10, on success rates, is not yet read and is not relied on.
 - [E1] [GRCnext prompt evaluation cases](https://github.com/rolldabones/GRCnext-Copilot/blob/main/tests/prompt-evaluation-cases.md), R2 of 27 October 2026, and associated run manifests and transcripts. The captured inventory and the calculations are under [lean-ai/evidence/](./lean-ai/README.md).
 - [Kitchen method](https://github.com/rolldabones/slow-ai-kitchen/blob/main/README.md); [F24](https://github.com/rolldabones/slow-ai-kitchen/blob/main/primer-workbook/artifacts/F24-cost-model-and-unit-economics-sheet.md); [W15](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/30-w15-measurement-protocol.md); [W16](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/31-w16-case-observation-record.md); [W17](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/32-w17-results-and-business-value.md); [Service Record](https://github.com/rolldabones/slow-ai-kitchen/blob/main/service-record.md); [Take-Out](https://github.com/rolldabones/slow-ai-kitchen/blob/main/take-out-delivery-and-vending-machines.md).
 - [Computational Drafting](https://github.com/rolldabones/computational-drafting); [Definition of Done: Trade-Offs](https://github.com/rolldabones/definition-of-done/blob/main/05-trade-offs.md); [GRCnext methodology](https://github.com/rolldabones/GRCnext-Copilot/blob/main/methodology/method-and-logic.md).

@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-06 (KST)",
+  "status": "invented and illustrative figures; arithmetic only; not a measurement",
+  "source": "lean-ai.md v0.4.0 and lean-ai/ledger-exercise.md",
+  "formulas": {
+    "cost per relied-upon outcome": "(case-processing cost + escapes x cost per escape) / outcomes accepted",
+    "wait (Kingman)": "rho / (1 - rho) x (ca^2 + cs^2) / 2 x review time; ca^2 = 1 random stream, 4 batched; cs^2 = 1",
+    "items waiting (Little)": "arrival rate x wait",
+    "oversight load": "D / O"
+  },
+  "figures": {
+    "lean-ai.md, Escapes and the relied-upon outcome": {
+      "accepted outcomes": "8",
+      "escapes found": "1",
+      "cost per escape": "200.00",
+      "cost per accepted outcome": "55.75",
+      "cost per relied-upon outcome": "80.75",
+      "rise over the accepted figure": "44.8%",
+      "rise from a fivefold model price": "23.3%"
+    },
+    "lean-ai.md, The owner as a queue": {
+      "reviews a day": "10",
+      "planning ceiling": "0.8",
+      "load 0.80": "0.80",
+      "load 0.80: wait in days, random stream": "0.40",
+      "load 0.80: wait in days, batched": "1.00",
+      "load 0.90": "0.90",
+      "load 0.90: wait in days, random stream": "0.90",
+      "load 0.90: wait in days, batched": "2.25",
+      "load 0.90: items waiting when batched (Little)": "20.3",
+      "load 0.95": "0.95",
+      "load 0.95: wait in days, random stream": "1.90",
+      "load 0.95: wait in days, batched": "4.75",
+      "load 0.95: items waiting when batched (Little)": "45.1",
+      "batched wait over random-stream wait": "2.5"
+    },
+    "lean-ai.md, The Owner's Ledger": {
+      "initial review, minutes": "100",
+      "correction and re-review, minutes": "50",
+      "detection, minutes": "150",
+      "acceptance, minutes": "30",
+      "standing review, hours": "1.0",
+      "D, hours": "4.0",
+      "O, hours": "3.5",
+      "attempted": "10",
+      "accepted": "8",
+      "cost per accepted outcome": "55.75",
+      "cost per relied-upon outcome": "80.75",
+      "oversight load": "1.14",
+      "planning ceiling": "0.8",
+      "share of review minutes that was detection": "83.3%"
+    },
+    "lean-ai.md, Drawing work at the owner's rate": {
+      "drafts a day": "30",
+      "reviews a day": "10",
+      "pushed: unreviewed after a five-day week": "100",
+      "released at the owner's rate: most items ever waiting": "10"
+    },
+    "ledger-exercise.md, The worked example": {
+      "notes a month": "240",
+      "hours by hand": "120",
+      "gross hours removed": "100",
+      "detection review added": "24",
+      "acceptance added": "8",
+      "exceptions added": "8",
+      "upkeep added": "4",
+      "oversight hours added": "44",
+      "net capacity": "56",
+      "escapes": "5",
+      "hours to correct the escapes": "10",
+      "net capacity after escapes": "46",
+      "owner: hours demanded": "20",
+      "owner: qualified hours": "22",
+      "owner: load": "0.91",
+      "at 360 notes: hours demanded of the owner": "28",
+      "at 360 notes: load": "1.27",
+      "at 360 notes: governed share": "78.6%"
+    }
+  },
+  "displayed figures absent from their section": {}
+}

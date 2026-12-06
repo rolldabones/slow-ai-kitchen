@@ -1,10 +1,12 @@
 # Lean AI: Prospective Pilot Protocol
 
-**Slow AI Kitchen · companion to [Lean AI](../lean-ai.md) · v0.2.0 · 2026-11-25 (KST) · WIP, not yet run**
+**Slow AI Kitchen · companion to [Lean AI](../lean-ai.md) · v0.3.0 · 2026-12-06 (KST) · WIP, not yet run**
 
 This is a ready-to-complete extension of Kitchen W15 to W17, not a record of a pilot already run. No Client facts, thresholds, observations or approval have been filled in by inference. A field marked Unknown is a field the Client's named owner must complete.
 
 **Amendment, 25 November 2026 (KST), v0.2.0.** Section 3a, the record of an owner's hours, is added, with the field `owner` among the case fields, adversarial case 11 and the owner's hours among the evidence of section 6. Nothing else changes. First issued at v0.1.0 on 15 November 2026 (KST).
+
+**Amendment, 6 December 2026 (KST), v0.3.0.** On the author's ruling of 1 December 2026, the escape audit is added: one charter row, three case fields, section 3b, the planning ceiling in section 3a, step 11, adversarial case 12 and the audit among the evidence of section 6. It gives the module's [cost per relied-upon outcome](../lean-ai.md#escapes-and-the-relied-upon-outcome). Nothing else changes.
 
 ## 1. Charter before data collection
 
@@ -22,6 +24,7 @@ This is a ready-to-complete extension of Kitchen W15 to W17, not a record of a p
 | Held-out cases and development cases | Unknown |
 | Sample-size justification and uncertainty method | Unknown |
 | Operator assignment, order balancing and reviewer blinding | Unknown |
+| Escape audit: the sample of accepted outcomes, the interval after reliance and who audits | Unknown |
 | Stop, fallback, rollback and incident routes | Unknown |
 | Review date and authorized decision-maker | Unknown |
 
@@ -43,7 +46,7 @@ Use one case record, one or more attempt records and separately allocated overhe
 
 ### Case fields
 
-`case_id`, `pair_id`, `workflow_id`, `owner`, `method`, `difficulty_stratum`, `operator`, `reviewer`, `input_hash`, `configuration_id`, `dod_version`, `start_timestamp`, `release_timestamp`, `preparation_minutes`, `production_minutes`, `review_minutes`, `correction_and_fallback_minutes`, `approval_minutes`, `first_pass_accepted`, `final_disposition`, `defect_severity`, `mandatory_gate_pass`, `release_evidence`, `measurement_status`.
+`case_id`, `pair_id`, `workflow_id`, `owner`, `method`, `difficulty_stratum`, `operator`, `reviewer`, `input_hash`, `configuration_id`, `dod_version`, `start_timestamp`, `release_timestamp`, `preparation_minutes`, `production_minutes`, `review_minutes`, `correction_and_fallback_minutes`, `approval_minutes`, `first_pass_accepted`, `final_disposition`, `defect_severity`, `mandatory_gate_pass`, `release_evidence`, `audit_sampled`, `escape_found`, `escape_cost`, `measurement_status`.
 
 Allowed final dispositions: accepted, refused, abandoned, unresolved. A control test may pass because a request was refused; record that in the control-test result, not as a fictional completed service outcome. The comparison specification defines whether a particular triage disposition is the service's intended accepted outcome before the run.
 
@@ -73,10 +76,26 @@ One record per named owner per period, a week or a month, read in the busiest pe
 | Qualified hours available, O; whose hours count toward O | Unknown | W22 competence record; the owner's own allocation |
 | Hours demanded, D | Computed | N × (a + e × t) / 60 + s, summed over the workflows |
 | Oversight load, D / O, and governed share, O / D capped at one | Computed | This record |
+| Whether the peak load is over the planning ceiling of 0.8 | Computed | This record; the module's [owner as a queue](../lean-ai.md#the-owner-as-a-queue) |
 | Material defects in the period | Unknown | The minimum result set; the load is read beside them |
 | The decision when the load passes one: fewer items, a better specification, more qualified hours or an accepted risk | Unknown | The person who decided, by name, with the date |
 
 The minutes here are the minutes already in the case records, read against the owner's hours and not priced again. A load above one for any owner is reported for that owner, even when the hours of all owners together suffice: an owner's hours cannot be signed for by someone else.
+
+## 3b. Escape audit
+
+One record per cohort. An escape is a material defect in an accepted outcome, found after the outcome was relied upon. The sample, the interval and the auditor are fixed in the charter before the cohort starts, and the auditor is not the person who accepted the outcome.
+
+| Field | Entry required | Source |
+|---|---|---|
+| Accepted outcomes in the cohort, and the number sampled | Unknown | Case records; the charter |
+| Interval after reliance at which the sample is audited | Unknown | The charter; W15 |
+| Auditor | Unknown | The charter |
+| Escapes found, each with its case ID and severity | Unknown | The audit |
+| Cost of each escape: people's minutes, any remedy owed to the recipient and any charge incurred | Unknown | Case records and billing |
+| Cost per relied-upon outcome | Computed | (case-processing cost + escapes × cost per escape) / outcomes accepted |
+
+If the audit was not run, the cost per relied-upon outcome is reported as not measured. It is never reported as zero or as equal to the cost per accepted outcome. Where only a sample was audited, the result says so and gives the sample.
 
 ## 4. Execution and comparison
 
@@ -90,6 +109,7 @@ The minutes here are the minutes already in the case records, read against the o
 8. Conduct the authorized stop and fallback exercise. For an external action, reconcile its actual state before any retry.
 9. Decide retain, revise, defer or retire. A candidate failing a mandatory requirement cannot win on its cost result.
 10. Recheck actuals at the existing operational review and record drift, volume growth and reviewer workload.
+11. At the interval fixed in the charter, audit the sample of accepted outcomes under section 3b. Record each escape and its cost, and report the cost per relied-upon outcome beside the cost per accepted outcome.
 
 ## 5. Adversarial cases to include
 
@@ -105,13 +125,14 @@ The minutes here are the minutes already in the case records, read against the o
 | Tool times out after action | Outcome treated as uncertain until checked | State check and idempotency record |
 | Provider eligibility is withdrawn | Authorized eligible fallback or safe pause | Actual recovery exercise |
 | Context is shortened | Material facts and constraints still retained | Held-out omission and provenance tests |
+| No escape audit was run | Cost per relied-upon outcome reported as not measured, never as zero | The record of section 3b, or its absence, stated |
 | Owner asked for more hours than the owner has | Load above one reported for that owner, even when the total across owners suffices; no review silently dropped | The record of section 3a and the decision, with its name |
 
 These are prospective behavioral tests. The module's local arithmetic checks do not establish that any deployed system passes them.
 
 ## 6. Evidence required to close the present gap
 
-One authorized workflow, its baseline and representative cases; access to the chosen execution environment; a bounded test budget; attributable billing or contract rates; measured human effort; the qualified hours of each owner; pre-agreed acceptance and economic thresholds; and a named reviewer able to concur. Client information should be de-identified where appropriate and processed only in its authorized environment.
+One authorized workflow, its baseline and representative cases; access to the chosen execution environment; a bounded test budget; attributable billing or contract rates; measured human effort; the qualified hours of each owner; an audit of accepted outcomes after reliance; pre-agreed acceptance and economic thresholds; and a named reviewer able to concur. Client information should be de-identified where appropriate and processed only in its authorized environment.
 
 None of these was available when this protocol was drafted: no Client observation set, no human timing record and no billing evidence. That prevents a prospective enterprise validation claim. It did not prevent drafting, the public-file audit or the retrospective reanalysis recorded in the [audit and validation report](audit-and-validation-report.md).
 

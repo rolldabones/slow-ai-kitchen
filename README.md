@@ -10,7 +10,7 @@ CEO, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.12.0 | 2026-12-06 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.13.0 | 2026-12-06 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
 A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, six derivation modules and Lean AI (in progress). It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
@@ -94,7 +94,7 @@ A 12-step governed AI methodology for professional work, from individual task di
 | [consultant-workbook.md](./consultant-workbook.md) | One Workflow, Thirty Days: the delivery instrument for a bounded engagement, with cadence, calendar, six instruments and twenty-six working records with Done when lines | You are delivering the method to a Client as a bounded engagement, or training the consultants who will |
 | [Consultant Workbook: reading index](./workbook/README.md) | The Consultant Workbook in 48 derived parts, one section or working record per file, verified to rebuild the single file byte for byte | You need one working sheet rather than the whole workbook |
 | [take-out-delivery-and-vending-machines.md](./take-out-delivery-and-vending-machines.md) | Operating companion for AI agents: three service patterns, a service ticket and receipt keyed to Informed Intent and a stop, reconcile and hand-back procedure | You are commissioning an agent run or maintaining a reusable agent service under the existing method |
-| [lean-ai.md](./lean-ai.md) | Operating module, a work in progress (WIP): the cost of one accepted outcome, counted once across every attempt and everyone's effort; oversight load per owner and the governed share; review as the serial fraction of Amdahl's Law; constrained model choice as a scenario; a resource envelope in the authorization; an exit that is tested. Connects W15 to W17, F22 and F24 and adds no step, gate, tier or doctrine | You must show what an AI-enabled workflow costs per accepted outcome, or whether it survives a narrower or dearer choice of models |
+| [lean-ai.md](./lean-ai.md) | Operating module, a work in progress (WIP): the cost of one accepted outcome, counted once across every attempt and everyone's effort; oversight load per owner and the governed share; review as the serial fraction of Amdahl's Law, split into detection and acceptance; escapes and the cost per relied-upon outcome; the owner as a queue and the Owner's Ledger; constrained model choice as a scenario; a resource envelope in the authorization; an exit that is tested. Connects W15 to W17, F22 and F24 and adds no step, gate, tier or doctrine | You must show what an AI-enabled workflow costs per accepted outcome, or whether it survives a narrower or dearer choice of models |
 | [Lean AI: Plan, Book, Tiny Servants and Evidence](./lean-ai/README.md) | The Lean AI working folder, all of it a work in progress (WIP): the plan and its log; the book in progress, *Slow AI, Lean AI: The Owner's Acceptance and the Power to Stop*; the Lean Tiny Servants, sample workflows specified and then run and tested one at a time; the pilot protocol (not yet run) and the dated evidence behind the module, the audit and validation report of 15 November 2026 with its derived records and the scripts that rerun them | You want to follow Lean AI as it is developed, are planning a Lean AI pilot or are checking what the module's evidence does and does not establish |
 | [coda.md](./coda.md) | Closing passage, reached by the coda sign at the end of the twelve steps: Rush's "Tom Sawyer" and Twain's *The Adventures of Tom Sawyer* read for the person the method needs, with Rush's integration of Anika Nilles as the model for bringing AI into a going concern; adds no step, gate, tier or doctrine and is not a derivation module | You have finished the method and want to be reminded who it needs you to be |
 
@@ -586,7 +586,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.12.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.13.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -608,7 +608,7 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.12.0 (2026-12-06)**.
+Current version: **v3.13.0 (2026-12-06)**.
 Patch release: a line in [What Slow AI Kitchen Is](#what-slow-ai-kitchen-is) on where the name Slow AI comes from, on the author's ruling of 1 December 2026. v3.10.1 named the missing term in [Lean AI](./lean-ai.md) as AOTL.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 

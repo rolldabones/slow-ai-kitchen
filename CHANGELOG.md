@@ -2,6 +2,19 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.13.0 (2026-12-06)
+
+Minor release: Lean AI unit 4 (`lean-ai/PLAN.md`, cycle 1), a module revision, on Michael Paik's rulings of 1, 4 and 6 December 2026 (KST). Shipped on Sunday 6 December 2026 by his ruling of that day, in place of the Wednesday session of 16 December 2026. The Kitchen's method is unchanged. Prepared with Claude, approved by Michael Paik.
+
+- **`lean-ai.md`, to v0.4.0:** the cost per relied-upon outcome and the escapes behind it; the owner as a queue, with a planning ceiling of 0.8; the Owner's Ledger, one page for one owner; review split into detection and acceptance; drawing work at the owner's rate, after Goldratt, with his stated limit; one more field in the resource envelope, the items awaiting review; five practice rules; five propositions, each with what would count against it; Drucker's time record named as a lineage. Sources gains eleven lines, each saying how far the source was read. Two paid sources, an article by Sangeet Paul Choudary and a post by Nate B. Jones, are cited, described and not quoted.
+- **`lean-ai/tools/flow.py`** (new) recomputes every new figure and checks each against its own subsection; **`lean-ai/evidence/flow-illustration.json`** (new) is its record. All figures are invented or illustrative.
+- **`lean-ai/pilot-protocol.md`, to v0.3.0:** the escape audit (section 3b), with a charter row, three case fields, a step and an adversarial case.
+- **`lean-ai/ledger-exercise.md`** (new): a one-session class exercise on the Owner's Ledger, in draft, with a second invented example.
+- **`lean-ai/proposals/`** (new, five files): the proposals of 1 December 2026 and the author's rulings on them, as written that day and kept as the dated record. Where a proposal and the module differ, the module governs.
+- **`lean-ai/book/README.md`:** the five propositions in the front matter; the contents in three parts, with no chapter added or dropped.
+- **`lean-ai/PLAN.md`:** the unit 4 log row, with the departure from rule 1 recorded; the backlog capped at six units and the rest parked and dated; three rows in the author's oversight log. **`lean-ai/README.md`**, to v0.4.0, lists the new files.
+- `README.md` title block, the Lean AI row of the file table, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.13.0. The Primer stays the dated edition v2.2.2. No doctrine, step, gate, tier, role or rule of the method is added, and no saving is claimed.
+
 ## v3.12.0 (2026-12-06)
 
 Minor release: one new section in the reference resources, on Michael Paik's ruling of 6 December 2026 (KST). Shipped with the monthly sweep. The method is unchanged. Prepared with Claude, approved by Michael Paik.
