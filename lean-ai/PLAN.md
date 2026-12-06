@@ -1,6 +1,6 @@
 # Lean AI: Plan and Log
 
-**Slow AI Kitchen · [Lean AI](../lean-ai.md) · the plan for this folder and the log of what has shipped · 2026-12-04 (KST) · WIP (work in progress)**
+**Slow AI Kitchen · [Lean AI](../lean-ai.md) · the plan for this folder and the log of what has shipped · 2026-12-06 (KST) · WIP (work in progress)**
 
 Lean AI is being developed in the open, one unit a week. This page says what is being built, in what order and under what rules, and it logs each unit as it ships. It is a plan, so it will change, and each change is dated in the log.
 
@@ -26,7 +26,7 @@ This is a hypothesis. The only figures behind it so far are the invented ones in
 
 ## The rules of the work
 
-1. **One unit a week, on Sundays** (Korea Standard Time, KST), from 29 November 2026; on Wednesdays before that. A unit is one chapter, one stage of one Servant or one revision of the module.
+1. **One unit a week, on Wednesdays, 21:00 to 22:00** (Korea Standard Time, KST), from 9 December 2026, a session of one hour; on Sundays from 29 November to 6 December 2026, and on Wednesdays before that. A unit is one chapter, one stage of one Servant or one revision of the module.
 2. **One unit in progress at a time.** A unit that is not finished carries to the next week, and nothing new starts until it ships.
 3. **The author reads every unit before it ships.** A unit he has not read does not ship. A skipped week is skipped, not doubled.
 4. **Nothing here claims a saving.** A savings claim needs a pilot run under the [pilot protocol](pilot-protocol.md) and reported whatever its result.

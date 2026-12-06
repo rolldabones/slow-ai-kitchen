@@ -2,6 +2,14 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.12.0 (2026-12-06)
+
+Minor release: one new section in the reference resources, on Michael Paik's ruling of 6 December 2026 (KST). Shipped with the monthly sweep. The method is unchanged. Prepared with Claude, approved by Michael Paik.
+
+- **`restaurant-resources.md`:** a new section, *Enforcement Guidance*, with the United States entry for the Attorney General's memorandum of 3 December 2026, *Prosecutorial Considerations and Evaluation of Corporate Compliance Programs Involving Super Intelligence*, linked to the Department of Justice's own copy; a mapping to the Feast marked as the author's; and a pointer to the US guide in ai-governance-for-boards as the account's canonical note. The currency line records the addition.
+- **`lean-ai/PLAN.md`, rule 1:** the weekly unit is on Wednesdays, 21:00 to 22:00 KST, from 9 December 2026 (Michael Paik's schedule rulings of 5 and 6 December 2026); the Sunday sessions of 29 November to 6 December 2026 stay in the log as they ran.
+- `README.md` title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.12.0. The Primer stays the dated edition v2.2.2.
+
 ## v3.11.1 (2026-12-04)
 
 Patch release: capitalization only, on Michael Paik's ruling of 4 December 2026 (KST). Prepared with Claude, approved by Michael Paik.

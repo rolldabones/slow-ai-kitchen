@@ -1,6 +1,6 @@
 # Reference Resources for the Restaurant
 
-> **Regulatory currency:** the legal and standards claims in this file were verified against primary and official sources on 14 July 2026 (KST), except where a status note below carries a later date. The EU entry was updated on 13 August 2026 (KST); the Korea and NIST entries were re-verified on 17 August 2026 (KST); the Singapore entry was added and the ISO entries were re-read against iso.org on 11 October 2026 (KST); on 15 October 2026 (KST) the EU timeline sentence was struck and re-pointed to the account's canonical note, the NIST IR 8286 and SP 800-160 entries, the paywall sentence, the AI Standards Hub entries and the MAS transition sentence were corrected, each marked in place; on 20 October 2026 (KST) the ISO/IEC 27701 description, the NIST IR 8286D and SP 800-161 citations, the Korea Act and Decree dates and the operative provision for the EU Article 50(2) transition were corrected. Each status note carries its own verification date and controls over this line. Verify again before relying on this file in client-facing or regulatory submissions.
+> **Regulatory currency:** the legal and standards claims in this file were verified against primary and official sources on 14 July 2026 (KST), except where a status note below carries a later date. The EU entry was updated on 13 August 2026 (KST); the Korea and NIST entries were re-verified on 17 August 2026 (KST); the Singapore entry was added and the ISO entries were re-read against iso.org on 11 October 2026 (KST); on 15 October 2026 (KST) the EU timeline sentence was struck and re-pointed to the account's canonical note, the NIST IR 8286 and SP 800-160 entries, the paywall sentence, the AI Standards Hub entries and the MAS transition sentence were corrected, each marked in place; on 20 October 2026 (KST) the ISO/IEC 27701 description, the NIST IR 8286D and SP 800-161 citations, the Korea Act and Decree dates and the operative provision for the EU Article 50(2) transition were corrected; the United States enforcement guidance entry was added on 6 December 2026 (KST). Each status note carries its own verification date and controls over this line. Verify again before relying on this file in client-facing or regulatory submissions.
 
 *How to read corrections.* Struck text (~~like this~~) is a superseded statement kept in place beside its correction, so a reader of an earlier version can see what changed; the correction carries its date.
 
@@ -205,6 +205,28 @@ IMDA, Starter Kit for Testing LLM-Based Applications for Safety and Reliability 
 NIST, AI Risk Management Framework, AI 100-1 (fn 31, 51): `https://doi.org/10.6028/NIST.AI.100-1`
 
 > **Status note (11 October 2026, KST):** Verified against the Guidelines PDF linked from the MAS page above, 30 pages, dated 7 October 2026 on every page. Not yet in effect; the first compliance date is 7 October 2027. MAS states that the Guidelines will be updated or augmented as necessary (para 1.12).
+
+---
+
+## Enforcement Guidance
+
+Guidance a prosecutor uses to judge a compliance program after something has gone wrong. It is not primary law and imposes no obligation. It tells the Restaurant which questions it will be asked, and so which records it must be able to produce.
+
+---
+
+### United States: Department of Justice, compliance programs involving AI
+
+**Prosecutorial Considerations and Evaluation of Corporate Compliance Programs Involving Super Intelligence**, memorandum of the Attorney General to all component heads and United States Attorneys, 3 December 2026, with attached guidance (nine pages). "Super Intelligence" (SI) is the executive branch's term for AI under Executive Order 14434 of 29 September 2026, defined by the statutory definition of AI at 15 U.S.C. § 9401(3). The guidance supplements Justice Manual 9-28.800 and the Criminal Division's *Evaluation of Corporate Compliance Programs* (updated September 2024), creates no new legal obligation and requires no particular technology, testing method, recordkeeping procedure or compliance structure.
+
+It asks the three familiar questions of an AI use: is the program well designed; is it adequately resourced and empowered; does it work in practice. Prosecutors examine what the company authorized the AI to do and who oversaw it, whether the records allow a reliable reconstruction of the human instructions and decisions around the AI and of what the AI did, whether the AI or its authority can be restricted or disabled, and whether incentives reward lawful use. Delegating a task to AI does not insulate the company or its people.
+
+Read against the Feast (the author's mapping, not anything the Department states): the authorization is the deployment policy and authorized tool registry of Step 10, Gate 8, with the AI Owner named there; reconstruction is the evidence the operational audit of Step 12, Gate 10 relies on; restriction is the hard-stop conditions and risk acceptance authority the [Consultant Workbook](consultant-workbook.md) records; and the named owner is Final Liability.
+
+Memorandum (justice.gov, scanned PDF): `https://www.justice.gov/opa/media/1475421/dl?inline`
+Press release 26-1430: `https://www.justice.gov/opa/pr/department-justice-super-intelligence-task-force-issues-guidance-corporate-compliance`
+For the federal layer as it stands, the account's canonical note is the [US jurisdiction guide](https://github.com/rolldabones/ai-governance-for-boards/blob/main/05-jurisdictions/us.md#federal-enforcement-how-a-prosecutor-will-judge-the-program) in ai-governance-for-boards, which governs where this entry and it differ.
+
+> **Status note (6 December 2026, KST):** Read in full from the scan the Department published, which has no text layer. The Department's task force may revise it as fact patterns and the technology develop.
 
 ---
 
