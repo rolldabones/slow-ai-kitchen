@@ -2,6 +2,13 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.13.1 (2026-12-08)
+
+Patch release: Step 9 names its test and says how to judge an agent's part of the work, on Michael Paik's ruling of 8 December 2026 (KST). The repository has already released in December; this one ships now by his ruling, as an exception to one release a month. Prepared with Claude, approved by Michael Paik.
+
+- **`README.md`, Step 9, Open the Pass:** the test of ownership is named the Whiteboard Test; its wording is otherwise unchanged. One paragraph is added for work in which an agent took part: judge it by its actions, in three questions (what it asked to do and was allowed to do, what the authorizing human intended before it ran, what care was taken), with the agent's account of its own reasoning treated as a lead. It points to the new section of Chapter 13 of *Final Liability Rests with the Human* (v1.12.12), which carries the argument and the sources.
+- `README.md` title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.13.1. The Primer stays the dated edition v2.2.2. No doctrine, step, gate, tier or role is added.
+
 ## v3.13.0 (2026-12-06)
 
 Minor release: Lean AI unit 4 (`lean-ai/PLAN.md`, cycle 1), a module revision, on Michael Paik's rulings of 1, 4 and 6 December 2026 (KST). Shipped on Sunday 6 December 2026 by his ruling of that day, in place of the Wednesday session of 16 December 2026. The Kitchen's method is unchanged. Prepared with Claude, approved by Michael Paik.

@@ -10,7 +10,7 @@ CEO, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.13.0 | 2026-12-06 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.13.1 | 2026-12-08 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
 A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, six derivation modules and Lean AI (in progress). It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
@@ -314,7 +314,9 @@ Evidence for this rule is recorded in [Karpathy's Kitchen](./karpathys-kitchen.m
 
 Make the human decision. The pass is the final counter between the kitchen and the dining room. The chef stands there, reviews every plate and approves it before service. Nothing leaves without passing the pass. Here, the human reviews the verified deliverable and makes the release decision. Release or act only within defined scope.
 
-The release carries a test of ownership. The owner can stand at a whiteboard and explain to another human what was done, how and why, including what was tried and rejected, with no model in the room. If not, the work is not owned, however good the output looks. The listener must come equally prepared: an explanation no one is equipped to question is a performance, not a check. Logs show what the model did; the exchange shows whether the humans understood it.
+The release carries a test of ownership, the Whiteboard Test. The owner can stand at a whiteboard and explain to another human what was done, how and why, including what was tried and rejected, with no model in the room. If not, the work is not owned, however good the output looks. The listener must come equally prepared: an explanation no one is equipped to question is a performance, not a check. Logs show what the model did; the exchange shows whether the humans understood it.
+
+Where an agent did part of the work, judge it by its actions and do not psychoanalyze it. Ask three questions, in this order. What did it ask to do, and what was it allowed to do? The log answers. What did the human who authorized it intend, before it ran? The authorization answers, if it was written down. What care was taken? The evidence and validation log from Step 8 shows what was checked, and the Whiteboard Test shows whether the owner can explain it. The agent's account of its own reasoning is a lead to follow and settles none of the three. The reasoning behind the order, with the law of mens rea and negligence, is in [Chapter 13 of the book](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip/blob/main/manuscript/14-chapter-13-agents-have-no-reputational-skin-in-the-game.md#do-not-psychoanalyze-the-agent).
 
 Then review the result: did it achieve the objective, did AI help, where did risk surface and what control should change next time? This post-action review is not a formality. It is the prep list for the next service, and for any organization deploying AI at scale, it is the direct input into Steps 10 through 12.
 
@@ -586,7 +588,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.13.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.13.1. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -608,7 +610,7 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.13.0 (2026-12-06)**.
+Current version: **v3.13.1 (2026-12-08)**.
 Patch release: a line in [What Slow AI Kitchen Is](#what-slow-ai-kitchen-is) on where the name Slow AI comes from, on the author's ruling of 1 December 2026. v3.10.1 named the missing term in [Lean AI](./lean-ai.md) as AOTL.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 
