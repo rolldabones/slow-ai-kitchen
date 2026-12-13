@@ -2,6 +2,16 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.13.2 (2026-12-13)
+
+Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO, as his LinkedIn profile already reads. No step, gate, tier, role or principle changes, so patch. A further December release, on his ruling of 13 December 2026, as an exception to one release a month. Prepared with Claude, approved by Michael Paik.
+
+- **Credit line, fifteen files** (`README.md`, `coda.md`, `coetzees-kitchen.md`, `consultant-workbook.md`, `federal-workforce-literacy-bridge.md`, `karpathys-kitchen.md`, `lean-ai.md`, `lean-ai/book/README.md`, `mondrians-kitchen.md`, `my-kitchen.md`, `newtons-kitchen.md`, `slow-ai-cookbook.md`, `take-out-delivery-and-vending-machines.md`, `wiszowatys-kitchen.md` and the derived `workbook/00-consultant-workbook.md`): "CEO, GRC Solutions Korea" now reads "Founder, GRC Solutions Korea".
+- **`README.md`, About the author:** "Founder and Chief Executive Officer of GRC Solutions Korea" now reads "the Founder of GRC Solutions Korea".
+- **The Primer's byline, on Michael Paik's ruling of 13 December 2026** (monolith and `primer/00`): "CEO, GRC Solutions Korea" now reads "Founder, GRC Solutions Korea". The Primer stays the dated edition v2.2.2: its text is otherwise unchanged and it does not re-version.
+- **Module mastheads do not move.** A credit-line edit is not a change of substance under the module masthead rule of 11 October 2026. No heading is added, removed or renamed. Each derived part changes exactly as its source, and no size in the `primer/` or `workbook/` index changes.
+- `README.md` title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`) and in `primer-workbook/README.md`, to v3.13.2. The Kitchen application carries these credit lines and follows at its next sync.
+
 ## v3.13.1 (2026-12-08)
 
 Patch release: Step 9 names its test and says how to judge an agent's part of the work, on Michael Paik's ruling of 8 December 2026 (KST). The repository has already released in December; this one ships now by his ruling, as an exception to one release a month. Prepared with Claude, approved by Michael Paik.

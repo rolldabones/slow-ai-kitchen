@@ -5,7 +5,7 @@
 *Workflows that are Human-made, for Easy Work, Simply Done.*
 
 **Son-U Michael Paik**
-CEO, GRC Solutions Korea
+Founder, GRC Solutions Korea
 
 *AI is a tool in the kitchen, not the chef.*
 

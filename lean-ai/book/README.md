@@ -7,7 +7,7 @@
 *A book in progress, written in the open inside Slow AI Kitchen. It is for the named owner: the person who answers for a workflow and its budget, and who has to stand behind what AI produces in that workflow's name.*
 
 **Son-U Michael Paik**
-CEO, GRC Solutions Korea
+Founder, GRC Solutions Korea
 [www.grcskorea.com](https://www.grcskorea.com)
 
 | Date | Status | License |

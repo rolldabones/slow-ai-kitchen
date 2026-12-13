@@ -7,7 +7,7 @@
 *An operating module of Slow AI Kitchen, for the business owner, the architect and the finance reviewer who must show what one accepted outcome costs, what that cost depends on and whether the service survives a narrower or dearer choice of models. It connects the measurement instruments the Kitchen already has. It replaces none of them.*
 
 **Son-U Michael Paik**
-CEO, GRC Solutions Korea
+Founder, GRC Solutions Korea
 [www.grcskorea.com](http://www.grcskorea.com)
 
 | Version | Date | Status | License |

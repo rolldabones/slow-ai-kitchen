@@ -5,7 +5,7 @@
 *A standalone add-on module to Slow AI Kitchen, for readers who build, or who are learning to. Karpathy's Kitchen derives the method from what the technology is. Newton's Kitchen derives it from what the technology is permitted to do. Coetzee's Kitchen derives it from what working with the technology does to the person doing the work. Mondrian's Kitchen derives it from what the governed whole must look like. This module derives it from what the craft of building already asks of the builder, and names the one thing the builder's own reference leaves out.*
 
 **Son-U Michael Paik**
-CEO, GRC Solutions Korea
+Founder, GRC Solutions Korea
 [www.grcskorea.com](http://www.grcskorea.com)
 
 | Version | Date | Status | License |

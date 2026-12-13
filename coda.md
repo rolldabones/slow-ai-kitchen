@@ -5,7 +5,7 @@
 *A closing passage for Slow AI Kitchen, reached by the coda sign at the end of the method. In music a coda is the passage the player is sent to once the piece has been played through. It adds no new theme. It restates what the piece was for. This coda follows the twelve steps and changes none of them. The six derivation modules say where the method comes from. The coda says who the method needs the reader to be.*
 
 **Son-U Michael Paik**
-CEO, GRC Solutions Korea
+Founder, GRC Solutions Korea
 [www.grcskorea.com](http://www.grcskorea.com)
 
 | Version | Date | Status | License |

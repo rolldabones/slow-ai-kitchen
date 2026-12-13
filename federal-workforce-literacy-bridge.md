@@ -9,7 +9,7 @@
 > **Scope note, 15 October 2026 (KST).** The framework this module maps is addressed, by TEN 07-25's own distribution line, to state workforce agencies, workforce boards, American Job Centers, ETA grantees, community and tribal colleges, apprenticeship agencies, Job Corps centers and state education agencies, and is issued "as a resource for program design" for "the public workforce and education systems". It is a federal framework for the public workforce system, not a literacy standard for the federal workforce. The federal-employee AI literacy duty sits elsewhere, in OMB Memorandum M-25-21 (3 April 2025, implementing Executive Order 14179 of 23 January 2025), which this module does not map; a reader needing that mapping should treat it as out of scope here. The module's title is kept for link stability; its subject is as stated in this note.
 
 **Son-U Michael Paik**
-CEO, GRC Solutions Korea
+Founder, GRC Solutions Korea
 [www.grcskorea.com](http://www.grcskorea.com)
 
 **Final Liability rests with the Human.**
