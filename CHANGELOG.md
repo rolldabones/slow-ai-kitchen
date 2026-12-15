@@ -2,6 +2,12 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.13.3 (2026-12-15)
+
+Title correction, on Michael Paik's instruction of 15 December 2026 (KST), a further exception to one release a month. In `restaurant-resources.md`, the Korea AI Basic Act entry's English title "Framework Act on the Development of Artificial Intelligence and Establishment of Trust" now reads "Framework Act on the Development of Artificial Intelligence and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. The Korean title is unchanged. No step, gate, tier, role or principle changes, so patch. Prepared with Claude, approved by Michael Paik.
+
+- README title block, How to Cite and current-version line, `CITATION.cff`, and the Kitchen version cited in the Primer (monolith and `primer/00`) and the Primer Workbook, to v3.13.3. The Primer stays the dated edition v2.2.2.
+
 ## v3.13.2 (2026-12-13)
 
 Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO, as his LinkedIn profile already reads. No step, gate, tier, role or principle changes, so patch. A further December release, on his ruling of 13 December 2026, as an exception to one release a month. Prepared with Claude, approved by Michael Paik.

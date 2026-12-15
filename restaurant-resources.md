@@ -147,7 +147,7 @@ Stable ELI permalink: `http://data.europa.eu/eli/reg/2024/1689/oj`
 
 ### Korea AI Basic Act
 
-**Framework Act on the Development of Artificial Intelligence and Establishment of Trust** (인공지능 발전과 신뢰 기반 조성 등에 관한 기본법)
+**Framework Act on the Development of Artificial Intelligence and the Creation of a Foundation for Trust** (인공지능 발전과 신뢰 기반 조성 등에 관한 기본법)
 Act No. 21311 of 20 January 2026 (partial amendment), in force 22 January 2026 except listed provisions in force from 21 July 2026 (corrected 20 October 2026 (KST)). Originally enacted as Act No. 20676, promulgated 21 January 2025, effective 22 January 2026. The first comprehensive AI legislation in the Asia-Pacific region. Establishes a dual-track structure distinguishing general AI governance from High-Impact AI obligations in critical sectors including healthcare, energy and public services. Requires mandatory labeling for certain generative AI applications. Provides for a national AI safety research institute and AI ethics committees. The Enforcement Decree in force is Presidential Decree No. 36580 of 18 August 2026, a consequential amendment made by another act that changes one cross-reference, in force 20 August 2026; Presidential Decree No. 36506 of 20 July 2026 (partial amendment) was current from 21 July to 19 August 2026 (updated 20 October 2026 (KST)); the original Decree, Presidential Decree No. 36053, promulgated 21 January 2026, took effect alongside the Act on 22 January 2026. The Decree sets, among other things, the high-performance AI compute threshold (cumulative training compute of at least 10^26 FLOPs) and the domestic-representative thresholds for foreign operators.
 
 Official Korean text (Korean Law Information Center):
