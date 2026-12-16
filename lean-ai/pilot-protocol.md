@@ -1,12 +1,14 @@
 # Lean AI: Prospective Pilot Protocol
 
-**Slow AI Kitchen · companion to [Lean AI](../lean-ai.md) · v0.3.0 · 2026-12-06 (KST) · WIP, not yet run**
+**Slow AI Kitchen · companion to [Lean AI](../lean-ai.md) · v0.3.1 · 2026-12-16 (KST) · WIP, not yet run**
 
 This is a ready-to-complete extension of Kitchen W15 to W17, not a record of a pilot already run. No Client facts, thresholds, observations or approval have been filled in by inference. A field marked Unknown is a field the Client's named owner must complete.
 
 **Amendment, 25 November 2026 (KST), v0.2.0.** Section 3a, the record of an owner's hours, is added, with the field `owner` among the case fields, adversarial case 11 and the owner's hours among the evidence of section 6. Nothing else changes. First issued at v0.1.0 on 15 November 2026 (KST).
 
 **Amendment, 6 December 2026 (KST), v0.3.0.** On the author's ruling of 1 December 2026, the escape audit is added: one charter row, three case fields, section 3b, the planning ceiling in section 3a, step 11, adversarial case 12 and the audit among the evidence of section 6. It gives the module's [cost per relied-upon outcome](../lean-ai.md#escapes-and-the-relied-upon-outcome). Nothing else changes.
+
+**Amendment, 16 December 2026 (KST), v0.3.1.** A correction. The escapes found in a sample are scaled to the cohort before they are priced. Until this version the cost fell as the audit got smaller. Nothing else changes.
 
 ## 1. Charter before data collection
 
@@ -93,9 +95,9 @@ One record per cohort. An escape is a material defect in an accepted outcome, fo
 | Auditor | Unknown | The charter |
 | Escapes found, each with its case ID and severity | Unknown | The audit |
 | Cost of each escape: people's minutes, any remedy owed to the recipient and any charge incurred | Unknown | Case records and billing |
-| Cost per relied-upon outcome | Computed | (case-processing cost + escapes × cost per escape) / outcomes accepted |
+| Cost per relied-upon outcome | Computed | (case-processing cost + estimated escapes × cost per escape) / outcomes accepted, where estimated escapes are the escapes found × outcomes accepted / outcomes audited, for a sample drawn at random |
 
-If the audit was not run, the cost per relied-upon outcome is reported as not measured. It is never reported as zero or as equal to the cost per accepted outcome. Where only a sample was audited, the result says so and gives the sample.
+If the audit was not run, the cost per relied-upon outcome is reported as not measured. It is never reported as zero or as equal to the cost per accepted outcome. Where only a sample was audited, the escapes found are scaled to the cohort, and the result gives the sample.
 
 ## 4. Execution and comparison
 

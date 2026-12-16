@@ -2,6 +2,18 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.14.0 (2026-12-16)
+
+Minor release: Lean AI unit 5 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 7, 8, 9 and 10 December 2026 and of 16 December 2026 (KST). The book has its first chapters, and it says on its first page that it is an exploration. The Kitchen's method is unchanged. Prepared with Claude, approved by Michael Paik.
+
+- **`lean-ai/book/`** (five new files): the first page, *What This Book Is*, with the book's own definition of done, and Chapters 1 to 4. Each chapter ends with a table that says what kind of claim each of its claims is. Five stories from the author's working life are told without names and labeled as experience, four from memory and one from his post of 11 April 2026.
+- **`lean-ai.md`, to v0.5.0:** the five propositions restated, because the result that was to count against each was one the theory predicts or one that could not be reached. The escapes found in a sample are scaled to the whole. The basis of acceptance (by item, by batch or by service) is stated beside every count. Passages that promised tests the author will not run are corrected. Sources gains three lines, one of them a study that points against the thesis.
+- **`lean-ai/pace-protocol.md`** (new): a small experiment designed for someone else to run. Nobody has run it.
+- **`lean-ai/pilot-protocol.md`, to v0.3.1:** the same correction to the escape formula. **`lean-ai/ledger-exercise.md`:** one sentence follows Proposition 4.
+- **`lean-ai/tools/week.py`** (new) recomputes the book's one worked example and checks the figures each chapter displays. All of them are invented.
+- **`lean-ai/PLAN.md`:** the unit 5 log row with the old wordings, a table of what was tried and discarded, the remaining sessions and a section on when this ends. The last session is 13 January 2027. **`lean-ai/README.md`**, to v0.5.0, and **`lean-ai/book/README.md`** follow.
+- `README.md` title block, the Lean AI row of the file table, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.14.0. The Primer stays the dated edition v2.2.2. No doctrine, step, gate, tier, role or rule of the method is added, and no saving is claimed.
+
 ## v3.13.3 (2026-12-15)
 
 Title correction, on Michael Paik's instruction of 15 December 2026 (KST), a further exception to one release a month. In `restaurant-resources.md`, the Korea AI Basic Act entry's English title "Framework Act on the Development of Artificial Intelligence and Establishment of Trust" now reads "Framework Act on the Development of Artificial Intelligence and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. The Korean title is unchanged. No step, gate, tier, role or principle changes, so patch. Prepared with Claude, approved by Michael Paik.
