@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.14.0 | 2026-12-16 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.15.0 | 2026-12-17 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
 A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, six derivation modules and Lean AI (in progress). It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
@@ -90,6 +90,8 @@ A 12-step governed AI methodology for professional work, from individual task di
 | [mondrians-kitchen.md](./mondrians-kitchen.md) | Standalone module: the three doctrines and the GRCnext™ primitives read as a single Mondrian composition, with the twelve steps as the method of arriving at it; states three limits of the analogy; credits Onofrio Napolitano's interactive tribute | You want to see the governed whole before building it one gate at a time, or you teach the method and need one picture of it |
 | [wiszowatys-kitchen.md](./wiszowatys-kitchen.md) | Standalone module: the six-part Practical Reference of Karol Wiszowaty's *The One Minute Architect* (purpose, domain, constraints, style and debt, drawings, tests and people) read part by part against the steps and gates, with the missing page named: no instrument in the reference records the Human who answers for the system | You build, or are learning to, and want to see that the method restates what careful builders already do, and where the builder's reference stops short of Gate 5 |
 | [my-kitchen.md](./my-kitchen.md) | Standalone module: the author's LinkedIn post "Names of places matter" and its first comment reworked against the steps and gates: what a name preserves, listening before naming, the owl in the overlap at Step 5, the post's three moments read against DOCTRINE.md and the comment's standard placed under Gate 6 | You want the method derived from where its author stands, or a plain account of why the machine's elegant sentences must be held to the world |
+| [know-your-ingredients.md](./know-your-ingredients.md) | Reference module for Step 4: what an AI system is made of (model and system, thresholds and review, generative harnesses, retrieval, agents and tool connections, the supply chain), the risks generative systems add, explanations and documentation as evidence, red flags and a Step 4 checklist | You are mapping an AI system at Gate 3 and need to know what is inside it |
+| [the-tasting-spoon.md](./the-tasting-spoon.md) | Reference module for Step 8: turning a use case into requirements with a metric, a zone and a threshold; validity; the test plan; intervals and paired comparisons with a runnable worked example; robustness; benchmarks; red teaming; monitoring and re-validation; reading a vendor's test report | You are the Reviewer at Gate 6 for an AI system, or reading someone else's test report |
 | [service-record.md](./service-record.md) | One-page close-out of a single service, written by the named owner within a day of release; ten records trigger a method review (Step 12) | You have released a service and are closing it out, or you are refining the method against records rather than recollection |
 | [consultant-workbook.md](./consultant-workbook.md) | One Workflow, Thirty Days: the delivery instrument for a bounded engagement, with cadence, calendar, six instruments and twenty-six working records with Done when lines | You are delivering the method to a Client as a bounded engagement, or training the consultants who will |
 | [Consultant Workbook: reading index](./workbook/README.md) | The Consultant Workbook in 48 derived parts, one section or working record per file, verified to rebuild the single file byte for byte | You need one working sheet rather than the whole workbook |
@@ -262,6 +264,8 @@ Map the real-world setting in which the output will operate. Identify affected s
 
 Key questions: What is the real-world environment? What inputs are being relied on? What decision is being informed? What action will follow? Who could be affected if the output is wrong?
 
+Where the work is an AI system, [Know Your Ingredients](./know-your-ingredients.md) is the reference for taking it apart before mapping it.
+
 *Output: Context and risk map.*
 
 ---
@@ -304,7 +308,7 @@ This is the difference between "looks good" and "fit for use."
 
 Gate 6 is performed by the human Reviewer against something outside the model: the source text, a calculation that actually runs, a second reader. A model's review of its own output in the same session is not verification and does not pass the gate. It may inform review; it cannot perform it.
 
-Evidence for this rule is recorded in [Karpathy's Kitchen](./karpathys-kitchen.md#11-verifiability).
+Evidence for this rule is recorded in [Karpathy's Kitchen](./karpathys-kitchen.md#11-verifiability). Where the work is an AI system, whose fitness is a claim about rates and not one output, [The Tasting Spoon](./the-tasting-spoon.md) is the reference for testing it and reading its test reports.
 
 *Output: Evidence and validation log.*
 
@@ -588,7 +592,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.14.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.15.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -610,7 +614,7 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.14.0 (2026-12-16)**.
+Current version: **v3.15.0 (2026-12-17)**.
 Patch release: a line in [What Slow AI Kitchen Is](#what-slow-ai-kitchen-is) on where the name Slow AI comes from, on the author's ruling of 1 December 2026. v3.10.1 named the missing term in [Lean AI](./lean-ai.md) as AOTL.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 

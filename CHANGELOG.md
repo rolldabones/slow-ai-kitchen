@@ -2,6 +2,15 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.15.0 (2026-12-17)
+
+Minor release: two reference modules, on Michael Paik's rulings of 17 December 2026 (KST), which also named them. They are the Kitchen's part of the integration of his AI governance reference work. The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. Prepared with Claude, approved by Michael Paik.
+
+- **`know-your-ingredients.md`** (new, v1.0.0): the reference for Step 4. Twelve sections: the model and the system, with four questions that find the parts; whether a system is an AI system under the EU AI Act, with a worked analysis of a logistic regression claims ranker; four properties of any trained model; why learned systems are harder to assure (NIST AI RMF Appendix B); thresholds, review and drift; the generative harness; retrieval as deployed; agents and the Model Context Protocol; the risks generative systems add; the supply chain; explanations and documentation as evidence; red flags and an eleven-item Step 4 checklist.
+- **`the-tasting-spoon.md`** (new, v1.0.0): the reference for Step 8. Ten sections: what test evidence is for; from use case to requirement (metric, zone, threshold, judged on the bound); validity and ground truth; the test plan; reading the numbers, with a runnable worked example whose output was checked on 17 December 2026; robustness and shift; benchmarks; red teaming and its legal status; monitoring and re-validation, with a four-part conclusion; reading a vendor's test report. Gate 6's rule stands as written.
+- **`README.md`:** both modules in Repository Contents; Step 4 and Step 8 each gain one sentence pointing to its module; version to v3.15.0. `CITATION.cff` to v3.15.0.
+- Every source was read on 17 December 2026 (KST); every figure in both modules was computed or recomputed by script that day. The web application at kitchen.grcskorea.com is not changed by this release.
+
 ## v3.14.0 (2026-12-16)
 
 Minor release: Lean AI unit 5 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 7, 8, 9 and 10 December 2026 and of 16 December 2026 (KST). The book has its first chapters, and it says on its first page that it is an exploration. The Kitchen's method is unchanged. Prepared with Claude, approved by Michael Paik.
