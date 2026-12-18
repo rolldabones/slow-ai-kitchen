@@ -2,6 +2,13 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.17.0 (2026-12-18)
+
+Minor release: The Front of House, a handbook for Clients and consultants, on Michael Paik's instruction of 18 December 2026 (KST). The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. Prepared with Claude, approved by Michael Paik.
+
+- **`the-front-of-house.md`** (new, v1.0.0): one text for a Client and a consultant to read and use together. Twelve practical sections from the first page about the problem to the handover, each with what to do, who leads and what to be holding at the end; how to work as one team; what to do when something goes wrong; fees and contracts; and eight pages to copy, a joint plan among them. Its six figures are in `front-of-house/`. It points to the Workbook's records and repeats none of them. Public pages by OpenAI and Anthropic, two NIST texts and one article of the EU AI Act are cited as dated sources.
+- **`README.md`:** a reader's entry, the file table, the title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`) and in `primer-workbook/README.md`. The Primer stays the dated edition v2.2.2.
+
 ## v3.16.0 (2026-12-18)
 
 Minor release: Lean AI unit 6 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 8, 9, 10 and 16 December 2026 and of the gate of unit 6 (KST). The book gains Chapters 5 to 9. The Kitchen's method is unchanged. Prepared with Claude, approved by Michael Paik.
