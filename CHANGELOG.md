@@ -2,6 +2,14 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.16.0 (2026-12-18)
+
+Minor release: Lean AI unit 6 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 8, 9, 10 and 16 December 2026 and of the gate of unit 6 (KST). The book gains Chapters 5 to 9. The Kitchen's method is unchanged. Prepared with Claude, approved by Michael Paik.
+
+- **`lean-ai/book/`** (five new files): Chapter 5, Avoidable Work; 6, Avoidable Inference; 7, Avoidable Dependency; 8, Kaizen; 9, The Pilot. Each ends with a table that says what kind of claim each of its claims is. Chapter 7 distinguishes Anthea Roberts's Risk, Reward, and Resilience Framework (2023), paraphrased. Chapters 6, 8 and 9 describe, without quoting, four subscriber posts by Nate B. Jones, with none of their figures. No figure in any chapter is measured: `lean-ai/tools/week.py` checks the invented ones.
+- **`lean-ai/PLAN.md`:** the unit 6 log row, the backlog and the oversight log. **`lean-ai/book/README.md`** follows.
+- `README.md` title block, the Lean AI row of the file table, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, which v3.15.0 left at v3.14.0, as it left the date in `CITATION.cff`) and in `primer-workbook/README.md`, to v3.16.0. The Primer stays the dated edition v2.2.2. No doctrine, step, gate, tier, role or rule of the method is added, and no saving is claimed.
+
 ## v3.15.0 (2026-12-17)
 
 Minor release: two reference modules, on Michael Paik's rulings of 17 December 2026 (KST), which also named them. They are the Kitchen's part of the integration of his AI governance reference work. The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. Prepared with Claude, approved by Michael Paik.

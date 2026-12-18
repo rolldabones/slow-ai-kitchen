@@ -12,11 +12,11 @@ Founder, GRC Solutions Korea
 
 | Date | Status | License |
 |---|---|---|
-| 2026-12-16 (KST) | WIP (work in progress): the first page and Chapters 1 to 4 | CC BY-NC-SA 4.0 |
+| 2026-12-18 (KST) | WIP (work in progress): the first page and Chapters 1 to 9 | CC BY-NC-SA 4.0 |
 
 **Final Liability rests with the Human.**
 
-> **Status: WIP.** Four of ten chapters are here. The book reports no measurement of any firm by its author, and no saving is established. The other chapters are added under the [plan](../PLAN.md), each read by the author before it ships. The last session is 13 January 2027.
+> **Status: WIP.** Nine of ten chapters are here. The book reports no measurement of any firm by its author, and no saving is established. The last chapter is added under the [plan](../PLAN.md), read by the author before it ships. The last session is 13 January 2027.
 
 > **Scope note.** The book explains a practice. It adds no doctrine, step, gate, tier, role or rule. The [doctrine canon](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) governs on doctrine, the working paper [*The Boundary and the Limit*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md) on the theory and the module [Lean AI](../../lean-ai.md) on the practice. No claim of novelty or of exclusive ownership of the term "Lean AI" is made; the paper's Section 9.2 records earlier uses of it.
 
@@ -81,11 +81,11 @@ The module defines its subject in one sentence: "Lean AI is the disciplined remo
 | I. Who Answers | 2 | [The Accepted Outcome](02-the-accepted-outcome.md) | Defined outcomes: done is defined before the work and confirmed before reliance | 16 December 2026 |
 | II. The Owner's Ledger | 3 | [The Stop](03-the-stop.md) | Required controls: the work done by hand first, the check built into each step and the workflow that stops itself | 16 December 2026 |
 | II. The Owner's Ledger | 4 | [The Owner's Hours](04-the-owners-hours.md) | Human accountability: the power to intervene, improved by AI and not overwhelmed by it; the oversight a design demands of each named owner, and the hours that owner has | 16 December 2026 |
-| II. The Owner's Ledger | 5 | Avoidable Work | Work that no recipient needs, output that nobody will accept and busywork manufactured for a person to check | In draft, not yet read by the author |
-| II. The Owner's Ledger | 6 | Avoidable Inference | Ordinary software where a rule can be stated, the smallest sufficient configuration and the whole cost counted once | In draft, not yet read by the author |
-| III. Keeping It Lean | 7 | Avoidable Dependency | What the enterprise rents and what it owns, and an exit that has been rehearsed | In draft, not yet read by the author |
-| III. Keeping It Lean | 8 | Kaizen | Keeping it lean: the weekly review, and the specification as the thing improved | In draft, not yet read by the author |
-| III. Keeping It Lean | 9 | The Pilot | What a savings claim needs, the tests that would count against the thesis and an invitation to run them | In draft, not yet read by the author |
+| II. The Owner's Ledger | 5 | [Avoidable Work](05-avoidable-work.md) | Work that no recipient needs, output that nobody will accept and busywork manufactured for a person to check | 18 December 2026 |
+| II. The Owner's Ledger | 6 | [Avoidable Inference](06-avoidable-inference.md) | Ordinary software where a rule can be stated, the smallest sufficient configuration and the whole cost counted once | 18 December 2026 |
+| III. Keeping It Lean | 7 | [Avoidable Dependency](07-avoidable-dependency.md) | What the enterprise rents and what it owns, and an exit that has been rehearsed | 18 December 2026 |
+| III. Keeping It Lean | 8 | [Kaizen](08-kaizen.md) | Keeping it lean: the weekly review, and the specification as the thing improved | 18 December 2026 |
+| III. Keeping It Lean | 9 | [The Pilot](09-the-pilot.md) | What a savings claim needs, the tests that would count against the thesis and an invitation to run them | 18 December 2026 |
 | III. Keeping It Lean | 10 | The Firm We Would Build, and Who Pays | The order of decisions, and who bears the cost when a firm directs more than its people can stand behind | In draft, not yet read by the author |
 
 ## Back matter: where this began
