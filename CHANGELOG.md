@@ -2,6 +2,13 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.17.1 (2026-12-18)
+
+Patch, on Michael Paik's instruction of 18 December 2026 (KST). The method is unchanged. Prepared with Claude, approved by Michael Paik.
+
+- **`the-front-of-house.md`** (v1.0.0 to v1.0.1): section 3 now explains 苦, the character beside the top of the change pyramid: how it is read in Korean, what it means and why it is there. `front-of-house/pyramid.svg` carries the word "hardship" under it.
+- **Version lines:** `README.md`, `CITATION.cff`, the Primer's How to Cite (monolith and `primer/00`) and `primer-workbook/README.md`.
+
 ## v3.17.0 (2026-12-18)
 
 Minor release: The Front of House, a handbook for Clients and consultants, on Michael Paik's instruction of 18 December 2026 (KST). The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. Prepared with Claude, approved by Michael Paik.

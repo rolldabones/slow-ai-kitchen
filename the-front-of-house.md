@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.0 | 2026-12-18 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
+| v1.0.1 | 2026-12-18 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
 
 **Final Liability rests with the Human.**
 
@@ -217,9 +217,11 @@ On the second, do not say that nobody will be affected unless you know it. Say w
 
 **Ask how much you are asking them to change.** Mark every level of this pyramid that your plan touches.
 
-<img src="./front-of-house/pyramid.svg" alt="A pyramid of change. Tasks, roles and structure at the base are easier and visible. Behavior and culture at the top are hard, and hard to see." width="720">
+<img src="./front-of-house/pyramid.svg" alt="A pyramid of change. Tasks, roles and structure at the base are easier and visible. Behavior and culture at the top are hard, and hard to see, and carry the character for hardship." width="720">
 
-A trial changes tasks, and perhaps a role. A service that stays may change the structure. The top two levels, which I mark 苦, hardship, decide whether it works: whether people keep checking a machine that is usually right, and whether anyone feels free to say that it is wrong. You cannot install those, and thirty days will not finish them. People learn them by watching what happens to the first person who speaks up.
+A trial changes tasks, and perhaps a role. A service that stays may change the structure.
+
+The character beside the top two levels is 苦, read *go* (고) in Korean. It means bitter, hardship or suffering. I put it next to behavior and culture because those are the changes that hurt. They also decide whether the new way works: whether people keep checking a machine that is usually right, and whether anyone feels free to say that it is wrong. You cannot install those, and thirty days will not finish them. People learn them by watching what happens to the first person who speaks up.
 
 **Do this:**
 
