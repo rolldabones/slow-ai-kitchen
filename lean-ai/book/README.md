@@ -98,7 +98,7 @@ Each [Lean Tiny Servant](../tiny-servants/README.md) keeps its own record: the c
 
 ## How it is being written
 
-Under the [plan](../PLAN.md), several chapters in each of two long sessions and then one at a time. The chapters are drafted with Claude (Anthropic) under the author's direction and rulings. The author reads every chapter before it ships and answers for every sentence. Sources are read at the source in the week they are used, and each chapter says how each was read.
+Under the [plan](../PLAN.md), several chapters in each of two long sessions and then one at a time. The author reads every chapter before it ships and answers for every sentence. Sources are read at the source in the week they are used, and each chapter says how each was read.
 
 ## How to cite
 

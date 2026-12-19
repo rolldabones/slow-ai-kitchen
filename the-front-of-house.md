@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.1 | 2026-12-18 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
+| v1.0.2 | 2026-12-19 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
 
 **Final Liability rests with the Human.**
 
@@ -731,7 +731,7 @@ Sit down with this list and answer it together, each of you speaking first on ha
 
 **When to wait.** Give it another week if no one owns the work, if the people who do it have not been met, if a product has been chosen before the problem has been understood or if a saving has been promised before anyone has seen the work. Each of these can be put right, and it is easier before a signature than after one.
 
-**Our own answers, to start.** On question 8: GRC Solutions Korea and CUBE Consulting & Communications have arrangements with suppliers of AI tools, and we will set them out in writing before an engagement starts. On question 9: this handbook was prepared with Claude. Anthropic makes Claude and is one of the two suppliers cited most here.
+**Our own answers, to start.** On question 8: GRC Solutions Korea and CUBE Consulting & Communications have arrangements with suppliers of AI tools, and we will set them out in writing before an engagement starts. On question 9: we use AI in our own work, Claude among the tools. Anthropic makes Claude and is one of the two suppliers cited most here.
 
 ---
 
@@ -956,8 +956,6 @@ Read in a browser on 18 December 2026 (KST) unless a line says otherwise. Most o
 - [take-out-delivery-and-vending-machines.md](./take-out-delivery-and-vending-machines.md): the service ticket for anything that keeps running.
 - [lean-ai.md](./lean-ai.md): the cost of an accepted outcome, worked through. A work in progress.
 - [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md): the map of the whole account.
-
-Prepared with Claude, approved by the author.
 
 ---
 

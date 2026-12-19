@@ -2,23 +2,33 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.17.2 (2026-12-19)
+
+Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. The method is unchanged. A further December release, as an exception to one release per repository per month.
+
+- **`CHANGELOG.md`:** the credit line is removed from earlier entries. Nothing else in them changes.
+- **`the-front-of-house.md`** (v1.0.1 to v1.0.2): the closing credit line is removed, and the answer to question 9 under Before you sign says that we use AI in our own work and keeps the interest in one of the suppliers cited.
+- **`consultant-workbook.md`, Authorship and production,** and its part in `workbook/`: the sentence on drafting is replaced by the sources and the author's review. The workbook stays at v1.4.2.
+- **`lean-ai/book/README.md`, How it is being written:** one sentence removed.
+- README, the Primer's citation, `primer-workbook/README.md` and `CITATION.cff` to v3.17.2.
+
 ## v3.17.1 (2026-12-18)
 
-Patch, on Michael Paik's instruction of 18 December 2026 (KST). The method is unchanged. Prepared with Claude, approved by Michael Paik.
+Patch, on Michael Paik's instruction of 18 December 2026 (KST). The method is unchanged.
 
 - **`the-front-of-house.md`** (v1.0.0 to v1.0.1): section 3 now explains 苦, the character beside the top of the change pyramid: how it is read in Korean, what it means and why it is there. `front-of-house/pyramid.svg` carries the word "hardship" under it.
 - **Version lines:** `README.md`, `CITATION.cff`, the Primer's How to Cite (monolith and `primer/00`) and `primer-workbook/README.md`.
 
 ## v3.17.0 (2026-12-18)
 
-Minor release: The Front of House, a handbook for Clients and consultants, on Michael Paik's instruction of 18 December 2026 (KST). The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. Prepared with Claude, approved by Michael Paik.
+Minor release: The Front of House, a handbook for Clients and consultants, on Michael Paik's instruction of 18 December 2026 (KST). The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied.
 
 - **`the-front-of-house.md`** (new, v1.0.0): one text for a Client and a consultant to read and use together. Twelve practical sections from the first page about the problem to the handover, each with what to do, who leads and what to be holding at the end; how to work as one team; what to do when something goes wrong; fees and contracts; and eight pages to copy, a joint plan among them. Its six figures are in `front-of-house/`. It points to the Workbook's records and repeats none of them. Public pages by OpenAI and Anthropic, two NIST texts and one article of the EU AI Act are cited as dated sources.
 - **`README.md`:** a reader's entry, the file table, the title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`) and in `primer-workbook/README.md`. The Primer stays the dated edition v2.2.2.
 
 ## v3.16.0 (2026-12-18)
 
-Minor release: Lean AI unit 6 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 8, 9, 10 and 16 December 2026 and of the gate of unit 6 (KST). The book gains Chapters 5 to 9. The Kitchen's method is unchanged. Prepared with Claude, approved by Michael Paik.
+Minor release: Lean AI unit 6 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 8, 9, 10 and 16 December 2026 and of the gate of unit 6 (KST). The book gains Chapters 5 to 9. The Kitchen's method is unchanged.
 
 - **`lean-ai/book/`** (five new files): Chapter 5, Avoidable Work; 6, Avoidable Inference; 7, Avoidable Dependency; 8, Kaizen; 9, The Pilot. Each ends with a table that says what kind of claim each of its claims is. Chapter 7 distinguishes Anthea Roberts's Risk, Reward, and Resilience Framework (2023), paraphrased. Chapters 6, 8 and 9 describe, without quoting, four subscriber posts by Nate B. Jones, with none of their figures. No figure in any chapter is measured: `lean-ai/tools/week.py` checks the invented ones.
 - **`lean-ai/PLAN.md`:** the unit 6 log row, the backlog and the oversight log. **`lean-ai/book/README.md`** follows.
@@ -26,7 +36,7 @@ Minor release: Lean AI unit 6 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 
 
 ## v3.15.0 (2026-12-17)
 
-Minor release: two reference modules, on Michael Paik's rulings of 17 December 2026 (KST), which also named them. They are the Kitchen's part of the integration of his AI governance reference work. The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. Prepared with Claude, approved by Michael Paik.
+Minor release: two reference modules, on Michael Paik's rulings of 17 December 2026 (KST), which also named them. They are the Kitchen's part of the integration of his AI governance reference work. The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied.
 
 - **`know-your-ingredients.md`** (new, v1.0.0): the reference for Step 4. Twelve sections: the model and the system, with four questions that find the parts; whether a system is an AI system under the EU AI Act, with a worked analysis of a logistic regression claims ranker; four properties of any trained model; why learned systems are harder to assure (NIST AI RMF Appendix B); thresholds, review and drift; the generative harness; retrieval as deployed; agents and the Model Context Protocol; the risks generative systems add; the supply chain; explanations and documentation as evidence; red flags and an eleven-item Step 4 checklist.
 - **`the-tasting-spoon.md`** (new, v1.0.0): the reference for Step 8. Ten sections: what test evidence is for; from use case to requirement (metric, zone, threshold, judged on the bound); validity and ground truth; the test plan; reading the numbers, with a runnable worked example whose output was checked on 17 December 2026; robustness and shift; benchmarks; red teaming and its legal status; monitoring and re-validation, with a four-part conclusion; reading a vendor's test report. Gate 6's rule stands as written.
@@ -35,7 +45,7 @@ Minor release: two reference modules, on Michael Paik's rulings of 17 December 2
 
 ## v3.14.0 (2026-12-16)
 
-Minor release: Lean AI unit 5 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 7, 8, 9 and 10 December 2026 and of 16 December 2026 (KST). The book has its first chapters, and it says on its first page that it is an exploration. The Kitchen's method is unchanged. Prepared with Claude, approved by Michael Paik.
+Minor release: Lean AI unit 5 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 7, 8, 9 and 10 December 2026 and of 16 December 2026 (KST). The book has its first chapters, and it says on its first page that it is an exploration. The Kitchen's method is unchanged.
 
 - **`lean-ai/book/`** (five new files): the first page, *What This Book Is*, with the book's own definition of done, and Chapters 1 to 4. Each chapter ends with a table that says what kind of claim each of its claims is. Five stories from the author's working life are told without names and labeled as experience, four from memory and one from his post of 11 April 2026.
 - **`lean-ai.md`, to v0.5.0:** the five propositions restated, because the result that was to count against each was one the theory predicts or one that could not be reached. The escapes found in a sample are scaled to the whole. The basis of acceptance (by item, by batch or by service) is stated beside every count. Passages that promised tests the author will not run are corrected. Sources gains three lines, one of them a study that points against the thesis.
@@ -47,13 +57,13 @@ Minor release: Lean AI unit 5 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 
 
 ## v3.13.3 (2026-12-15)
 
-Title correction, on Michael Paik's instruction of 15 December 2026 (KST), a further exception to one release a month. In `restaurant-resources.md`, the Korea AI Basic Act entry's English title "Framework Act on the Development of Artificial Intelligence and Establishment of Trust" now reads "Framework Act on the Development of Artificial Intelligence and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. The Korean title is unchanged. No step, gate, tier, role or principle changes, so patch. Prepared with Claude, approved by Michael Paik.
+Title correction, on Michael Paik's instruction of 15 December 2026 (KST), a further exception to one release a month. In `restaurant-resources.md`, the Korea AI Basic Act entry's English title "Framework Act on the Development of Artificial Intelligence and Establishment of Trust" now reads "Framework Act on the Development of Artificial Intelligence and the Creation of a Foundation for Trust", the translation of the Korea Legislation Research Institute (KLRI), read on 15 December 2026 (KST) at elaw.klri.re.kr, the same correction as ai-governance-for-boards v1.9.3. The Korean title is unchanged. No step, gate, tier, role or principle changes, so patch.
 
 - README title block, How to Cite and current-version line, `CITATION.cff`, and the Kitchen version cited in the Primer (monolith and `primer/00`) and the Primer Workbook, to v3.13.3. The Primer stays the dated edition v2.2.2.
 
 ## v3.13.2 (2026-12-13)
 
-Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO, as his LinkedIn profile already reads. No step, gate, tier, role or principle changes, so patch. A further December release, on his ruling of 13 December 2026, as an exception to one release a month. Prepared with Claude, approved by Michael Paik.
+Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his title at GRC Solutions Korea is Founder, not CEO, as his LinkedIn profile already reads. No step, gate, tier, role or principle changes, so patch. A further December release, on his ruling of 13 December 2026, as an exception to one release a month.
 
 - **Credit line, fifteen files** (`README.md`, `coda.md`, `coetzees-kitchen.md`, `consultant-workbook.md`, `federal-workforce-literacy-bridge.md`, `karpathys-kitchen.md`, `lean-ai.md`, `lean-ai/book/README.md`, `mondrians-kitchen.md`, `my-kitchen.md`, `newtons-kitchen.md`, `slow-ai-cookbook.md`, `take-out-delivery-and-vending-machines.md`, `wiszowatys-kitchen.md` and the derived `workbook/00-consultant-workbook.md`): "CEO, GRC Solutions Korea" now reads "Founder, GRC Solutions Korea".
 - **`README.md`, About the author:** "Founder and Chief Executive Officer of GRC Solutions Korea" now reads "the Founder of GRC Solutions Korea".
@@ -63,14 +73,14 @@ Byline correction, on Michael Paik's instruction of 13 December 2026 (KST): his 
 
 ## v3.13.1 (2026-12-08)
 
-Patch release: Step 9 names its test and says how to judge an agent's part of the work, on Michael Paik's ruling of 8 December 2026 (KST). The repository has already released in December; this one ships now by his ruling, as an exception to one release a month. Prepared with Claude, approved by Michael Paik.
+Patch release: Step 9 names its test and says how to judge an agent's part of the work, on Michael Paik's ruling of 8 December 2026 (KST). The repository has already released in December; this one ships now by his ruling, as an exception to one release a month.
 
 - **`README.md`, Step 9, Open the Pass:** the test of ownership is named the Whiteboard Test; its wording is otherwise unchanged. One paragraph is added for work in which an agent took part: judge it by its actions, in three questions (what it asked to do and was allowed to do, what the authorizing human intended before it ran, what care was taken), with the agent's account of its own reasoning treated as a lead. It points to the new section of Chapter 13 of *Final Liability Rests with the Human* (v1.12.12), which carries the argument and the sources.
 - `README.md` title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.13.1. The Primer stays the dated edition v2.2.2. No doctrine, step, gate, tier or role is added.
 
 ## v3.13.0 (2026-12-06)
 
-Minor release: Lean AI unit 4 (`lean-ai/PLAN.md`, cycle 1), a module revision, on Michael Paik's rulings of 1, 4 and 6 December 2026 (KST). Shipped on Sunday 6 December 2026 by his ruling of that day, in place of the Wednesday session of 16 December 2026. The Kitchen's method is unchanged. Prepared with Claude, approved by Michael Paik.
+Minor release: Lean AI unit 4 (`lean-ai/PLAN.md`, cycle 1), a module revision, on Michael Paik's rulings of 1, 4 and 6 December 2026 (KST). Shipped on Sunday 6 December 2026 by his ruling of that day, in place of the Wednesday session of 16 December 2026. The Kitchen's method is unchanged.
 
 - **`lean-ai.md`, to v0.4.0:** the cost per relied-upon outcome and the escapes behind it; the owner as a queue, with a planning ceiling of 0.8; the Owner's Ledger, one page for one owner; review split into detection and acceptance; drawing work at the owner's rate, after Goldratt, with his stated limit; one more field in the resource envelope, the items awaiting review; five practice rules; five propositions, each with what would count against it; Drucker's time record named as a lineage. Sources gains eleven lines, each saying how far the source was read. Two paid sources, an article by Sangeet Paul Choudary and a post by Nate B. Jones, are cited, described and not quoted.
 - **`lean-ai/tools/flow.py`** (new) recomputes every new figure and checks each against its own subsection; **`lean-ai/evidence/flow-illustration.json`** (new) is its record. All figures are invented or illustrative.
@@ -83,7 +93,7 @@ Minor release: Lean AI unit 4 (`lean-ai/PLAN.md`, cycle 1), a module revision, o
 
 ## v3.12.0 (2026-12-06)
 
-Minor release: one new section in the reference resources, on Michael Paik's ruling of 6 December 2026 (KST). Shipped with the monthly sweep. The method is unchanged. Prepared with Claude, approved by Michael Paik.
+Minor release: one new section in the reference resources, on Michael Paik's ruling of 6 December 2026 (KST). Shipped with the monthly sweep. The method is unchanged.
 
 - **`restaurant-resources.md`:** a new section, *Enforcement Guidance*, with the United States entry for the Attorney General's memorandum of 3 December 2026, *Prosecutorial Considerations and Evaluation of Corporate Compliance Programs Involving Super Intelligence*, linked to the Department of Justice's own copy; a mapping to the Feast marked as the author's; and a pointer to the US guide in ai-governance-for-boards as the account's canonical note. The currency line records the addition.
 - **`lean-ai/PLAN.md`, rule 1:** the weekly unit is on Wednesdays, 21:00 to 22:00 KST, from 9 December 2026 (Michael Paik's schedule rulings of 5 and 6 December 2026); the Sunday sessions of 29 November to 6 December 2026 stay in the log as they ran.
@@ -91,14 +101,14 @@ Minor release: one new section in the reference resources, on Michael Paik's rul
 
 ## v3.11.1 (2026-12-04)
 
-Patch release: capitalization only, on Michael Paik's ruling of 4 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+Patch release: capitalization only, on Michael Paik's ruling of 4 December 2026 (KST).
 
 - "Servant" is capitalized wherever it names a Lean Tiny Servant, in `lean-ai.md` (to v0.3.2, with a dated amendment line), `lean-ai/README.md` (to v0.3.2), `lean-ai/PLAN.md`, `lean-ai/tiny-servants/README.md` and the qualifier check's card and cases. Folder names and paths (`tiny-servants/`) are unchanged, and earlier changelog entries are not rewritten. No meaning changes.
 - `README.md` title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.11.1.
 
 ## v3.11.0 (2026-12-04)
 
-Minor release: Lean AI unit 3, the first Lean Tiny Servant at the Specified stage (`lean-ai/PLAN.md`, cycle 1), on Michael Paik's approval of the unit 3 gate and his rulings of 4 December 2026 (KST). Shipped on a Friday by his ruling of that day, ahead of the Sunday session. Prepared with Claude, approved by Michael Paik.
+Minor release: Lean AI unit 3, the first Lean Tiny Servant at the Specified stage (`lean-ai/PLAN.md`, cycle 1), on Michael Paik's approval of the unit 3 gate and his rulings of 4 December 2026 (KST). Shipped on a Friday by his ruling of that day, ahead of the Sunday session.
 
 - **`lean-ai/tiny-servants/qualifier-check/README.md`** (new): the card of the qualifier check, which lists the qualifiers a drafted sentence dropped or changed from its source; how done is judged (caught share and false alarms); the hand pass; a worked example from the record, not a test case. No instruction text ships at this stage, so it is not an instrument.
 - **`lean-ai/tiny-servants/qualifier-check/cases.md`** (new): twelve synthetic cases, the expected answers as the author ruled them and his blind hand pass (6 of 10 caught, no false alarms, 4 minutes; n = 1).
@@ -108,14 +118,14 @@ Minor release: Lean AI unit 3, the first Lean Tiny Servant at the Specified stag
 
 ## v3.10.2 (2026-12-01)
 
-Patch release: one line on where the name Slow AI comes from, on Michael Paik's ruling of 1 December 2026 (KST). Prepared with Claude, approved by Michael Paik.
+Patch release: one line on where the name Slow AI comes from, on Michael Paik's ruling of 1 December 2026 (KST).
 
 - **`README.md`, What Slow AI Kitchen Is:** "**Where the name Slow AI comes from.** The phrase began as a passing remark by Rory Sutherland at Nudgestock 2024. The doctrine is mine." The two sentences after the lead-in are the author's, as he approved them; the spelling Nudgestock is his ruling of the same day.
 - `README.md` title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`, verified with `split_markdown.py --verify`) and in `primer-workbook/README.md`, to v3.10.2. No other file changes; no file is added, removed, renamed or moved.
 
 ## v3.10.1 (2026-11-29)
 
-Patch release: one sentence, on Michael Paik's ruling of 29 November 2026 that AOTL be used where appropriate. Prepared with Claude, approved by Michael Paik.
+Patch release: one sentence, on Michael Paik's ruling of 29 November 2026 that AOTL be used where appropriate.
 
 - **`lean-ai.md` v0.3.1.** What *Organizing Intelligence* models, and what it leaves out: "Their model has no term for acceptance, error or answerability" gains ", and no AOTL", so the term the paper lacks is named in the text and not only in the footnote; the footnote is reworded to lead with AOTL and still records it as a register and not a doctrine (DOCTRINE.md section 6). Masthead, status and a dated amendment line to v0.3.1. No figure, section, source or status changes; `lean-ai/tools/amdahl.py` reproduces every figure unchanged.
 - **`lean-ai/README.md`** to v0.3.1; **`lean-ai/PLAN.md`**, the unit 2 log row names this release.
@@ -123,7 +133,7 @@ Patch release: one sentence, on Michael Paik's ruling of 29 November 2026 that A
 
 ## v3.10.0 (2026-11-29)
 
-Minor release: Lean AI unit 2, the first Lean Sunday (`lean-ai/PLAN.md`, cycle 1), on Michael Paik's approval of the gate of 29 November 2026 and his rulings of 26 to 28 November 2026 on the Amdahl's Law analysis and *Organizing Intelligence*. Prepared with Claude, approved by Michael Paik.
+Minor release: Lean AI unit 2, the first Lean Sunday (`lean-ai/PLAN.md`, cycle 1), on Michael Paik's approval of the gate of 29 November 2026 and his rulings of 26 to 28 November 2026 on the Amdahl's Law analysis and *Organizing Intelligence*.
 
 - **`lean-ai.md` v0.3.0.** Section 5 gains When review is the bottleneck: Amdahl's Law with the owner's review as the serial fraction r, the ceiling 1 / r, the backlog when review load grows with output, and what moves the ceiling without removing review; illustrative figures only (3.57x and a 5x ceiling at 20% review; 2.17x and 2.5x at 40%; 20 a day unreviewed; 5.56x with review halved). Section 5 also gains What *Organizing Intelligence* models, and what it leaves out: Imas, Koh and Legg (arXiv:2611.05417v1, submitted 31 October 2026, CC BY 4.0, the arXiv page read in the browser) cited to be distinguished, with an account of distinguishing as a court does it; the Drucker table and Quinn's inner line through *The Core and the Capability*; his post's fourth comment on *Modern Times* and *Brazil*; the paper's own ending (some coordinators become unemployed as AI coordination improves, printed p. 12) stated plainly; answerability and the falsifier of *The Boundary and the Limit* Section 10.2; one hypothesis with what would count against it; AOTL in a footnote as a register (DOCTRINE.md section 6). No figure the paper relays from other studies is used. Sources gains [O1], [Q1] and [A1]; section 9, masthead, status and link currency to v0.3.0.
 - **`lean-ai/tools/amdahl.py`** (new) recomputes the illustrative figures, checks each against the module's page and writes **`lean-ai/evidence/amdahl-illustration.json`** (new). Standard library only, no sources.
@@ -134,7 +144,7 @@ Minor release: Lean AI unit 2, the first Lean Sunday (`lean-ai/PLAN.md`, cycle 1
 
 ## v3.9.1 (2026-11-26)
 
-Patch release: pointers and wording only. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. Prepared with Claude, approved by Michael Paik. The method is unchanged: no step, gate, tier, role, principle, Pantry source or module changes, and no file is added, removed, renamed or moved.
+Patch release: pointers and wording only. On Michael Paik's rulings of 26 November 2026, recorded in DISPOSITION.md in the profile repository: thirteen repositories of the account were archived that day as dated editions. The method is unchanged: no step, gate, tier, role, principle, Pantry source or module changes, and no file is added, removed, renamed or moved.
 
 - **`README.md`, Part of the ecosystem:** the 4 archived neighbors are marked "archived edition", with one sentence pointing to DISPOSITION.md; the Workshop paragraph says The AI Generalist is an archived edition.
 - **`enterprise-ai-architecture-primer.md`:** the masthead states the Primer as a dated edition, not updated after 23 November 2026. Its version stays v2.2.2 and no heading, anchor or path changes. How to Cite names this release.
@@ -144,7 +154,7 @@ Patch release: pointers and wording only. On Michael Paik's rulings of 26 Novemb
 
 ## v3.9.0 (2026-11-25)
 
-Minor release: Lean AI unit 1, the first Lean Wednesday (`lean-ai/PLAN.md`, cycle 1), on Michael Paik's approval of the gate of 25 November 2026 and his rulings of 21 November 2026 on the smart reports carry-in. Prepared with Claude, approved by Michael Paik.
+Minor release: Lean AI unit 1, the first Lean Wednesday (`lean-ai/PLAN.md`, cycle 1), on Michael Paik's approval of the gate of 25 November 2026 and his rulings of 21 November 2026 on the smart reports carry-in.
 
 - **`lean-ai.md` v0.2.0.** Purpose and boundary: the power to stop comes first, *jidoka* before just-in-time (*The Boundary and the Limit*, Section 9.3; DOCTRINE.md: Slow AI "is a precondition"); it orders sections 6 and 7 before section 8 and adds no step or gate. Section 4 gains The owner's hours: the paper's oversight inequality, the oversight load per owner and the governed share, the module's second measure, with its terms taken from W16, W18, W20, W22 and W24A and the paper's Section 8.5 limits carried in; the section 4 illustration is extended with invented figures (oversight 252.00 of 446.00, 56.5%; load 1.14; governed share 87.5%). Section 4 also gains Reading a vendor's usage analytics, with Claude Enterprise's smart reports as the dated example, the help article read in full in the browser on 25 November 2026 (KST); "generally available from 28 October 2026", in the draft of 21 November 2026, is not in the article and is not carried; the report reads a sample of sessions, so it gives no full count. Section 9 names the new script; Sources gains [V1]; masthead, status and link currency to v0.2.0.
 - **`lean-ai/tools/oversight.py`** (new) recomputes the invented figures, checks each against the module's page and writes **`lean-ai/evidence/oversight-illustration.json`** (new). Standard library only, no sources; the evidence and twenty checks of 15 November 2026 are unchanged.
@@ -156,7 +166,7 @@ Minor release: Lean AI unit 1, the first Lean Wednesday (`lean-ai/PLAN.md`, cycl
 
 ## v3.8.2 (2026-11-23)
 
-Patch release on Michael Paik's rulings of 23 November 2026 (Gate 1 of the Monday run, rows R24 to R27 and R29), working rotation slot T-C: findings #67 to #82 of the account review of 10 November 2026, the nine DOCTRINE rows of the Primer carry-forward and the DOCTRINE Medium and Low rows the slot tested. Each was confirmed against the live tree before the edit. Prepared with Claude, approved by Michael Paik.
+Patch release on Michael Paik's rulings of 23 November 2026 (Gate 1 of the Monday run, rows R24 to R27 and R29), working rotation slot T-C: findings #67 to #82 of the account review of 10 November 2026, the nine DOCTRINE rows of the Primer carry-forward and the DOCTRINE Medium and Low rows the slot tested. Each was confirmed against the live tree before the edit.
 
 - **`enterprise-ai-architecture-primer.md` v2.2.2** (R24, R26). A control or an artifact evidences an obligation and does not discharge it: 2.10 (H7, #73), 4.2 (H9, #75), 6.8 (H10, #77, re-located: v3.3.8 changed the function to the lead and kept the verb), 8.11 (H12, #79), 9.7 (H13, #80) and 4.16 (G21). 2.8 question 2, option C, clears the BAA threshold gate rather than removing compliance risk (H6, #72). 2.14 build, buy or partner: the partner performs the specialist work under contract and the obligation stays with you (H8, #74). 1.3: accountability always sits with a named person, and the criterion decides whether that person decides each case or confirms against criteria defined in advance (H5, #71). 7.7: "selectively" in place of "very honestly", the word ruled at Q6 (H11, #78); the written accountability position names the human owner, at executive level (G20, PRM-327). 4.6: the five design requirements are distinguished from the five authorizer conditions, with the same note in the front matter Doctrine table and in 10.2 (G16, PRM-004, PRM-220). 4.7 delegation limit 1: responsibility and decision authority are delegated and the accountable owner of record stays named (G17, PRM-219). 10.7, the misdiagnosis catalog and Appendix F name the owner with the three attributes or by role (G19, PRM-410). 8.2 bolds Slow AI and carries the DOCTRINE.md pointer form (G24, M). Amendment record, masthead and How to Cite to v2.2.2.
 - **Substance (R27), itemized separately.** 8.1: accepted risk does not reach the evidence for the three tests of Slow AI, in the design rules and the executive translation (G18, PRM-350). Six lens rows in 2.1, 2.5, 2.8, 3.7 and 8.1 name the owner as the chair of the forum, by role, not the forum itself (G23).
@@ -173,7 +183,7 @@ Patch release on Michael Paik's rulings of 23 November 2026 (Gate 1 of the Monda
 
 ## v3.8.1 (2026-11-21)
 
-Patch release on Michael Paik's ruling of 20 November 2026: a completion of the Primer's 8.3 from his reading of Giuseppe A. Paleologo's *The Little Book of Agent Engineering* (14 November 2026), shared in the author's public LinkedIn post, read and the link confirmed to resolve signed out on 20 November 2026 (KST). Of his notes on the book, this was the one point the account did not already carry: the model as a stochastic policy, judgment over many runs, untrusted input and the autonomy spectrum are in the Primer (8.3, 8.4, 4.4 and Part 2) and the model and harness split is in the Academy's *The Compression and the Harness*. Prepared with Claude, approved by Michael Paik.
+Patch release on Michael Paik's ruling of 20 November 2026: a completion of the Primer's 8.3 from his reading of Giuseppe A. Paleologo's *The Little Book of Agent Engineering* (14 November 2026), shared in the author's public LinkedIn post, read and the link confirmed to resolve signed out on 20 November 2026 (KST). Of his notes on the book, this was the one point the account did not already carry: the model as a stochastic policy, judgment over many runs, untrusted input and the autonomy spectrum are in the Primer (8.3, 8.4, 4.4 and Part 2) and the model and harness split is in the Academy's *The Compression and the Harness*.
 
 - **`enterprise-ai-architecture-primer.md` v2.2.1.** 8.3 gains one subsection after Harness reproducibility, Two kinds of test, and which one the evidence is: a scripted-model test establishes the orchestration, a real-model run measures the choices across several runs, a deployment needs both and the evidence says which it is. Appendix I gains Other works, one row citing the book and the post. Amendment record and How to Cite to v2.2.1. No existing sentence changes; no part or section is added or removed, so the Contents and its links stand.
 - `primer/` regenerated with `split_markdown.py --section-index --max-bytes 240000 --title "Enterprise AI Architecture Primer" --h2-split "APPENDICES"` and verified to rebuild the monolith byte for byte; `build_appendix_i.py --check` passes, the figures block being untouched.
@@ -182,7 +192,7 @@ Patch release on Michael Paik's ruling of 20 November 2026: a completion of the 
 
 ## v3.8.0 (2026-11-19)
 
-Minor release on Michael Paik's request and rulings of 19 November 2026: Lean AI is to be developed in `lean-ai/` one unit a week, as a fuller module, a book in progress and sample workflows. Under express reopening of the no-further-additions rule for Lean AI and nothing else (account-maintenance `DECISIONS.md` section A). Prepared with Claude, approved by Michael Paik.
+Minor release on Michael Paik's request and rulings of 19 November 2026: Lean AI is to be developed in `lean-ai/` one unit a week, as a fuller module, a book in progress and sample workflows. Under express reopening of the no-further-additions rule for Lean AI and nothing else (account-maintenance `DECISIONS.md` section A).
 
 - **`lean-ai/PLAN.md`**, new: the plan and the log. What is being built, the thesis the work serves, eight rules of the work (one unit a week on Wednesdays; one unit in progress at a time; the author reads every unit before it ships; no savings claim without a pilot; every servant tested, with its record kept; the author's own oversight log; Client cases only with written consent and anonymized; twelve Wednesdays to a cycle) and cycle 1, from 25 November 2026 to 10 February 2027.
 - **`lean-ai/book/README.md`**, new: the front matter of a book in progress, *Slow AI, Lean AI: The Owner's Acceptance and the Power to Stop*, with its tagline, its thesis, the author's own statement of Lean AI from his LinkedIn posts of November 2026 (the power to intervene, improved by AI and not overwhelmed by it; not headcount, a better process), the arithmetic that joins the module's cost per accepted outcome to the paper's oversight demand, ten planned chapters hung on the module's one-sentence definition and the test records as its appendices. No chapter is drafted. It reports no measurement and claims no saving.
@@ -195,14 +205,14 @@ Minor release on Michael Paik's request and rulings of 19 November 2026: Lean AI
 
 ## v3.7.1 (2026-11-18)
 
-Patch release: `restaurant-resources.md` gains a section, Public AI Incident Monitors, from the Stanford AI Index Report 2026, Chapter 3 integration of 18 November 2026 (account-maintenance `DECISIONS.md` section A), under Michael Paik's reopening of the no-further-additions rule for this work behind a Phase 0 gate. Prepared with Claude, approved by Michael Paik.
+Patch release: `restaurant-resources.md` gains a section, Public AI Incident Monitors, from the Stanford AI Index Report 2026, Chapter 3 integration of 18 November 2026 (account-maintenance `DECISIONS.md` section A), under Michael Paik's reopening of the no-further-additions rule for this work behind a Phase 0 gate.
 
 - **`restaurant-resources.md`:** the AI Incident Database and the OECD AI Incidents and Hazards Monitor, each with how it collects incidents, as stated on its own about and methodology pages read on 18 November 2026 (KST); placed before the URL Stability Notes, as a section of its own because neither belongs to the NIST, ISO or regulatory layers. No method, gate or Pantry text changes.
 - To v3.7.1: the Primer's How to Cite (the Primer itself stays at v2.2.0), with `primer/` regenerated with the flags of v3.3.8 and verified byte for byte; the `primer-workbook` README; the README masthead, Current version and How to Cite; `CITATION.cff`.
 
 ## v3.7.0 (2026-11-18)
 
-Minor release on Michael Paik's request of 18 November 2026 to add to the Primer the subjects the December 2026 revision of the Claude Certified Architect – Professional objectives brings forward. The Primer body stays free of exam and certification references; no partner-confidential material is used. Prepared with Claude, approved by Michael Paik.
+Minor release on Michael Paik's request of 18 November 2026 to add to the Primer the subjects the December 2026 revision of the Claude Certified Architect – Professional objectives brings forward. The Primer body stays free of exam and certification references; no partner-confidential material is used.
 
 - **`enterprise-ai-architecture-primer.md` v2.2.0.** Thirteen subsections added inside existing sections, about 4,000 words; no existing sentence changes, and no part or section is added or removed, so the Contents and its 143 links stand.
   - **1.2** Commitments the architecture cannot keep: five drafted commitments, why each fails and what resolves it.
@@ -222,7 +232,7 @@ Minor release on Michael Paik's request of 18 November 2026 to add to the Primer
 
 ## v3.6.0 (2026-11-17)
 
-Minor release on Michael Paik's request of 17 November 2026, under express reopening of the no-further-additions rule for this entry. Prepared with Claude, approved by Michael Paik.
+Minor release on Michael Paik's request of 17 November 2026, under express reopening of the no-further-additions rule for this entry.
 
 - **`coda.md`**, new, v1.0.0, CC BY-NC-SA 4.0: *Coda: An Ode to Tom Sawyer*, a closing passage reached by the coda sign at the end of the twelve steps. Rush's "Tom Sawyer" (1981) and Twain's *The Adventures of Tom Sawyer* (1876) are read for the person the method needs: a mind not for rent (Gate 5), the company a piece of work keeps (Gate 3), attention as the scarce input (Slow AI), reserve that holds a release (Gates 6 and 7), change expected (the Your Restaurant addendum, GRCnext™) and the exit (Informed Intent, Final Liability holding through reliance). Section VIII takes its argument from the author's LinkedIn post of 3 November 2026 on Rush's integration of Anika Nilles: integration, not replacement, as the way to bring AI into a going concern. The passage closes with an ode of seven imperatives. No line of the song is reproduced; one three-word phrase is quoted. The title of Pye Dubois's original poem differs between sources and is not given. It is not a derivation module and the count of six is unchanged.
 - **`coda-sign.svg`**, new: the coda sign drawn as an image, in a neutral gray that reads on light and dark pages. Unicode U+1D10C rendered as an empty placeholder box in a desktop browser on macOS with GitHub's font stack on 17 November 2026 (KST), so the repository uses the image, with alternative text "Coda sign" and the word "Coda" beside it.
@@ -232,7 +242,7 @@ Minor release on Michael Paik's request of 17 November 2026, under express reope
 
 ## v3.5.2 (2026-11-17)
 
-Patch release on Michael Paik's ruling of 17 November 2026. Prepared with Claude, approved by Michael Paik.
+Patch release on Michael Paik's ruling of 17 November 2026.
 
 - **`lean-ai.md` v0.1.1.** Sources and integration references gains one line: a pointer to *The Boundary and the Limit: Effectiveness, Lean AI and the Theory of the Governed Firm*, the working paper published the same day in `AI-Governance-Academy` v1.25.0, which sets out the theory behind this module: why its unit is the accepted outcome and why the power to stop comes before economy. A dated amendment note says so, and the Status line says that the status is unchanged at v0.1.1. No section, measure or record of the module changes; it remains a work in progress with no pilot run. The `lean-ai/` folder does not change: its README, protocol and evidence were issued with v0.1.0.
 - README title block, How to Cite, Current version and `CITATION.cff` to v3.5.2. Primer How to Cite and `primer-workbook/README.md` name v3.5.2 (SAK-30); the derived part 00 carries the same edit and `split_markdown.py --verify` rebuilds the monolith byte for byte. The Primer stays at v2.1.0. No step, gate, tier, role or rule of the method changes.
@@ -240,7 +250,7 @@ Patch release on Michael Paik's ruling of 17 November 2026. Prepared with Claude
 
 ## v3.5.1 (2026-11-16)
 
-Patch release on Michael Paik's ruling of 16 November 2026. Prepared with Claude, approved by Michael Paik.
+Patch release on Michael Paik's ruling of 16 November 2026.
 
 - **`README.md`, four link texts.** The library at library.grcskorea.com takes a page's title from the text of the first link in its file table row, so three rows were listed by folder name. The rows for `primer/`, `primer-workbook/` and `workbook/` now link as "Enterprise AI Architecture Primer: reading index", "Primer Workbook" and "Consultant Workbook: reading index", the headings of the pages they open, and the consultant's reader path names the workbook's reading index the same way. No link target changes; each row keeps its three cells.
 - **Recorded here, already on `main`.** The untagged commit `3c1daeb` of 15 November 2026 gave the `lean-ai/` row the link text "Lean AI: Protocol and Evidence". This release is the first tag that carries it.
@@ -259,11 +269,11 @@ New module, issued as a work in progress (WIP). Lean AI (`lean-ai.md`) joins as 
 - **`README.md`**: title block to v3.5.0; a reader path for the business owner, architect or finance reviewer; two file table rows after `take-out-delivery-and-vending-machines.md`; How to Cite and the current-version paragraph. **`CITATION.cff`**: version 3.5.0, date-released 2026-11-15, and the abstract names Lean AI.
 - Primer How to Cite and `primer-workbook/README.md` name v3.5.0 (SAK-30); the derived part 00 carries the same edit and `split_markdown.py --verify` rebuilds the monolith byte for byte. The Primer stays at v2.1.0.
 - `ECOSYSTEM.md` names the module from `rolldabones` v2.3.8 of the same day, on Michael Paik's ruling of 15 November 2026. Not in scope, logged: the web application at kitchen.grcskorea.com carries the module only after a rebuild that he releases; `definition-of-done` pins the Kitchen at v3.3.7 under the lag rule.
-- Added on Michael Paik's express request of 15 November 2026, which reopens the no-further-additions rule for this one addition. Prepared with Claude, approved by Michael Paik.
+- Added on Michael Paik's express request of 15 November 2026, which reopens the no-further-additions rule for this one addition.
 
 ## v3.4.0 (2026-11-10)
 
-Minor release. Michael Paik's rulings of 10 November 2026 on D1 to D7 of `Book Review 2026-11-10/12_Primer_Review/Primer_Carry_Forward_v0.1.md`, the decisions the v3.3.8 review release left open: every recommendation approved. Prepared with Claude, approved by Michael Paik.
+Minor release. Michael Paik's rulings of 10 November 2026 on D1 to D7 of `Book Review 2026-11-10/12_Primer_Review/Primer_Carry_Forward_v0.1.md`, the decisions the v3.3.8 review release left open: every recommendation approved.
 
 - **`enterprise-ai-architecture-primer.md` v2.1.0.** No part or section is added or removed; the amendment record says so.
   - **D1, six delivery routes.** Claude Models on Google Cloud (Anthropic managed), "the Claude API, run by Anthropic and reached through your Google Cloud project" (Anthropic-managed page, read 10 November 2026), becomes a route of its own, as Claude Platform on AWS is beside Bedrock: a row in 2.8's route table (Google Cloud Marketplace billing, claude.googleapis.com, the Claude API request format, `roles/claude.*`, a separate Anthropic organization under Anthropic's Commercial Terms, Anthropic as data processor), the 2.3 platform map and currency note, the 2.15 one-page item, Appendix B (two places) and Appendix H. The GCP Vertex AI row is labeled as the Google-managed offering. The 2.8 heading reads "the six delivery routes".
@@ -278,7 +288,7 @@ Minor release. Michael Paik's rulings of 10 November 2026 on D1 to D7 of `Book R
 
 ## v3.3.8 (2026-11-10)
 
-Patch release. The review and verification of the Enterprise AI Architecture Primer of 10 November 2026 (801 findings by Opus and Sonnet, every quotation checked by script; 1,371 claims checked against primary sources), applied on Michael Paik's rulings of 10 November 2026, which accepted every recommendation of Recommended_Rulings_Primer_v0.1. Prepared with Claude, approved by Michael Paik.
+Patch release. The review and verification of the Enterprise AI Architecture Primer of 10 November 2026 (801 findings by Opus and Sonnet, every quotation checked by script; 1,371 claims checked against primary sources), applied on Michael Paik's rulings of 10 November 2026, which accepted every recommendation of Recommended_Rulings_Primer_v0.1.
 
 - **`enterprise-ai-architecture-primer.md` v2.0.3.** No part or section is added or removed; the amendment record says so.
   - **Group 1, Final Liability.** The Part 4 go-live row names the business system owner, a named executive by role, as Accountable at every tier, with the approving body by tier in an Approves note, and the sentence below it reads "go-live approval authority moves with tier"; the Part 6 data-flow record and the 2.8 lens row name the privacy lead by role, with a deputy.
@@ -299,21 +309,21 @@ Patch release. The review and verification of the Enterprise AI Architecture Pri
 
 ## v3.3.7 (2026-11-09)
 
-Patch release. Train D of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train D of the improvement rotation (review of 24 October 2026).
 
 - README, License: one line points to `rolldabones/LICENSING.md` (v1.0.0, new), which states once what the account's two licenses permit, that a Client's use in its own operations may fall outside NonCommercial, how to ask and why the two licenses do not mix.
 - Primer How to Cite and amendment record and `primer-workbook/README.md` name v3.3.7 (SAK-30); the derived part 00 carries the same edits and `split_markdown.py --verify` rebuilds the monolith byte for byte. README title block, How to Cite, Current version and `CITATION.cff` to v3.3.7. No step, gate, tier, role or rule of the method changes.
 
 ## v3.3.6 (2026-11-04)
 
-Patch release. A completion of the service receipt, on Michael Paik's ruling of 4 November 2026. Prepared with Claude, approved by Michael Paik.
+Patch release. A completion of the service receipt, on Michael Paik's ruling of 4 November 2026.
 
 - **`take-out-delivery-and-vending-machines.md` v1.2.1.** The service receipt gains one line, what continued after a stop (active workers, queued or recurring work, external dependencies, task credential access), each recorded as verified ended, observed continuing or unverified, and Hand back names the three statuses: an agent's assurance and a missing log are unverified, never ended. Source basis credits the formulation to Nate B. Jones's public video and subscriber briefing of 18 October 2026; no members-only page is cited. No step, gate, tier, role or rule of the method changes.
 - Primer How to Cite and amendment record and `primer-workbook/README.md` name v3.3.6 (SAK-30); the derived part 00 carries the same edits and `split_markdown.py --verify` rebuilds the monolith byte for byte. README title block, How to Cite, Current version and `CITATION.cff` to v3.3.6.
 
 ## v3.3.5 (2026-11-03)
 
-Patch release. Train C of the improvement rotation (review of 24 October 2026), rows 7 and 9. Prepared with Claude, approved by Michael Paik.
+Patch release. Train C of the improvement rotation (review of 24 October 2026), rows 7 and 9.
 
 - **`enterprise-ai-architecture-primer.md` v2.0.2, Contents.** The 143 links pointed to anchors that resolve only in this file, which GitHub does not render; in the reading copy's part 00 they resolved to nothing. Each now opens its section in the part file under `primer/` that carries it, with the anchor computed for that part. The boxed "Known defect in the reading copy" note is withdrawn and the paragraph says where the links go. No part, section or text outside the Contents block changes; the amendment record says so. `primer/` regenerated and verified byte for byte.
 - **`workbook/README.md`.** The index said the parts exist because GitHub does not render the source; the Workbook is 107,774 bytes and renders. Regenerated with `split_markdown.py` as changed in `account-maintenance` v1.10.31, it says the parts put each section in a file of its own, so that one can be opened, linked and printed without the rest. The 48 parts are unchanged.
@@ -321,7 +331,7 @@ Patch release. Train C of the improvement rotation (review of 24 October 2026), 
 
 ## v3.3.4 (2026-11-03)
 
-Patch release. Train C of the improvement rotation (review of 24 October 2026). Prepared with Claude, approved by Michael Paik.
+Patch release. Train C of the improvement rotation (review of 24 October 2026).
 
 - **Process prose out of the amendment notes.** The sentence "Found by the whole-account review of 15 October 2026." leaves seven amendment notes: `consultant-workbook.md` (two, v1.4.1), `karpathys-kitchen.md` (two, v1.2.1), `coetzees-kitchen.md` (v1.1.1), `newtons-kitchen.md` (v1.1.1) and `service-record.md` (v1.1.1). Each note keeps its date and its change; no gate, tier, role, derivation, record or rule changes. `workbook/` regenerated with `split_markdown.py` (the command of v2.13.0, which reproduced the existing 48 parts exactly before use) and verified byte for byte.
 - **Primer citations to v3.3.4 (SAK-30):** How to Cite, the amendment-record line and `primer-workbook/README.md`; the derived part 00 carries the same edits and `split_markdown.py --verify` rebuilds the monolith byte for byte; the Primer stays at v2.0.1.
@@ -333,7 +343,7 @@ Patch release.
 
 - **`mondrians-kitchen.md`** v1.0.3: line 77 lists the five authorizer conditions in the DOCTRINE.md section 8 list form; line 166 names the four elements of Informed Intent in that list form, in parentheses, with evidence and acceptable risk outside it; the two National Gallery of Art sources (line 239) move to the addresses the old ones now redirect to, the collection page at `nga.gov/artworks/52614-...` and audio stop 19 at `nga.gov/node/856066`, both read in a browser on 2 November 2026 (KST) and carrying the passages the module cites (balanced asymmetry, dynamic equilibrium, "the diamond compositions were about cutting"); the Museum of Modern Art page (line 240) read the same day and unchanged. The account's link check had listed these addresses as refused (403) or unreachable from its client.
 - **Primer citations to v3.3.3 (SAK-30):** How to Cite, the amendment-record line of v3.3.2 and `primer-workbook/README.md` name v3.3.3; the derived part 00 carries the same edits and `split_markdown.py --verify` rebuilds the monolith byte for byte.
-- Train B of the improvement rotation (review of 24 October 2026). README title block, How to Cite, Current version and `CITATION.cff` to v3.3.3. Prepared with Claude, approved by Michael Paik.
+- Train B of the improvement rotation (review of 24 October 2026). README title block, How to Cite, Current version and `CITATION.cff` to v3.3.3.
 
 ## v3.3.2 (2026-11-02)
 
@@ -341,7 +351,7 @@ Patch release.
 
 - **`mondrians-kitchen.md`** v1.0.2, line 166: the four elements of Informed Intent are listed in the DOCTRINE.md section 8 list form (purpose, authority, boundaries and exit), with evidence and acceptable risk named separately as what the authorizer will need, in place of a six-item list that read as the instrument.
 - **Primer citations to v3.3.2 (SAK-30):** `enterprise-ai-architecture-primer.md` How to Cite and `primer-workbook/README.md` line 3 had named Slow AI Kitchen v3.0.2; both now name v3.3.2, with a dated line in the Primer's amendment record; the Primer stays at v2.0.1. The derived part `primer/00-enterprise-ai-architecture-primer.md` carries the same two edits and `split_markdown.py --verify` rebuilds the monolith byte for byte.
-- Found by the whole-account review of 24 October 2026 (reader report 01); train B. README title block, How to Cite, Current version and `CITATION.cff` to v3.3.2. Prepared with Claude, approved by Michael Paik.
+- Found by the whole-account review of 24 October 2026 (reader report 01); train B. README title block, How to Cite, Current version and `CITATION.cff` to v3.3.2.
 
 ## v3.3.1 (2026-11-02)
 
@@ -350,7 +360,7 @@ Patch release.
 - **`mondrians-kitchen.md`** v1.0.1: GRCnext™ is read as asking whether the choices can be executed within the tolerance set for each critical service, not within 72 hours (lines 123, 135 and 187); the 72-hour test belongs to RedCap-00 and GRCnext-Copilot scores against tolerance (`rolldabones/ECOSYSTEM.md`).
 - **`federal-workforce-literacy-bridge.md`**: section 8 no longer calls the module the U.S. federal workforce dimension, which contradicted the scope note of 15 October 2026; it covers the public workforce system's framework, not the federal-employee duty under OMB M-25-21.
 - **Recorded:** Michael Paik's GitHub edit 1fbacc0 of 1 November 2026, made after v3.3.0 outside the release process, changed the README's web-application paragraph from five derivation modules to six "as of the v3.3.0 rebuild of 1 November 2026"; he confirmed on 2 November 2026 that the application was rebuilt with My Kitchen that day, so the line stands and the v3.3.0 entry's statement that the application carries five is superseded.
-- Found by the whole-account review of 24 October 2026 (reader report 01); train B of the improvement rotation. README title block, How to Cite, Current version and `CITATION.cff` to v3.3.1. Prepared with Claude, approved by Michael Paik.
+- Found by the whole-account review of 24 October 2026 (reader report 01); train B of the improvement rotation. README title block, How to Cite, Current version and `CITATION.cff` to v3.3.1.
 
 ## v3.3.0 (2026-11-01)
 
@@ -360,14 +370,14 @@ New module. My Kitchen (`my-kitchen.md`) joins as the sixth standalone derivatio
 - **`README.md`**: title block to v3.3.0; derivation-module reader path extended to six; file table row added after `wiszowatys-kitchen.md`; How to Cite and current-version paragraph updated. The web-application paragraph is unchanged and stays accurate: the application carries five modules as of the v3.2.0 rebuild of 21 October 2026 and is rebuilt from this release only after a human release.
 - **`CITATION.cff`**: version to 3.3.0, date-released to 2026-11-01; abstract from "five" to "six derivation modules".
 - Not in scope, logged: `ECOSYSTEM.md` line 17 and DOCTRINE.md section 5 still name three derivation modules; the count is carried by train B of the improvement rotation (sweep of 2 November 2026), which counts six from this release.
-- Added on Michael's express request of 1 November 2026, which reopens the no-further-additions rule for this one addition. Prepared with Claude, approved by Michael Paik.
+- Added on Michael's express request of 1 November 2026, which reopens the no-further-additions rule for this one addition.
 
 ## v3.2.1 (2026-10-26)
 
 Patch release. `restaurant-resources.md`: the three NIST IR 8286 addresses that returned 404 on two runs of the account's link check (8286A Rev. 1, 8286B and 8286C Rev. 1) are re-pointed to the forms csrc.nist.gov uses (`/pubs/ir/8286/a/r1/final`, `/pubs/ir/8286/b/upd1/final`, `/pubs/ir/8286/c/r1/final`). 8286A Rev. 1 and 8286C Rev. 1 were read at their new addresses on 26 October 2026 (KST), both final, December 2025; the original 8286B (February 2022) reads withdrawn on 26 February 2025, superseded by 8286B Update 1, whose address is taken from that page and was not read. The series sentence names the current editions. No other text changed.
 
 - **Record of a variance (owed since v3.2.0).** The v3.1.0 and v3.2.0 commits and annotated tags carry author and tagger `rolldabones <sonupaik@gmail.com>`, not `Michael Paik`, because the Mac's global `git config user.name` had become `rolldabones`; v3.2.0 was verified under `RELEASE_AUTHOR=rolldabones`, deliberately, and history is not rewritten. The name was reset on 21 October 2026; this release is authored by Michael Paik.
-- Prepared with Claude, approved by Michael Paik, at the weekly sweep of 26 October 2026 (KST).
+- Released at the weekly sweep of 26 October 2026 (KST).
 
 ## v3.2.0 (2026-10-21)
 
@@ -444,7 +454,7 @@ or the other three derivation modules.
 
 ## v3.0.2 (2026-10-20)
 
-Patch. Independent review of 20 October 2026; changes made with Claude, approved by Michael Paik. No step, gate, tier, role or rule of the method changes, and no file is added, moved or removed.
+Patch. Independent review of 20 October 2026. No step, gate, tier, role or rule of the method changes, and no file is added, moved or removed.
 
 **Enterprise AI Architecture Primer v2.0.1** (`enterprise-ai-architecture-primer.md`), with a dated entry in its amendment record. Appendix I rebuilt from `primer/figures.yaml` with `tools/build_appendix_i.py`; `primer/` regenerated, the same 21 part files, verified to rebuild the Primer byte for byte.
 
