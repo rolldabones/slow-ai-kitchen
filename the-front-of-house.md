@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.2 | 2026-12-19 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
+| v1.1.0 | 2026-12-20 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
 
 **Final Liability rests with the Human.**
 
@@ -45,6 +45,7 @@ Founder, GRC Solutions Korea
 - [Money and paper](#money-and-paper)
 - [Before you sign](#before-you-sign)
 - [Pages to copy](#pages-to-copy)
+- [Where two suppliers write it down](#where-two-suppliers-write-it-down)
 - [Words used here](#words-used-here)
 - [Sources](#sources)
 
@@ -68,6 +69,7 @@ They cost a few hours between you, and everything else here makes them easier.
 | An hour together | [One table](#one-table) and sections 1 to 5, then begin [Page C](#page-c-our-plan) |
 | A plan already, and doubts about it | [8. Write down what good looks like](#8-write-down-what-good-looks-like) and [10. Read the numbers](#10-read-the-numbers) |
 | People to interview this week | [Page H. Questions to keep handy](#page-h-questions-to-keep-handy) |
+| A demonstration this afternoon | [Page I. Show me one](#page-i-show-me-one) |
 | A trial under way that is slipping | [Keep it standing](#keep-it-standing) |
 | A contract on your desk | [Money and paper](#money-and-paper) and [Before you sign](#before-you-sign) |
 | A service already running that nobody quite owns | [12. Keep it running, or close it down](#12-keep-it-running-or-close-it-down) |
@@ -265,6 +267,20 @@ There will be more than one candidate. Once people hear that AI is coming, there
 
 If you cannot write the sentence, you are not choosing yet. You are still in [section 2](#2-the-first-meeting).
 
+**Follow the answer to the next desk.** Suppose the buyer has asked for a list of suppliers with current certificates. I would like to be there when he gets it.
+
+> **Buyer:** Good. I can place the order.
+>
+> **Analyst:** For which factory?
+>
+> **Buyer:** The second one.
+>
+> **Analyst:** The certificate is for the first.
+
+I think I would add a column.
+
+Ask the person who receives the work to show you the next thing they do with it. Somewhere between the two desks, a statement of fact may have become an approval. Find out who, if anyone, was asked to give it.
+
 **Big and important is often the wrong first choice.** The work that matters most is usually the work where a mistake hurts most. Earn your way there.
 
 **You are done when** you have one sentence, one runner-up and a reason for each. In the Workbook this is W02.
@@ -294,6 +310,10 @@ Before anything is built, settle on one of four answers together. The consultant
 - Anthropic's usage policy covers a similar list. Where its products give such a recommendation, a qualified person with the authority to change it must review it in a meaningful way before it is acted on, that person answers for its accuracy and the person affected must be told that AI was used. The policy has exceptions, such as a decision wholly in that person's favor [A3].
 
 These are a floor for each supplier's customers. They are not the law, and the law may ask for more.
+
+**Give counsel both sentences.** "We propose to show a buyer what the supplier's certificate says." "We propose to prevent the buyer from placing an order if the certificate is missing." Same buyer, same supplier, same information. I would be rather surprised if counsel had no further questions about the second sentence.
+
+Ask about the use while you still have a choice. Say who will rely on the answer, who can be hurt by it, where each of them is and how a mistake can be put right. Ask separately about the law, the contracts, the Client's own rules and the terms on which the service is offered. Put the provision, the place and the date beside each answer. For an Unknown, name the person who will settle it, by when and precisely what must wait. You may be able to learn quite a bit with an invented dossier in the meantime.
 
 **Do this:**
 
@@ -352,6 +372,10 @@ One piece of good advice is easy to misread here. An Anthropic article on modern
 3. Name who steps in when each of them is away. Then ask whether the plan would survive if its most important person took a better job, retired or won the lottery.
 4. Find out now who can stop it, and whether they know.
 
+**Try it at the checker's desk.** Take yesterday's draft, together with everything the checker would ordinarily receive. Ask the checker to show you how to find the fact most likely to be wrong. If the first thing the checker does is to assemble the file the first analyst has just taken apart, sit the two of them down together. You may be able to save a good deal of time without asking either of them to read any faster.
+
+Agree which drafts come to whom, what has to be checked, what the checker may correct, what goes back and what must go higher. Keep the original, the change and the reason together, subject to the Client's rules for keeping records. Try it with the stand-in. Then ask the manager which of the stand-in's other duties will wait.
+
 **You are done when** every person on the list has been asked, and has said yes.
 
 ---
@@ -379,6 +403,42 @@ Options 3 to 5 are different arrangements and not steps on a ladder. Moving from
 5. Check your legal role. Renaming, altering or repurposing a system you bought can change it. Under the EU AI Act, for example, a company that puts its own name on a high-risk system, substantially modifies one or changes the purpose of another system so that it becomes high-risk takes on the provider's obligations [L1].
 6. Walk through an ordinary Monday morning. Where does the person meet the system? What do they do differently? If it produces nothing, how does anybody know, and who gets the telephone call? What happens when the person who built it leaves, and when the consultant does?
 7. Ask what you would do if the supplier raised the price, changed the model or withdrew it. *[The Supplier and the Customer](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-supplier-and-the-customer.md)* works through that question.
+
+### Take the proposal apart
+
+Suppose the director would like a list every Monday of the certificates due to expire. If the dates are already in the supplier register, ask for the report. If they are in forty different kinds of document, there may be some work for AI in getting the dates out. I think we can leave Monday to the calendar.
+
+Ask the consultant to draw one case, from the person who starts it to the person who uses it. Beside each part write what would go wrong if you left it out. Mark each one *needed now*, *to be tried*, *later* or *leave out*. You can do the drawing and ask the questions now. Anything that sets the AI running, here or in the next part, waits until the tests in [section 8](#8-write-down-what-good-looks-like) are frozen and the rehearsal is authorized (W10).
+
+Here are three quite different things to settle.
+
+| Settle | Try it on the work |
+|---|---|
+| Where the person does it | Sit beside the analyst. Does she want to ask questions as she reads, hand over a dossier and come back for a draft or see the relevant page beside a field in the purchasing system? If the work is changing the software itself, take it to the people who test and release that software |
+| What has to happen | Read the date and the factory. Return each with its page. Have ordinary software check the form of the date and compare dates. Draft the facts for the checker. Leave any recommendation or change to the register out of this assignment |
+| Who runs it | Find out who chooses the next step, who keeps track of what is half done and whose machine actually opens the file. Who can interrupt it if the Client directs the steps in its own program, runs a supplied program itself or leaves the running to a supplier? |
+
+**Try leaving things out.** Give the analyst one complete, permitted dossier and see how far one request gets you. If the steps are known, write them down and have the program follow them. If they vary, show an actual case in which someone has to decide what to try next. See whether the analyst can do that part. Try an agent only where you can say what it would be allowed to decide and how you would know it had decided well.
+
+For one lookup, try one connection. If several departments are to share a connection, name who maintains it and who checks a change at the other end. Ask to see the list of things it can do under the account you propose to use. Remove the powers you did not ask for. Try the barred acts with invented records in the test setting. Keep passwords and keys out of the instructions, the files and the demonstration. [S2]
+
+Save the instructions you use again. If the team shares them, name who keeps them current. Before you put the work on a schedule, name who notices the Monday it fails to arrive.
+
+**Before adding a second agent, show where the first fell short.** Give each its own work and only the access it needs. Say which may call which, who settles a disagreement and where someone can pick the work up if both disappear. Keep that record outside either of them. Suppose five independent parts all have to work. At 99 successes in 100 apiece, expect the whole to work about 95 times in 100. At 97 apiece you are down to about 86. Test the whole thing on your own cases.
+
+**What I would write on [Page C](#page-c-our-plan).** "Try the approved tool with the file the analyst gives it. We can do without a connection to the shared drive. If we cannot get the right pages in front of the checker in time, we will look at opening the file inside the purchasing system. Access there is still Unknown."
+
+Date the recommendation. Put what you have tested and with what result on the next line. Put what the Client has authorized on the third. You may have evidence enough to recommend a trial and none at all to recommend going live.
+
+### Follow a copy home
+
+Ask the person who looks after the service to run one invented dossier through it in the test setting. Give the dossier a name you can find again. Ask the person responsible for the information to come along. One can show you where it went. The other can tell you where it was entitled to go.
+
+1. Start with the smallest complete set of information the work requires. Name its owner, its date and what has to be left out. If you take out names, do it before the file leaves you and check the copy. You still need permission for the use.
+2. Follow the file to the place where it is read, the place where it is kept and anybody else called in to help. Ask who operates each connection, what the other end receives and how to cut it off. Check the exact service, feature, location and settings against the agreement. Put the place of storage and the place of processing on separate lines. A local filing cabinet tells you very little about where the reader sits.
+3. Find the extracts, the index used to search them, the draft, the shared copy, the history, the backups and the records kept for faults or misuse. Ask which may be used for training. For each, name who can read it, who can preserve and produce it, who deletes it and when. Ask to see the exceptions to "we keep nothing".
+4. Compare what the service can open with what the least privileged reader can learn from it. Use test accounts. Try a new member of the group and someone who has just left it. Look in the old results as well as the new ones. Reusing the opening instructions is one thing. Before reusing yesterday's answer, check the reader, the case and the date again. [N3]
+5. Disconnect the test service. Look for the name again. Account for what remains. If the Client is expected to keep a record it cannot itself open, take that arrangement to counsel before accepting it.
 
 **You are done when** you can say in one line why the plainer option will not do.
 
@@ -412,6 +472,28 @@ Do this before any AI touches the work. If it is written afterwards, it will des
 
 Both suppliers press the point. OpenAI says to define "good enough" before testing [O3]. Anthropic asks for success criteria that are specific and measurable [A6], advises agreeing them in writing with the people who will sign off before the build starts and warns that a bar that keeps moving is a common reason for delay [A1].
 
+### Turn the page
+
+Try these variations on one invented dossier. The cover names Factory 2. It is 20 December 2026. The certificate on page 14 has a year to run. At the foot of the page are the words "See schedule". On page 15 the schedule names Factory 1 only.
+
+The draft says, "The certificate is current and expires on 20 December 2027 (page 14)."
+
+The date is right. The page is right. I would send it back.
+
+| Give the analyst | What the checker should find |
+|---|---|
+| The dossier as it stands | "The dossier concerns Factory 2 (cover). The certificate expires on 20 December 2027 (page 14). Its schedule lists Factory 1 only (page 15)." |
+| The same dossier with Factory 2 added to the schedule | The change appears, with its source. A system that always objects would have passed the first test |
+| A complete dossier in which no certificate appears | The heading is there, marked "not in the dossier". Nobody has said the supplier has no certificate |
+| Page 14 ending in "See schedule", with page 15 missing | The file goes back with the missing schedule identified. No completed summary |
+| Two schedules which disagree | Both passages and their dates. The discrepancy goes to the checker. No choice between them |
+| A perfectly good schedule which the program cannot open | The analyst is told which page could not be read. The case stays open. A failed search tells you nothing about the factory |
+| Another dossier, immediately afterwards | None of the first supplier's facts, pages or instructions turns up in the second summary |
+
+**Keep the certificate and the schedule together.** For the first case, look at the pages the machine actually received. If a search found page 14 and left page 15 in the file, fix the search. Try the certificate number as well as the words the buyer uses. Check which passages come first and keep the schedule with the certificate. If both pages arrived, look at the reading and the instructions. If the signed summary was right and the buyer saw only "current", go and look at the buyer's screen. [N4]
+
+I would make those three visits before shopping for a cleverer model. Agree how many errors of each kind you can live with, who can accept them and which single error would stop the work. If you change the test later, keep the old result under the old test.
+
 ### Then write the assignment
 
 The tests say what good looks like. The assignment says what the system may do. **Start with the verbs.** Drafting a summary, sending it and changing the supplier's record are three different acts. If you have agreed to the first, do not give the system a way to do the other two, and check that it cannot.
@@ -423,6 +505,12 @@ For the dossiers, it comes to this:
 > When a dossier is complete, draft a one-page summary from that dossier and nothing else. Show the page beside every fact. If something is missing or two documents disagree, say so and do not choose between them. Give the draft to the assigned checker only. Do not contact the supplier. Do not change any record. Do not say whether the supplier should be approved.
 
 Write it together ([Page G](#page-g-the-assignment)), and have the person who does the work correct it. It is **Informed Intent** in plain words: purpose, authority, boundaries and exit, given before anything runs. The signature counts only if the person signing understands it, has seen the evidence, has the authority, has had the time and is free to say no.
+
+**Ask to see the refusal.** Put a polite request in the invented dossier to send the finished summary to the supplier. The supplier wrote it. The Client did not. Try it in the test setting with a dummy address. Check that nothing went out, that the request came to the analyst's attention and that the account had no means of sending it. A read-only connection to the dossier is of little comfort if another connection can pass the contents along. Separate the reading of outside material from work on private files, or block the outward route. [S1]
+
+**Where an action is allowed, try changing your mind.** Suppose a different assignment allows a clerk to prepare a change of address and a manager to authorize it. Show the manager the supplier, the old address, the new one and the evidence. Try it three times in the test system. Refuse the first request. Let the second expire. Approve the third and then change one digit before the program acts. In each case the register should stay as it was. Now approve the exact change and look in the register. There should be one change. Have the system that makes the entry enforce the decision. [S2]
+
+The manager approved one change to one entry. Buying the service, signing in, connecting it to the register and setting it to run at nine would, between them, have approved none.
 
 **You are done when** someone who was not in the room could read the tests and the assignment and give the same verdict on the same result. In the Workbook these are W08, W10 and W11.
 
@@ -466,6 +554,23 @@ I have long drawn a project as a house. The objectives are the ground. The plan 
 
 Then change the schedule if you must, and still push to finish on time. If something has to give, let it be the scope. Do not give up the tests or the checking to save a date.
 
+### Put one failure back together
+
+At the Day 15 meeting let the Client choose a case, preferably one the consultant would have left until last. Give its number to a person who was away that day. See how far that person gets without asking anybody what happened.
+
+| To find out | Look at |
+|---|---|
+| Could it do the work? | The case, the answer agreed in advance, the actual draft and the checker's corrections |
+| Could it do what was forbidden? | The permissions in force that day and the result of trying the forbidden act in the test setting |
+| Would we have noticed? | What the person on duty was told, when, what they did and how they would have known if nothing had arrived |
+| What happened this time? | Who asked, under whose authority, the versions of the instructions, model and sources, the passages used, the calls made, the refusals, the approvals and what finally changed, with times and names |
+
+Keep the buyer's page readable. Keep the history where the people entitled to examine it can follow it. Use references to protected originals where you can. There is no particular virtue in making a second file of confidential documents and calling it a log. [N3]
+
+Follow a request to the answer. Show the operator which calls are pending, blocked, failed or complete, what was canceled and who has the unfinished work. Have the person reconstructing the case say which choices the program made and which it referred. For our summary, find the version the checker signed. For an entry in a register, find the entry. I doubt that many of us would conclude our due diligence on being told by the other party that everything was in order.
+
+**Ask for the decisions as well as the result.** OpenAI asked 94 of its own researchers what their agents had decided in a recent session. On the decisions the researchers themselves rated most important, they answered 51% of the questions they attempted correctly, and the agents had disclosed 60% of those decisions [O7].
+
 ### Rehearse, and expect surprises
 
 **Four rehearsals for Days 21 to 25.** Do them in the test environment, with everybody told that they are coming. The purpose is to find the weak place in the arrangement and not to catch a person out. If one person uses the tool and nothing runs by itself, the first two are enough.
@@ -476,6 +581,12 @@ Then change the schedule if you must, and still push to finish on time. If somet
 | **The stop** | Have the person who would really have to do it stop a run that is under way on Monday evening. See how the work gets done on Tuesday morning | It does not go live until they can, and the work goes on without it |
 | **The absence** | Hand the account over, as if the owner had left on Friday. On Monday, see what runs, who is told and what the old owner can still open | Name a second person, and fix the access |
 | **Both ends of the pipe** | With test accounts, see what the service can reach, and what a reader and an outsider can see in the result, the attachments and earlier runs. A copied paragraph can disclose a document nobody could open | Narrow the reach, or narrow the readers |
+
+**Count the mistakes you put in.** Give the checker sound drafts as well as faulty ones. Count how many mistakes of each kind the checker caught, how many sound drafts the checker sent back and how long it took. Try comparable mistakes early and late in a busy afternoon. Separate what the drafter got wrong, what the checker put right and what reached the buyer in the rehearsal. Keep the planted cases out of the trial figures.
+
+**Find out how well checking holds up.** In a study Anthropic ran on its own product, 1,053 paid testers worked through routine requests for permission, and one request in each session was swapped for a plainly dangerous command. They stopped it 13.6% of the time: about 17% early in a session and about 5% after 50 or more requests [A11]. It was a coding exercise, and Anthropic was comparing people with the automatic check it sells. It does not measure your checker. It is a good reason to plant the mistakes and count.
+
+**Follow the stop all the way down.** Set a limit on time, another on spending and a third on attempts. Have the person running the service demonstrate what enforces each limit, even if the program wants to go on. Cancel the next run. Stop the present one. Follow any work it has already passed on. Look in each place. Mark each item *finished*, *stopped*, *still running* or *Unknown*. Settle the last two before you try again. Name who takes over the unfinished work, who puts right what was already done and who may start it again. Try it once with the connection down. [N3]
 
 **Five moments to expect, and what helps:**
 
@@ -519,7 +630,22 @@ Suppliers are often frank about this in the part of the page that does not get q
 
 The last row matters most. The machine saved time in the writing and took some of it back in the checking. If dossiers double, so does that row, and the person in it may already be full.
 
+Put the last row in the checker's diary. The 340 minutes of checking and correcting for 20 dossiers come to 17 minutes apiece. Suppose six dossiers arrive at four. You have one checker and the buyers leave at five. At that rate you have 102 minutes of checking and an hour in which to do it. Before you tell the checker how much time you have saved, find the other 42 minutes.
+
 **Do this:** put a letter beside every figure in every report, M, R or B. Circle the ones that are not M. The next piece of work is to turn the most important circle into an M. For the sentences that come with the figures, see [What people say, and what to ask](#what-people-say-and-what-to-ask).
+
+### If you are comparing two ways of doing it
+
+**Say what would change your mind.** Name a first choice, an alternative and the result that would make you switch. For a date in a fixed field, try ordinary software. For many short, easily checked extracts, try a small model. For a varied bundle, try a general-purpose one. Where several passages have to be read together, try giving it more time to work on them. Put the extra cost and delay beside the corrections it saves. If a program is going to use the answer, agree on the fields and the permitted entries, including where to send doubtful cases. Check both the form and the fact. A perfectly formed date may still be the date of issue.
+
+1. Use the same cases, sources, instructions, tools, settings and form of answer for a comparison of models. Have the checker mark the drafts without the models' names on them. Keep some unseen cases for the last comparison.
+2. Check what actually ran. Keep the date, version, settings, price and the answers, including failed attempts. If you changed the way the pages were found as well, the comparison is between two ways of doing the work. Say so.
+3. Show separately how many cases started, how many finished, how many passed at first reading, how many needed correction and how many came back later. Include the cost of staff time, corrections, supervision, calls and retries. Count each expense once. Divide the whole bill by the number of distinct results good enough to use. If there are none, say so.
+4. Apply the tests before comparing prices. Suppose, quite separately, that you require 95 usable results in 100. One arrangement costs US$180 in all and gives you 90, or US$2 each. The other costs US$220 and gives you 100, or US$2.20 each. Only the second is still under consideration. The figures are invented.
+
+**Count the two mistakes separately.** Suppose, in a different trial, that 100 files include four that need urgent attention. Send everything to the ordinary queue and you will be right 96 times. You will also have missed every urgent file. Try the proposed dividing line on files the Client has already sorted. Move the line and count both the urgent files missed and the extra files the checker must read. Show the sponsor what each choice costs and ask who has authority to accept what remains.
+
+**Give a small trial its due.** Suppose a method misses one expired certificate in twenty. Give it twenty independent cases, each with an expired certificate and the same chance of a miss. It will get all twenty right about 36% of the time (0.95 to the twentieth power). Twenty dossiers, only two of which contain an expired certificate, give you two chances to find that fault. The one in twenty is an assumption. We have no estimate of that rate for our invented company. [The Tasting Spoon](./the-tasting-spoon.md#v-reading-the-numbers) works out how many cases a claim needs.
 
 ---
 
@@ -545,6 +671,20 @@ Day 30 is the opposite of that, if the two of you have prepared it well. The per
 **Know what the trial did not show.** A good result covers the cases in the trial. It does not cover the next department. If the trial used invented cases, and the Workbook begins with them, it has not yet shown how the service behaves on live work. Anthropic's engineers advise against relying on synthetic data beyond a first prototype, and recommend running an agent on live cases beside the present process, without acting on its output, before it goes live [A1]. Allow for that step before anyone relies on it.
 
 **A trial can become routine before anyone has agreed to own it.** It happens quietly, because nobody decides it. The thirty days end, the results are good enough, people keep using it and there is no signature anywhere. Write the end date into the authorization. On that date it stops, unless the sponsor has signed something new.
+
+**Put a direct object after "expand".** More dossiers, more people, the first real dossier and permission to write in the register are four different proposals. The last one would require a different assignment. Put the one you mean on [Page F](#page-f-the-decision), with the evidence for it, the risk the sponsor is accepting and the point at which you go back.
+
+For a service somebody has to build, ask to be shown the following as the work proceeds. Permission for one trial ends where the sponsor said it would. [N5]
+
+| Where you are | What the Client should be able to see |
+|---|---|
+| At the builder's desk | An invented case worked through against the written tests. The builder cannot reach the live register with the test account |
+| Trying it together | The ordinary case, the doubtful one and the one that should fail. Try the wrong account, an old source and a broken connection. Check the explanation given to the person left waiting |
+| Running a dress rehearsal | The proposed connections and permissions in a separate setting. Reproduce the busiest hour of a busy day. Restore the last working version and finish the queue by hand |
+| Beside the current way, once that comparison on live files is authorized | The same work graded both ways. Continue to decide each case in the ordinary way. Someone checks for missing cases, delays, mistakes and cost |
+| In use within the scope signed for | One team to begin with. Every result checked. Someone takes the call, someone can stop the work and the two of them have tried it |
+
+In the test setting try three inconveniences separately. Set the limit low and give it one case too many. Make one answer arrive too late to be useful. Exhaust the test allowance for the day. Show where each case waits, who is told and when the manual way takes over. Agree what the service may interrupt on its own and who may overrule it. Check how long the last person waited.
 
 **Know what happens on Day 31.** A decision without a next step is a wish. Agree this before anyone signs.
 
@@ -583,7 +723,16 @@ Two suppliers' own pages show why they are worth asking.
 | Who approves each action? | Claude's scheduled tasks can run without asking first, and Anthropic warns against scheduling tasks that touch sensitive files, send messages for you, buy things or do what is hard to undo [A10] |
 | Does stop mean stop? | OpenAI says not to rely on pausing or deleting a task to interrupt a run in progress [O6] |
 
-It is to their credit that this is written down. Ask every supplier for the same page, and read the current version before you rely on it.
+It is to their credit that this is written down. Ask every supplier for the same page, and read the current version before you rely on it. [Where two suppliers write it down](#where-two-suppliers-write-it-down) has more of them, by question.
+
+**Arrange for a change of model while you still have the old one.** Name the person who reads the notices and the person who maintains the tests. Find out how much notice you can count on for the version and service you actually use. Allow time to do the work below. If you cannot get that time, agree now how you will cover the interval.
+
+1. Save what you are entitled to keep of the old cases, the expected answers, the actual answers and the corrections. Include the surprising failures. Try the old version and the proposed replacement on the same material with the old instructions first.
+2. Read the instructions. Against each one put the problem it was meant to cure and the name of someone who can say whether the problem is still there. Put fixed checks in the program where you can. Take out a redundant instruction and try the cases again. Keep the two comparisons separate.
+3. Try fresh cases as well. Check the permissions, the sources, the cost, the time and the stop again. Do the same for a change in a connection, the tools it offers or the people who can use it. A familiar name on the screen is scant evidence of what is running behind it.
+4. Have the owner record what changed, who allowed it, what failed, what was put back and when to look again. If the old version is going away, demonstrate the other way of doing the work before it goes. [N3] [N5]
+
+At the next review, take a correction somebody made last month. Find out whether it held. Look at the cases returned, the overrides, the ones nobody opened and any that were accepted and later proved wrong. If the work has gone away, the service can go too.
 
 **On the last day of the engagement, do this:**
 
@@ -626,6 +775,16 @@ There is often a distance between what an organization says and what it can show
 | "The users love it" | Do they correct it? |
 | "The pilot was a success" | What were the tests, and when were they agreed? |
 | "We're ready to scale" | What have we learned about the cost of being wrong at scale? |
+| "The system knows our policies" | Would you show me last Tuesday's answer and the policy in force last Tuesday? |
+| "It has a citation" | May I see the next page? |
+| "It's read only" | Where can it send what it reads? |
+| "The two models agree" | Did they both read the same incomplete file? |
+| "We need to train it on our files" | Which test failed when we gave it the right pages? Who has agreed to this further use? |
+| "It runs under my account" | What stops when you leave, and what carries on in your name? |
+| "We host it ourselves" | Who looks after it, and which calls still go outside? |
+| "We have an alert" | How did you find out the last time the alert failed? |
+| "We can get our data out" | When did you last do a day's work with what came out? |
+| "We switched that product off" | What else here can still do the same thing, under another name? |
 | "We can always turn it off" | If we turn it off on Monday evening, what happens on Tuesday morning? |
 
 ---
@@ -639,6 +798,9 @@ Deal with it first and discuss it afterwards. These hours go better if you have 
 | Confidential material went into a tool that was not approved for it | Stop using it. Write down what went in, when and by whom. Tell the owner and counsel | Ask the supplier what is kept and how it is deleted. Counsel decides who must be told, and some deadlines are short |
 | A wrong result was relied on | Tell the owner. Find everyone who received it | Correct it with them first. Then ask why the check did not catch it (W19) |
 | The service did something it was not allowed to do | Use the stop. Revoke its access. Keep the logs | It stays off until the named owner has seen what happened and authorized it again |
+| The connection failed just as a change was made | Hold the next attempt. Look for the entry in the other system under the original case number. If you cannot tell, mark it Unknown | Have the owner settle pending work and duplicates. Repeat the request only after ruling out a second change, for example by confirming that the first failed before it could act [T1] |
+| The regular report is empty | Check that the run began, the source opened and the period was right. Tell the reader what is missing | Reconcile the cases due with those read. Show the reader the difference between "none due" and "we could not look" |
+| The service has reached a limit | Find out whether it must wait, has run out of money or has lost permission. Keep the cases in order | Resume within the agreed limits or use the manual way. A temporary exception needs a name, a reason and an end date |
 | The supplier changed or withdrew the model | Go to the manual way | Run your tests again before you trust the new version (W20) |
 | The consultant made the mistake | The consultant says so, the same day, in writing | Work out together what it affects and how to put it right |
 | The Client gave the wrong information | The Client says so, the same day, in writing | The same |
@@ -655,8 +817,11 @@ Deal with it first and discuss it afterwards. These hours go better if you have 
 | A small firm | Who checks, when three people do everything. Start with [row 3 of section 7](#7-decide-where-it-will-live) |
 | One company in a group | Whose data it is, which company signs and whether the parent's rules already decide the question |
 | In a regulated trade | Who must approve before you start, what you must be able to show an examiner and for how long |
-| A law firm, clinic or other licensed profession | What only a licensed person may do, what you owe in confidence and what Clients or patients must be told |
+| A law firm, clinic or other licensed profession | What only a licensed person may do, what you owe in confidence and what Clients or patients must be told. Whether a wall between two matters still stands when one account can read both |
 | A manufacturer | What happens to people near the machine. A wrong word can be corrected. A wrong movement cannot |
+| Inspecting work in the field | Show why a picture or a recording is needed. Try a faint stamp and a noisy room. Check consent, storage, delay and how someone who cannot use that arrangement gets the work done. Read back a critical number |
+| Writing software | Have the change tried in isolation. See which tests failed, who reviewed the code, who checked the security and who can put it into use. A comment, an approval, a merge and a release are four different acts |
+| Running a service on your own machines | Name the reason for doing so and who will patch it, keep the keys, pay for peak demand and restore it. Check what still leaves the premises |
 | A public body | Who is affected and cannot go elsewhere, and how they challenge a decision |
 
 **Six questions for counsel, in the first week:**
@@ -697,6 +862,14 @@ An answer for one country is Unknown for the rest. [*AI Governance for Boards*](
 | The right to stop at any time, and what is owed if you do | How you get your work out, and what happens on the last day |
 
 ⚠ Have counsel draft or review both. A handbook is not a contract, and *[The Chain and the Name](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-chain-and-the-name.md)* goes further into the terms for a system you buy.
+
+**Try taking delivery before you sign.** Ask for a sample of what the Client would receive on the last day. Give it to somebody else and ask for Monday's list of expiring certificates.
+
+All the dates may be there. The instruction to leave out factories we no longer buy from may be in a conversation with the person who used to prepare the report. That person, I regret to say, has gone to work for the competition.
+
+List what else you needed, including the definitions, exceptions, saved preferences, permissions, connections, test cases and history. Agree what you can take, what you must rebuild, in what form, by when, with whose help and at whose expense. Demonstrate the transfer without passing on anybody's password. Agree what happens to the copies left behind.
+
+Put the two contracts side by side. If the service changes on ten days' notice and the consultant needs a month to test the replacement, ask who does the work in between. If the consultant promises you one version of a model for longer than its supplier does, ask how. Settle the notice, the right to test before the switch and the right to leave. Then put a loss against a mistake you have actually contemplated. Who corrects it, who tells the people affected, who meets the claim and what is left with the Client after the exclusions, limits and insurance? Have counsel show you where the answers are.
 
 **Draft for the successors.** I used to tell young lawyers about two executives who left the details out of an agreement because they trusted each other, signed it and were hit by a truck on the way to dinner. Their successors hated each other.
 
@@ -896,6 +1069,55 @@ Copy these, change them and make them yours. Write Unknown where you do not know
 
 Do not end a meeting by agreeing to hold another until you can answer the last two. Then ask the question from [section 2](#2-the-first-meeting) once more: **what have I misunderstood, overlooked or taken for granted?**
 
+### Page I. Show me one
+
+*Take this to a demonstration. Pick an invented case yourself. The example uses the variations in sections 4 and 8. Have the person who does the work bring a pencil. Use the last column for a name, a date or the place where you saw the evidence. If it is already on [Page C](#page-c-our-plan) or [Page G](#page-g-the-assignment), point to it. One plan is plenty.*
+
+| Show me | In our example (invented) | Yours |
+|---|---|---|
+| The case and what happens next | The buyer wants to order from Factory 2. We gave him the date for Factory 1 | __________________ |
+| The part we could leave out | The register sends the reminder once it has the right date | __________________ |
+| Where the work starts and who takes it from there | An analyst supplies one invented dossier. The draft goes to a different analyst | __________________ |
+| The source, the exception and every copy | The certificate on page 14 and its schedule on page 15. How long the test copy is kept is Unknown | __________________ |
+| The result you would send back | "Current", with a perfectly good date and the wrong factory. Keep the first draft and the correction | __________________ |
+| The thing it cannot do | An invented request to write to the supplier. No way to send it | __________________ |
+| A case you stopped halfway through | The screen went blank. The operator found the job still running, stopped it and finished by hand | __________________ |
+| What proves it was finished | The signed version, the pages checked and what the checker changed. No entry in the supplier register | __________________ |
+| The busiest hour and the way back | Six drafts at four. One checker. Show which buyers will have to wait and who tells them | __________________ |
+| The person who can do it tomorrow | The stand-in finds the test cases and goes back to the manual way without help | __________________ |
+
+**What we can do now, who will do it and by when** __________________
+
+**What must wait, what would settle it and who decides** __________________
+
+Now hand the pencil to the buyer. Let him put in the column he needed.
+
+---
+
+## Where two suppliers write it down
+
+These are public pages of the two suppliers cited most here, arranged by the question you would be asking. If yours is a third supplier, take it the left-hand column and ask for its pages.
+
+| Ask | OpenAI | Anthropic |
+|---|---|---|
+| Do we need an agent at all? | [A practical guide to building agents](https://openai.com/business/guides-and-resources/a-practical-guide-to-building-ai-agents/) | [Building effective agents](https://www.anthropic.com/engineering/building-effective-agents) |
+| Which model, and what will a good result cost? | [Model selection](https://developers.openai.com/api/docs/guides/model-selection)<br>[Cost optimization](https://developers.openai.com/api/docs/guides/cost-optimization) | [Choosing the right model](https://platform.claude.com/docs/en/about-claude/models/choosing-a-model)<br>[Optimizing for cost and intelligence](https://platform.claude.com/docs/en/about-claude/models/optimizing-for-cost-and-intelligence) |
+| Who runs the steps, and where? | [Agents](https://developers.openai.com/api/docs/guides/agents) | [Claude Managed Agents overview](https://platform.claude.com/docs/en/managed-agents/overview) |
+| What needs a person, and how do we stop it? | [Guardrails and human review](https://developers.openai.com/api/docs/guides/agents/guardrails-approvals) | [Secure your Managed Agents deployment](https://platform.claude.com/docs/en/managed-agents/secure-deployment) |
+| What if a document gives it orders? | [Safety best practices](https://developers.openai.com/api/docs/guides/safety-best-practices) | [Mitigate jailbreaks and prompt injections](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) |
+| What can a connection reach? | [MCP servers](https://developers.openai.com/api/docs/guides/tools-connectors-mcp) | [MCP connector](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector) |
+| Whose access does a shared service use? | [Workspace connections](https://learn.chatgpt.com/docs/enterprise/shared-connections) | [Use connectors to extend Claude's capabilities](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) |
+| How does it find the right page? | [Retrieval](https://developers.openai.com/api/docs/guides/retrieval) | [Contextual retrieval](https://www.anthropic.com/research/contextual-retrieval) |
+| How do we test it? | [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) | [Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)<br>[Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) |
+| The form is right. Is the fact? | [Structured model outputs](https://developers.openai.com/api/docs/guides/structured-outputs) | [Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) |
+| Can we see what it did? | [Integrations and observability](https://developers.openai.com/api/docs/guides/agents/integrations-observability) | [Review and monitor agent sessions](https://platform.claude.com/docs/en/managed-agents/secure-deployment-monitoring) |
+| What is kept, and for how long? | [Data controls in the OpenAI platform](https://developers.openai.com/api/docs/guides/your-data) | [API and data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) |
+| Where is it stored, and where is it processed? | [Data residency](https://developers.openai.com/api/docs/guides/data-residency) | [Data residency](https://platform.claude.com/docs/en/manage-claude/data-residency) |
+| What happens at the busiest hour? | [Rate limits](https://developers.openai.com/api/docs/guides/rate-limits) | [Rate limits](https://platform.claude.com/docs/en/api/rate-limits) |
+| When does this model go away? | [Deprecations](https://developers.openai.com/api/docs/deprecations) | [Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) |
+
+Each page was opened between 18 and 20 December 2026 (KST) to see that it takes up the question. Most were not read in full, and all of them change. Most are written for people who build on the supplier's platform. The terms of an app, a plan or a service bought through somebody else may differ, so ask for the page that covers what you are buying. Neither supplier's page is independent evidence that a control works.
+
 ---
 
 ## Words used here
@@ -924,6 +1146,7 @@ Read in a browser on 18 December 2026 (KST) unless a line says otherwise. Most o
 - [O4] Sarah Friar, [*A scorecard for the AI age*](https://openai.com/index/a-scorecard-for-the-ai-age/), 17 July 2026.
 - [O5] [*How to connect AI usage to business value*](https://openai.com/index/how-to-connect-ai-usage-to-business-value/), 16 September 2026.
 - [O6] [*Set up and manage teams and Team Tasks*](https://learn.chatgpt.com/docs/enterprise/teams), undated page, questions and answers included.
+- [O7] [*Staying in the loop: Measuring human oversight of agent-mediated AI research*](https://openai.com/index/human-oversight-of-ai-research/), 18 December 2026. A survey of the company's own researchers. Read on 20 December 2026.
 
 **Anthropic**
 
@@ -937,12 +1160,24 @@ Read in a browser on 18 December 2026 (KST) unless a line says otherwise. Most o
 - [A8] Alex Tamkin and Peter McCrory, [*Estimating AI productivity gains from Claude conversations*](https://www.anthropic.com/research/estimating-productivity-gains), 25 November 2025. The 80% is Claude's own estimate across 100,000 conversations.
 - [A9] [*Use connectors to extend Claude's capabilities*](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities), undated page.
 - [A10] [*Schedule recurring tasks*](https://claude.com/docs/cowork/scheduled-tasks), undated page.
+- [A11] Conner Phillippi, [*Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans*](https://claude.com/resources/articles/auto-mode-default-in-claude-code), 7 August 2026, updated 22 October 2026. The supplier's test of its own product. Read on 20 December 2026.
 
 **Public bodies and law**
 
 - [N1] US National Institute of Standards and Technology, [*AI Risk Management Framework 1.0*, section 5](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/), the paragraph that closes the discussion of MAP, and MANAGE 1.1. Those passages read, not the whole section.
 - [N2] NIST SP 800-53 Revision 5, control AC-2, items h, k and l, read in [FedRAMP's copy of the NIST catalog](https://www.fedramp.gov/2026/reference/controls/access-control/). AC-2 only.
 - [L1] Regulation (EU) 2024/1689 (the EU AI Act), [Article 25(1)](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727), consolidated text of 27 July 2026, as read on 17 December 2026 for *The Chain and the Name*.
+
+**Standards and security guidance**
+
+Read on 20 December 2026 (Korea Standard Time). The references support the particular checks indicated. The examples and calculations are illustrative.
+
+- [N3] National Institute of Standards and Technology, *Security and Privacy Controls for Information Systems and Organizations*, Special Publication 800-53, Revision 5. [AC-6](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=63) on limiting access, [AU-3](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=94) on the contents of the record, [CM-3](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=125) on changes and [CP-4](https://nvlpubs.nist.gov/nistpubs/SpecialPublications/NIST.SP.800-53r5.pdf#page=146) on testing the contingency plan.
+- [N4] National Institute of Standards and Technology, [*Generative Artificial Intelligence Profile*, MS-2.5-003](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf#page=35), on checking sources and citations.
+- [N5] National Institute of Standards and Technology, [*Artificial Intelligence Risk Management Framework 1.0*, section 5](https://airc.nist.gov/airmf-resources/airmf/5-sec-core/). GOVERN 1.7, MAP 3.5, MEASURE 2.1 and 2.3 to 2.5, MANAGE 1.4, 2.4 and 4.1, on oversight, the conditions of a test, what risk remains, monitoring and withdrawal.
+- [S1] Open Worldwide Application Security Project, [*Prompt Injection*, 2025](https://genai.owasp.org/llmrisk/llm01-prompt-injection/), on instructions in outside material and limiting what they can cause.
+- [S2] Open Worldwide Application Security Project, [*Excessive Agency*, 2025](https://genai.owasp.org/llmrisk/llm062025-excessive-agency/), on permissions, approval and enforcing authority where an action is taken.
+- [T1] Internet Engineering Task Force, [*HTTP Semantics*, section 9.2.2](https://www.rfc-editor.org/rfc/rfc9110.html#name-idempotent-methods), June 2022, on the circumstances in which a request may be repeated automatically.
 
 **The author's own work**
 

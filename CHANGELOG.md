@@ -2,6 +2,13 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.18.0 (2026-12-20)
+
+Minor release: The Front of House gains what to ask for when a demonstration ends, on Michael Paik's instruction of 20 December 2026 (KST). The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month.
+
+- **`the-front-of-house.md`** (v1.0.2 to v1.1.0): the twelve sections, four answers, five jobs and four rehearsals stand. New within them: following the answer to the next desk (section 4); two sentences for counsel (5); a trial at the checker's desk (6); taking a proposal apart and following a copy of the file (7); seven variations on one invented dossier, the refusal and the approval tested (8); putting one failure back together, counting the planted mistakes and following the stop (9); the checker's hour, comparing two ways of working and what a small trial can show (10); what to see while a service is built (11); and a change of model (12). Rows are added to four tables, and Money and paper gains a trial delivery before signature. Page I, Show me one, is a sheet to take to a demonstration. Section 9 also reports what two suppliers found when they measured how well people check: one study by Anthropic and one by OpenAI, each of its own product or people. A new section, Where two suppliers write it down, lists 33 public pages of OpenAI and Anthropic under fifteen questions. Eight sources are added, read on 20 December 2026. Every example is invented; the figures of the two studies are theirs.
+- **`README.md`:** the handbook's row in the file table, the title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`) and in `primer-workbook/README.md`. The Primer stays the dated edition v2.2.2.
+
 ## v3.17.2 (2026-12-19)
 
 Patch release, on Michael Paik's ruling of 19 December 2026 (KST): production credit lines are removed from this repository. The method is unchanged. A further December release, as an exception to one release per repository per month.
