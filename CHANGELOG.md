@@ -2,6 +2,13 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.20.1 (2026-12-21)
+
+Patch release: The Front of House corrected after an outside editorial review of v1.2.0, checked against the text, on Michael Paik's ruling of 21 December 2026 (KST). The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month.
+
+- **`the-front-of-house.md`** (v1.2.0 to v1.2.1): section 3 no longer tells the reader to promise that a disclosure will not be used against the person who makes it; it says to settle with the Client, and with counsel where a breach could come to light, what can be promised, and Page E's body follows. Section 8 gains two tests, Sooner (on live work, summaries reach the buyer by the next working day) and Checked (the checker and the stand-in find the planted mistakes that matter), and section 9 compares the rehearsal count with the frozen test. Page C's tests that decide include the first, with today's figure marked Unknown. Section 11 begins by reading Page A aloud and says the invented trial could not test timeliness. Page F gains the evidence read, the challenge and the answer, the risk accepted and on what authority and when the permission ends, with a table of the tests in place of the line "18 of 20 at first reading (16)". Page H gains two questions on budgets and on how people are measured and paid, and its questions now number 34. Every example is invented.
+- **`README.md`** title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`) and in `primer-workbook/README.md`, to v3.20.1. The Primer stays the dated edition v2.2.2.
+
 ## v3.20.0 (2026-12-21)
 
 Minor release: Lean AI unit 7 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 1, 8, 10 and 16 December 2026 and of the gate of unit 7 (KST). The book gains its last chapter and its back matter, so the whole text is out. The Kitchen's method is unchanged.

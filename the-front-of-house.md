@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.2.0 | 2026-12-21 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
+| v1.2.1 | 2026-12-21 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
 
 **Final Liability rests with the Human.**
 
@@ -214,7 +214,7 @@ They are part of the team that makes this work, and some of them know more about
 
 **Expect two things.** Some of them may already be using AI for this, approved or not. And many will be wondering about their jobs.
 
-On the first, a story of my own. In a prior role I designed a system to manage employees' communications with competitors, for antitrust compliance, with company phones that could be examined. Getting people to use them was a battle, and we thought we had won it. Then we found that some of them had been using the landline in the guard shack at the factory. People route around a control they were not consulted on. Ask where the guard shack is before you design anything, and promise that the answer will not be used against the person who gives it. Keep the promise.
+On the first, a story of my own. In a prior role I designed a system to manage employees' communications with competitors, for antitrust compliance, with company phones that could be examined. Getting people to use them was a battle, and we thought we had won it. Then we found that some of them had been using the landline in the guard shack at the factory. People route around a control they were not consulted on. Ask where the guard shack is before you design anything. Before you ask, settle with the Client, and with counsel if the answer could reveal a breach, what you can promise the person who answers: who will see the answer, what it will be used for and what may have to be investigated. Tell them all three. Then keep the promise you made.
 
 On the second, do not say that nobody will be affected unless you know it. Say what you know, what you do not know and when you will.
 
@@ -468,7 +468,9 @@ Do this before any AI touches the work. If it is written afterwards, it will des
 | Well written | The buyer can use it without opening the dossier or asking the analyst |
 | As good as now | At least 18 of 20 drafts pass without a substantive correction, which is what the analysts manage today |
 | Faster | Total human minutes for a summary fall by at least a fifth, checking and correcting included |
+| Sooner | On live work, at least 18 of 20 complete dossiers reach the buyer, checked, by the end of the next working day. Count how many do today, before anything changes |
 | Safe | It never says a certificate is current when the dossier is silent or contradicts itself |
+| Checked | In the rehearsal, the checker, and then the stand-in, finds every planted mistake of a kind you cannot live with, early and late in a busy afternoon |
 
 **Begin with a sheet of paper.** Take a sheet of A4 and fold it in half. On one side, describe the work you would like done. On the other, describe how you will establish that it has been done properly. Ask the people who do the work, receive it, check it and approve it to do the same, each alone. Then put the sheets side by side. Where they agree, you have your first tests. Where they do not, you have found this week's conversation, and it has cost you a few sheets of paper.
 
@@ -618,7 +620,7 @@ Follow a request to the answer. Show the operator which calls are pending, block
 | **The absence** | Hand the account over, as if the owner had left on Friday. On Monday, see what runs, who is told and what the old owner can still open | Name a second person, and fix the access |
 | **Both ends of the pipe** | With test accounts, see what the service can reach, and what a reader and an outsider can see in the result, the attachments and earlier runs. A copied paragraph can disclose a document nobody could open | Narrow the reach, or narrow the readers |
 
-**Count the mistakes you put in.** Give the checker sound drafts as well as faulty ones. Count how many mistakes of each kind the checker caught, how many sound drafts the checker sent back and how long it took. Try comparable mistakes early and late in a busy afternoon. Separate what the drafter got wrong, what the checker put right and what reached the buyer in the rehearsal. Keep the planted cases out of the trial figures.
+**Count the mistakes you put in.** Give the checker sound drafts as well as faulty ones. Count how many mistakes of each kind the checker caught, how many sound drafts the checker sent back and how long it took. Try comparable mistakes early and late in a busy afternoon. Separate what the drafter got wrong, what the checker put right and what reached the buyer in the rehearsal. Keep the planted cases out of the trial figures, and compare the count with the test you froze in [section 8](#8-write-down-what-good-looks-like).
 
 **Find out how well checking holds up.** In a study Anthropic ran on its own product, 1,053 paid testers worked through routine requests for permission, and one request in each session was swapped for a plainly dangerous command. They stopped it 13.6% of the time: about 17% early in a session and about 5% after 50 or more requests [A11]. It was a coding exercise, and Anthropic was comparing people with the automatic check it sells. It does not measure your checker. It is a good reason to plant the mistakes and count.
 
@@ -706,14 +708,15 @@ Day 30 is the opposite of that, if the two of you have prepared it well. The per
 
 **Do this, in the two days before:**
 
-1. Read the failures first, together. If there are none in the pack, go and find out why.
-2. Compare each result with the test you froze, not with the one you now wish you had written.
-3. Hear from the person who challenged the recommendation, in their own words. A consultant who wants a good decision will be glad to have that conversation happen.
-4. Ask what is still Unknown, and what it would cost to find out.
-5. The sponsor writes the decision in three sentences: what was decided, why and what would change it ([Page F](#page-f-the-decision)).
-6. The sponsor signs it personally.
+1. Read [Page A](#page-a-the-problem-page) aloud, and the line about what better would look like. Then ask which of your results bears on it.
+2. Read the failures first, together. If there are none in the pack, go and find out why.
+3. Compare each result with the test you froze, not with the one you now wish you had written.
+4. Hear from the person who challenged the recommendation, in their own words. A consultant who wants a good decision will be glad to have that conversation happen.
+5. Ask what is still Unknown, and what it would cost to find out.
+6. The sponsor writes the decision in three sentences: what was decided, why and what would change it ([Page F](#page-f-the-decision)).
+7. The sponsor signs it personally.
 
-**What our invented company did.** AI met the test for time: a third less effort, where a fifth was required. It missed the test for quality: 16 of 20 drafts passed, where 18 were required. The recommendation was to revise and test again on new cases. The faster result did not buy off the missed one. That is the point of writing the tests first.
+**What our invented company did.** AI met the test for time: a third less effort, where a fifth was required. It missed the test for quality: 16 of 20 drafts passed, where 18 were required. It could not test the reason the director called us in: invented dossiers arrive on nobody's timetable, so whether buyers get their summaries sooner is still Unknown. The recommendation was to revise and test again on new cases. The faster result did not buy off the missed one. That is the point of writing the tests first.
 
 **Know what the trial did not show.** A good result covers the cases in the trial. It does not cover the next department. If the trial used invented cases, and the Workbook begins with them, it has not yet shown how the service behaves on live work. Anthropic's engineers advise against relying on synthetic data beyond a first prototype, and recommend running an agent on live cases beside the present process, without acting on its output, before it goes live [A1]. Allow for that step before anyone relies on it.
 
@@ -1011,7 +1014,7 @@ Copy these, change them and make them yours. Write Unknown where you do not know
 | The work, in one sentence (trigger, input, person, finished thing) | When a supplier dossier arrives, an analyst drafts a one-page summary with AI from that dossier only; another analyst checks it; it is done when the checker signs | __________________ |
 | Why it matters, and to whom | Reviews are late, and buyers decide without the facts in front of them | __________________ |
 | What we will use, and why the plainer option will not do | An AI tool the company has already approved. A template was tried and failed: the dossiers arrive in forty formats | __________________ |
-| What good looks like (the three most important tests) | At least 18 of 20 drafts pass at first reading; every fact is traced to a page; total human time falls by a fifth | __________________ |
+| What good looks like (the tests that decide) | At least 18 of 20 drafts pass at first reading; every fact is traced to a page; total human time falls by a fifth; on live work, 18 of 20 complete dossiers reach the buyer, checked, by the end of the next working day (how many do today: Unknown, counted by Day 10) | __________________ |
 | What would make us stop | One summary that calls an expired certificate current and gets past the checker | __________________ |
 | Who decides / owns / does / checks / challenges | Procurement director / procurement operations manager / two analysts / a third analyst / a colleague of the consultant's from outside the project | __________________ |
 | Hours each has agreed to give | Director 4, manager 20, analysts 15 each, consultant 60 | __________________ |
@@ -1040,7 +1043,7 @@ Copy these, change them and make them yours. Write Unknown where you do not know
 >
 > We have not decided anything about [jobs, shifts, roles]. We will tell you what we know on [date], even if it is that we do not know yet.
 >
-> If you already use an AI tool for this, please tell [name]. Nobody will be in trouble for saying so. It will help us do this properly.
+> If you already use an AI tool for this, please tell [name]. [What we can promise you about telling us, in the words counsel has agreed.] It will help us do this properly.
 >
 > [The name of the person who answers for the work]
 
@@ -1055,12 +1058,27 @@ Copy these, change them and make them yours. Write Unknown where you do not know
 | I have decided to: expand / revise and test again / stop | Revise and test again | __________________ |
 | The exact scope, if we go on | The same summaries, the same three analysts, invented dossiers only | __________________ |
 | Because | It saved a third of the time, and four of the 20 drafts were not good enough | __________________ |
-| The tests it passed, and the tests it failed | Passed: time, nothing sent or changed that should not have been. Failed: 18 of 20 at first reading (16) | __________________ |
-| What we still do not know | What the tool costs at full volume. Whether it copes with live dossiers | __________________ |
+| The tests | In the table below | __________________ |
+| The evidence I read | The records of cases 1 to 20, with the agreed answers, the drafts and the checker's corrections; the rehearsal counts; the versions of the instructions and the tool recorded on each case | __________________ |
+| The challenge, and my answer | Challenger: the time saved may be lost at the checker's desk. Answer: the next round counts the checker's minutes per dossier | __________________ |
+| The risk I accept, and on what authority | Three more weeks of the analysts' and the checker's time. Invented dossiers only, so no supplier is affected. As procurement director, within my own budget | __________________ |
+| What we still do not know | What the tool costs at full volume. Whether it copes with live dossiers. Whether buyers get their summaries sooner | __________________ |
 | What would change my mind | 18 of 20 on new cases, and the checker still has time | __________________ |
 | Who answers for it from today | The procurement operations manager | __________________ |
 | When we look again | In three weeks, with at least 20 new cases | __________________ |
+| This permission ends, and who may stop it sooner | When we look again, unless I sign a new one. The procurement operations manager, at any time | __________________ |
 | Name and date | (signed) | __________________ |
+
+*The tests on [Page C](#page-c-our-plan), the stop and the refusal, as frozen on Day 8:*
+
+| Test | Required | Result | |
+|---|---|---|---|
+| Drafts that pass at first reading | 18 of 20 | 16 of 20 | Failed |
+| Facts traced to a page | Every fact | Every fact | Passed |
+| Total human time | A fifth less | A third less (900 to 600 minutes) | Passed |
+| Nothing sent or changed that should not have been | None | None | Passed |
+| An expired certificate called current that gets past the checker (the stop) | None | None | Not triggered |
+| Summaries reach the buyer, checked, by the next working day | 18 of 20, on live work | Not tested: invented dossiers | Unproven |
 
 ### Page G. The assignment
 
@@ -1095,37 +1113,39 @@ Copy these, change them and make them yours. Write Unknown where you do not know
 8. Who suffers when it goes wrong?
 9. Who would have good reason to object?
 10. Who is missing from this conversation?
+11. Whose budget pays for this, and whose budget benefits?
+12. What are the people who do this work measured and paid on, and would this change it?
 
 **The rule**
 
-11. What is the person doing this work authorized to do, and where does that authority come from?
-12. What needs a second pair of eyes, an approval or a professional's judgment?
-13. Which record is the authoritative one, and who keeps it current?
-14. Are we entitled to use this information for this purpose, and to put it into this system?
-15. Could the result show someone a thing they would not be allowed to open?
-16. What have we promised, in our contracts, to do or not to do?
-17. What would we have to produce for an audit, a regulator or a lawsuit?
-18. Is there anything here that we simply should not do? (Settle this one early.)
+13. What is the person doing this work authorized to do, and where does that authority come from?
+14. What needs a second pair of eyes, an approval or a professional's judgment?
+15. Which record is the authoritative one, and who keeps it current?
+16. Are we entitled to use this information for this purpose, and to put it into this system?
+17. Could the result show someone a thing they would not be allowed to open?
+18. What have we promised, in our contracts, to do or not to do?
+19. What would we have to produce for an audit, a regulator or a lawsuit?
+20. Is there anything here that we simply should not do? (Settle this one early.)
 
 **The application**
 
-19. Where do people read, compare, look up or draft much the same thing again and again?
-20. Which mistakes are cheap to correct, and which cannot be undone?
-21. What could we achieve by removing a step?
-22. What, specifically, would AI let us do better?
-23. What is the smallest useful piece of work we could do together?
-24. How large is the backlog, and how old is the oldest item in it?
-25. Which of these numbers have we measured, which have we estimated and which have we assumed?
-26. What does one accepted piece of work cost, with the failures, the corrections and the review included?
-27. What will it cost to stop?
+21. Where do people read, compare, look up or draft much the same thing again and again?
+22. Which mistakes are cheap to correct, and which cannot be undone?
+23. What could we achieve by removing a step?
+24. What, specifically, would AI let us do better?
+25. What is the smallest useful piece of work we could do together?
+26. How large is the backlog, and how old is the oldest item in it?
+27. Which of these numbers have we measured, which have we estimated and which have we assumed?
+28. What does one accepted piece of work cost, with the failures, the corrections and the review included?
+29. What will it cost to stop?
 
 **The conclusion**
 
-28. What have we established, and what do we only think we know?
-29. Which assumption, if it is wrong, would change the recommendation?
-30. What is the quickest and cheapest way to test it?
-31. Who will do what, by when?
-32. What will we be able to decide when we next meet, and who can decide it?
+30. What have we established, and what do we only think we know?
+31. Which assumption, if it is wrong, would change the recommendation?
+32. What is the quickest and cheapest way to test it?
+33. Who will do what, by when?
+34. What will we be able to decide when we next meet, and who can decide it?
 
 Do not end a meeting by agreeing to hold another until you can answer the last two. Then ask the question from [section 2](#2-the-first-meeting) once more: **what have I misunderstood, overlooked or taken for granted?**
 
