@@ -2,6 +2,17 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.20.0 (2026-12-21)
+
+Minor release: Lean AI unit 7 (`lean-ai/PLAN.md`), on Michael Paik's rulings of 1, 8, 10 and 16 December 2026 and of the gate of unit 7 (KST). The book gains its last chapter and its back matter, so the whole text is out. The Kitchen's method is unchanged.
+
+- **`lean-ai/book/10-the-firm-we-would-build-and-who-pays.md`** (new): Chapter 10, The Firm We Would Build, and Who Pays. It ends with a table that says what kind of claim each of its claims is. It describes, without quoting, one subscriber post by Nate B. Jones, with none of its figures.
+- **`lean-ai/book/11-where-this-began.md`** (new): the back matter, the author's twelve LinkedIn posts on Navemrya, 12 to 23 July 2025, printed as posted with their dates and links. Fiction.
+- **`lean-ai/book/04-the-owners-hours.md`** and **`05-avoidable-work.md`**, on the author's approval of 20 December 2026: Chapter 4 cites Anthropic's test of its own product beside the hypothesis on acceptance, with its limits, and the hypothesis stays a hypothesis. Chapter 5 gains two paragraphs on what else a step was doing before it is cut, with the Netflix series *Cooked* as an analogy and not as evidence about AI.
+- **`lean-ai.md`** to v0.5.1, on the author's ruling of 18 December 2026: section 4 credits OpenAI's posts of 14 and 17 July 2026, which used the cost per accepted outcome before the module did, and says what the module adds. Sources gains [OA1] and [OA2]. `lean-ai/README.md` and the module row of `lean-ai/PLAN.md` follow.
+- **`lean-ai/PLAN.md`:** the unit 7 log row, the module log row, the backlog, the date of the last session and the oversight log. **`lean-ai/book/README.md`** follows.
+- `README.md` title block, the Lean AI row of the file table, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`) and in `primer-workbook/README.md`, to v3.20.0. The Primer stays the dated edition v2.2.2. No doctrine, step, gate, tier, role or rule of the method is added, and no saving is claimed.
+
 ## v3.19.0 (2026-12-21)
 
 Minor release: The Front of House gains teaching the people who do the work, on Michael Paik's instruction of 21 December 2026 (KST). The material comes from his notes on a deployment course, rewritten around the handbook's invented case; only public pages are cited. The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month.

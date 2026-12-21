@@ -1,6 +1,6 @@
 # Chapter 5. Avoidable Work
 
-**Slow AI, Lean AI · Part II, The Owner's Ledger · 18 December 2026 (KST) · WIP (work in progress)**
+**Slow AI, Lean AI · Part II, The Owner's Ledger · 21 December 2026 (KST) · WIP (work in progress)**
 
 > "That," he said softly, "is a fault worth keeping."
 >
@@ -57,6 +57,10 @@ Exploration looks like waste from outside. A morning spent on a question that tu
 
 Some friction that looks like waste is protection. A second signature, a waiting period and a conversation with a colleague who will back you if the decision is challenged all take time and produce no document. Before any of them is removed, put the cut through the capacity test of Chapter 3.
 
+White flour is my example. In the Netflix series *Cooked*, Michael Pollan describes what the roller mill did to bread. It gave everybody flour that was white, cheap and slow to spoil, and it took out the most nutritious part of the grain without anyone realizing. The answer was to put vitamins back in. Nobody went back for the whole grain. He is fair to industry: it can be done well or badly. His complaint is about the hurry, in which people forget to ask why the slower way was slow.
+
+So before a step is cut, ask what else it was doing. The hour spent reading drafts may also be the hour in which somebody learns to judge them. A firm that finds this out afterwards can add back the parts it has a name for, such as a second check or a training day. It cannot add back what it never noticed losing.
+
 ## Against this chapter
 
 People do not always know what they need until it is in front of them, and AI makes it cheap to put ten possibilities in front of them. A founder who declines every unrequested proposal may decline the one that would have made his year. This chapter's answer is partial. Make the ten possibilities if you like, and let them cost the maker's attention. The rule is about what arrives on the desk of the person who has to answer.
@@ -76,12 +80,14 @@ List the recurring AI-assisted outputs that carry your name. Beside each write o
 | A limit on waiting drafts moves the queue and does not remove it | Arithmetic, on the example's figures | `lean-ai/tools/week.py` |
 | A list that can be refused is better than a pile that presses, if someone owns the list | Hypothesis, with a recommendation | Nothing yet |
 | Exploration and protective friction are not waste | Judgment | The module, section 3 |
+| Before a step is cut, ask what else it was doing | Analogy, from a documentary. Not evidence about AI | *Cooked*, "Air" |
 
 ## Sources
 
 - *Zhuangzi*, chapter 12, "Heaven and Earth", James Legge's translation (1891), read in the browser on 8 December 2026 at the [Chinese Text Project](https://ctext.org/zhuangzi/heaven-and-earth). The reading of 機心 as a machine heart is the literal one.
 - Peter F. Drucker, "Managing for Business Effectiveness", *Harvard Business Review*, May to June 1963. Read at the source on 8 December 2026 in the *HBR Peter F. Drucker Reader*. Paid: described, not quoted. The term purposeful abandonment is from *Management Challenges for the 21st Century* (1999), checked on 1 December 2026.
 - Eliyahu M. Goldratt, "Standing on the shoulders of giants", *Gestão & Produção* 16(3), 2009, for the rope, as the module's section 5 uses it.
+- *Cooked*, episode 3, "Air", Netflix, 2016, with Michael Pollan, https://www.netflix.com/title/80022456. Watched on 19 December 2026 and checked against an unofficial transcript. Described, not quoted.
 - Son-U Michael Paik, LinkedIn posts of 12 March, 24 September, 10 November and 18 November 2026, and the Navemrya series, Part 9, 23 July 2025.
 
 **Final Liability rests with the Human.**

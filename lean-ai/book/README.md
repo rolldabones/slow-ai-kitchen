@@ -12,11 +12,11 @@ Founder, GRC Solutions Korea
 
 | Date | Status | License |
 |---|---|---|
-| 2026-12-18 (KST) | WIP (work in progress): the first page and Chapters 1 to 9 | CC BY-NC-SA 4.0 |
+| 2026-12-21 (KST) | WIP (work in progress): the first page, Chapters 1 to 10 and the back matter | CC BY-NC-SA 4.0 |
 
 **Final Liability rests with the Human.**
 
-> **Status: WIP.** Nine of ten chapters are here. The book reports no measurement of any firm by its author, and no saving is established. The last chapter is added under the [plan](../PLAN.md), read by the author before it ships. The last session is 13 January 2027.
+> **Status: WIP.** All ten chapters are here. The book reports no measurement of any firm by its author, and no saving is established. What remains, under the [plan](../PLAN.md), is one read of the whole by the author and the five tests on the first page. The last session is 31 December 2026.
 
 > **Scope note.** The book explains a practice. It adds no doctrine, step, gate, tier, role or rule. The [doctrine canon](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) governs on doctrine, the working paper [*The Boundary and the Limit*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md) on the theory and the module [Lean AI](../../lean-ai.md) on the practice. No claim of novelty or of exclusive ownership of the term "Lean AI" is made; the paper's Section 9.2 records earlier uses of it.
 
@@ -80,17 +80,17 @@ The module defines its subject in one sentence: "Lean AI is the disciplined remo
 | I. Who Answers | 1 | [Not Headcount](01-not-headcount.md) | Which lean: the two pillars of the Toyota Production System, what "lean" has come to mean for AI and why headcount is what a good design leaves, not what it targets | 16 December 2026 |
 | I. Who Answers | 2 | [The Accepted Outcome](02-the-accepted-outcome.md) | Defined outcomes: done is defined before the work and confirmed before reliance | 16 December 2026 |
 | II. The Owner's Ledger | 3 | [The Stop](03-the-stop.md) | Required controls: the work done by hand first, the check built into each step and the workflow that stops itself | 16 December 2026 |
-| II. The Owner's Ledger | 4 | [The Owner's Hours](04-the-owners-hours.md) | Human accountability: the power to intervene, improved by AI and not overwhelmed by it; the oversight a design demands of each named owner, and the hours that owner has | 16 December 2026 |
-| II. The Owner's Ledger | 5 | [Avoidable Work](05-avoidable-work.md) | Work that no recipient needs, output that nobody will accept and busywork manufactured for a person to check | 18 December 2026 |
+| II. The Owner's Ledger | 4 | [The Owner's Hours](04-the-owners-hours.md) | Human accountability: the power to intervene, improved by AI and not overwhelmed by it; the oversight a design demands of each named owner, and the hours that owner has | 21 December 2026 |
+| II. The Owner's Ledger | 5 | [Avoidable Work](05-avoidable-work.md) | Work that no recipient needs, output that nobody will accept and busywork manufactured for a person to check | 21 December 2026 |
 | II. The Owner's Ledger | 6 | [Avoidable Inference](06-avoidable-inference.md) | Ordinary software where a rule can be stated, the smallest sufficient configuration and the whole cost counted once | 18 December 2026 |
 | III. Keeping It Lean | 7 | [Avoidable Dependency](07-avoidable-dependency.md) | What the enterprise rents and what it owns, and an exit that has been rehearsed | 18 December 2026 |
 | III. Keeping It Lean | 8 | [Kaizen](08-kaizen.md) | Keeping it lean: the weekly review, and the specification as the thing improved | 18 December 2026 |
 | III. Keeping It Lean | 9 | [The Pilot](09-the-pilot.md) | What a savings claim needs, the tests that would count against the thesis and an invitation to run them | 18 December 2026 |
-| III. Keeping It Lean | 10 | The Firm We Would Build, and Who Pays | The order of decisions, and who bears the cost when a firm directs more than its people can stand behind | In draft, not yet read by the author |
+| III. Keeping It Lean | 10 | [The Firm We Would Build, and Who Pays](10-the-firm-we-would-build-and-who-pays.md) | The order of decisions, and who bears the cost when a firm directs more than its people can stand behind | 21 December 2026 |
 
 ## Back matter: where this began
 
-The author's twelve LinkedIn posts on Navemrya, 12 to 23 July 2025, will be printed here as posted, each with its date and link, before the test records (ruled 1 December 2026). They are not yet added.
+The author's twelve LinkedIn posts on Navemrya, 12 to 23 July 2025, are printed as posted, each with its date and link, in [Where This Began](11-where-this-began.md) (ruled 1 December 2026).
 
 ## Appendices: the test records
 
@@ -98,7 +98,7 @@ Each [Lean Tiny Servant](../tiny-servants/README.md) keeps its own record: the c
 
 ## How it is being written
 
-Under the [plan](../PLAN.md), several chapters in each of two long sessions and then one at a time. The author reads every chapter before it ships and answers for every sentence. Sources are read at the source in the week they are used, and each chapter says how each was read.
+Under the [plan](../PLAN.md), several chapters in each of two sessions and then the last. The author reads every chapter before it ships and answers for every sentence. Sources are read at the source in the week they are used, and each chapter says how each was read.
 
 ## How to cite
 

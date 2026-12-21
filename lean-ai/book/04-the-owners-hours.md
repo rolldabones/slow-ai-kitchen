@@ -1,6 +1,6 @@
 # Chapter 4. The Owner's Hours
 
-**Slow AI, Lean AI · Part II, The Owner's Ledger · 16 December 2026 (KST) · WIP (work in progress)**
+**Slow AI, Lean AI · Part II, The Owner's Ledger · 21 December 2026 (KST) · WIP (work in progress)**
 
 > "... any system that renders judgment on a human must declare its standing as a party."
 >
@@ -57,7 +57,7 @@ The page has one more use. Most people's hours are not interchangeable. When the
 
 The reading splits into two kinds of work that feel alike from the inside. One is finding what is wrong. The other is deciding to put your name to what is right. The module calls the first detection and the second acceptance.
 
-They are worth separating because different things shorten them. Checks, tests and clear specifications take minutes off detection. Better evidence in front of the owner can take some minutes off acceptance too: the source beside the claim, the change since the last version, a list of what was assumed. My hypothesis is that acceptance has a floor, below which people are no longer deciding anything, and that errors rise once it is crossed. That only a person can do it is doctrine, and I do not offer it as a finding.
+They are worth separating because different things shorten them. Checks, tests and clear specifications take minutes off detection. Better evidence in front of the owner can take some minutes off acceptance too: the source beside the claim, the change since the last version, a list of what was assumed. My hypothesis is that acceptance has a floor, below which people are no longer deciding anything, and that errors rise once it is crossed. That only a person can do it is doctrine, and I do not offer it as a finding. The nearest outside evidence I have found is Anthropic's test of its own product, in which 1,053 paid testers approving an agent's commands in a coding exercise stopped a planted dangerous one 13.6% of the time, about 17% early in a session and about 5% after 50 or more prompts. It counts prompts and not minutes, it comes from a supplier comparing people with the automatic check it sells, and it shows attention falling without showing a floor.
 
 Drucker's chapter "Know Thy Time" gives the method for the rest: record where the time goes, manage it and gather what is left into the largest blocks you can. Joined to the queue, it gives a practical rule. Let the drafts arrive evenly, and read them in protected blocks. I recommend it, and it has not been tested.
 
@@ -90,7 +90,7 @@ Fill in the page for one workflow and the busiest week of the last month. Use re
 | A full owner, with minutes per item fixed, can accept no more than the hours allow | Arithmetic | The page above |
 | Waiting grows steeply before the hours run out | Others' result, for one reader with arrivals and reading times at random | Little and Kingman, through the module's section 4 |
 | Plan to a load of 0.8 | The author's choice, untested | The ruling of 1 December 2026 |
-| Acceptance has a floor below which errors rise | Hypothesis | Nothing yet |
+| Acceptance has a floor below which errors rise | Hypothesis | Nothing that shows a floor. One supplier's test shows approvals getting worse as a session goes on (Phillippi 2026) |
 | Work that comes back counts each time it returns | Method, from experience, n = 1 | The author's own desk |
 | Hours removed are capacity and not cash until someone decides what they do | Others' point, with invented figures | Jones; the Ledger exercise |
 | Even arrivals and protected blocks of reading | Recommendation, untested | Drucker and the queue, joined |
@@ -100,6 +100,7 @@ Fill in the page for one workflow and the busiest week of the last month. Use re
 - Herbert A. Simon, "Designing Organizations for an Information-Rich World" (1971), pp. 40 to 41. Read at the passage on 1 December 2026.
 - Peter F. Drucker, *The Effective Executive* (1967), chapter 2. Described, not quoted.
 - Nate B. Jones, "You Learned AI. Now the Job Is Changing.", Nate's Newsletter, 1 December 2026. Paid, and recommended; read in full on 6 December 2026. The example and its figures are this book's own and are worked in [the Ledger exercise](../ledger-exercise.md).
+- Conner Phillippi, [*Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans*](https://claude.com/resources/articles/auto-mode-default-in-claude-code), Anthropic, 7 August 2026, updated 22 October 2026. The supplier's test of its own product. Read in full on 20 December 2026.
 - [*The Boundary and the Limit*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md), Section 8; [the module](../../lean-ai.md), section 4, The owner as a queue.
 - On the group that came apart: press reports of 2013 and 2016, checked on 8 December 2026 and not cited, because they name it.
 - Son-U Michael Paik, LinkedIn, the Navemrya series, Part 5, 22 July 2025, and the posts of 7 September 2025, 30 April 2026 and 18 November 2026.
