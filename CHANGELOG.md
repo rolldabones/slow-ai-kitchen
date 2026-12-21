@@ -2,6 +2,13 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.19.0 (2026-12-21)
+
+Minor release: The Front of House gains teaching the people who do the work, on Michael Paik's instruction of 21 December 2026 (KST). The material comes from his notes on a deployment course, rewritten around the handbook's invented case; only public pages are cited. The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month.
+
+- **`the-front-of-house.md`** (v1.1.0 to v1.2.0): the twelve sections, four answers, five jobs and four rehearsals stand. New within them: five handoffs read back (section 6); proving access with the account that should fail (7); teaching at the desk, with a desk card, a champion and a backup, a route for questions and three short messages (9); a sixth habit, keeping use apart from usefulness (10); and what travels to a second team (11). Start here, What people say and Words used here gain rows. Where two suppliers write it down gains four questions for the people who run a company's account, making 43 public pages under nineteen questions. Two sources are added, read on 21 December 2026: OpenAI's workspace analytics page and Anthropic's Claude Enterprise Administrator Guide. Every example is invented.
+- **`README.md`:** the handbook's row in the file table, the title block, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`) and in `primer-workbook/README.md`. The Primer stays the dated edition v2.2.2.
+
 ## v3.18.0 (2026-12-20)
 
 Minor release: The Front of House gains what to ask for when a demonstration ends, on Michael Paik's instruction of 20 December 2026 (KST). The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month.

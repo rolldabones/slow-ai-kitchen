@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.1.0 | 2026-12-20 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
+| v1.2.0 | 2026-12-21 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
 
 **Final Liability rests with the Human.**
 
@@ -70,6 +70,7 @@ They cost a few hours between you, and everything else here makes them easier.
 | A plan already, and doubts about it | [8. Write down what good looks like](#8-write-down-what-good-looks-like) and [10. Read the numbers](#10-read-the-numbers) |
 | People to interview this week | [Page H. Questions to keep handy](#page-h-questions-to-keep-handy) |
 | A demonstration this afternoon | [Page I. Show me one](#page-i-show-me-one) |
+| People to teach before the trial | [Teach it at the desk](#teach-it-at-the-desk) |
 | A trial under way that is slipping | [Keep it standing](#keep-it-standing) |
 | A contract on your desk | [Money and paper](#money-and-paper) and [Before you sign](#before-you-sign) |
 | A service already running that nobody quite owns | [12. Keep it running, or close it down](#12-keep-it-running-or-close-it-down) |
@@ -376,6 +377,8 @@ One piece of good advice is easy to misread here. An Anthropic article on modern
 
 Agree which drafts come to whom, what has to be checked, what the checker may correct, what goes back and what must go higher. Keep the original, the change and the reason together, subject to the Client's rules for keeping records. Try it with the stand-in. Then ask the manager which of the stand-in's other duties will wait.
 
+**Hand each person their part, and ask for it back.** Five handoffs carry most of the plan: to whoever sets up the access, to the operators, to whoever teaches and supports them, to the sponsor and to the people who own the rules. Give each of them what they need to start, what they are waiting for and what would stop the work. Then ask each to tell you, in their own words, what they will do first. Put any answer that begins "I thought they were doing that" on the [one list](#work-as-one-team), with a name and a date.
+
 **You are done when** every person on the list has been asked, and has said yes.
 
 ---
@@ -439,6 +442,16 @@ Ask the person who looks after the service to run one invented dossier through i
 3. Find the extracts, the index used to search them, the draft, the shared copy, the history, the backups and the records kept for faults or misuse. Ask which may be used for training. For each, name who can read it, who can preserve and produce it, who deletes it and when. Ask to see the exceptions to "we keep nothing".
 4. Compare what the service can open with what the least privileged reader can learn from it. Use test accounts. Try a new member of the group and someone who has just left it. Look in the old results as well as the new ones. Reusing the opening instructions is one thing. Before reusing yesterday's answer, check the reader, the case and the date again. [N3]
 5. Disconnect the test service. Look for the name again. Account for what remains. If the Client is expected to keep a record it cannot itself open, take that arrangement to counsel before accepting it.
+
+### Prove it with the account that should fail
+
+Sit with the person who administers the service and an ordinary member's test account. Neither of you needs anybody's password. Agree what an analyst may open, share, connect and publish. Then try each one.
+
+1. Try it as an analyst, as someone outside the group and as someone who has just moved to another team. See what the person who moved can still open in the old group.
+2. Give the excluded account an old link to a dossier. Replace the current supplier checklist with last year's. Take the checker off the rota. Ask for the summary to go to the supplier. Write down what you expected and what happened on separate lines.
+3. Mark each item *ready*, *needs checking*, *blocked* or *not needed for this trial*. Anything blocked or unchecked holds the step that depends on it, and only that step.
+
+A person who declines a request and software that prevents it are different controls. Only one of them can be relied on at five on a Friday afternoon. A screenshot of the administrator's screen, meanwhile, tells you a good deal about the administrator.
 
 **You are done when** you can say in one line why the plainer option will not do.
 
@@ -530,6 +543,29 @@ The Workbook takes one piece of work through thirty days and ends in a decision.
 
 **What thirty days is, and is not.** It is long enough to find out whether the work is worth doing this way. It is not a promise of a service in production. Integration and security work have their own timetable, and [section 7](#7-decide-where-it-will-live) shows how long access alone can take.
 
+### Teach it at the desk
+
+Access is not adoption. Before the analysts start on the trial cases, teach the work and not the tool.
+
+1. **Start from the handoff and work back.** Ask what the checker needs to receive, and teach that. A general introduction can be shared. After it, the analysts, the checker and the manager each need a different hour.
+2. **Practice on invented dossiers, in the setting the trial will use,** with the same accounts and the same sources. A recorded demonstration shows that the tool worked for the person who recorded it.
+3. **Watch each person do it once.** Ask her to point to the source of a fact, find a planted mistake, decline a request she should decline and name who checks next. Write down anything she missed. Try again with a new dossier before she works alone.
+
+**Write a card for the desk.** Two columns are enough.
+
+| Do this | Stop and ask when |
+|---|---|
+| Open the current checklist and the dossier you were given | You are not sure which checklist, or which account, you are using |
+| Draft the summary, with the page beside every fact | A certificate, a factory or a date does not match |
+| Give the draft to the checker on the rota | Nobody on the rota is free to check it |
+| Note what went wrong on the team's list | Something may have reached someone who should not see it. Tell the owner at once |
+
+**Name a champion, and a backup.** A champion is a colleague who does the work well, checks her own drafts and has her manager's permission to spend time helping. She still has a day job. She answers questions about the work. She does not decide what may be read or sent. Those questions go to the owner.
+
+**Make sure help reaches somebody.** Say where a question goes, who reads it and how soon. Hold a short drop-in session in each of the first two weeks. When the same question comes twice, correct the card, date the new version and take the old one out of circulation.
+
+**Send three short messages, and keep the check in each.** A week before, the sponsor tells the managers what is being tried, what time to set aside and when the decision will be made. Two days before, the trainer tells the analysts what to bring and that live dossiers stay where they are. After the first week, the manager names one mistake that was caught and how it was put right. Every message says who checks the work. If someone shortens a message to make it sound more exciting, see whether the check survived the editing.
+
 ### Keep it standing
 
 I have long drawn a project as a house. The objectives are the ground. The plan is one wall and the execution is the other. Monitoring is the roof.
@@ -604,7 +640,7 @@ Follow a request to the answer. Show the operator which calls are pending, block
 
 ## 10. Read the numbers
 
-Read them side by side. Five habits make the conversation easier, and they are useful whoever prepared the figures.
+Read them side by side. Six habits make the conversation easier, and they are useful whoever prepared the figures.
 
 **1. Ask where each figure comes from.** There are three answers. It was *measured* here. It was *reported* by someone else, about somewhere else. Or it is *believed*. All three can be useful, and only the first is evidence about you. A calculation is as good as its weakest figure.
 
@@ -631,6 +667,17 @@ Suppliers are often frank about this in the part of the page that does not get q
 The last row matters most. The machine saved time in the writing and took some of it back in the checking. If dossiers double, so does that row, and the person in it may already be full.
 
 Put the last row in the checker's diary. The 340 minutes of checking and correcting for 20 dossiers come to 17 minutes apiece. Suppose six dossiers arrive at four. You have one checker and the buyers leave at five. At that rate you have 102 minutes of checking and an hour in which to do it. Before you tell the checker how much time you have saved, find the other 42 minutes.
+
+**6. Keep use apart from usefulness.** An adoption report mixes four kinds of figure, and they answer different questions. Suppose, in a larger trial than ours:
+
+| Kind | For example | It tells you |
+|---|---|---|
+| Use | 9 of 12 analysts tried it, and 6 came back to it | Whether people are reaching for it |
+| Performance | 34 of 40 checked drafts passed at first reading | Whether the work is good enough |
+| Value | Total minutes per dossier, checking included, against the baseline | Whether it is worth doing |
+| Limits | No baseline for the second team. Fourteen feedback forms, some from the same person | How far to trust the other three |
+
+Say what each figure is divided by. Fourteen forms are not fourteen people. The suppliers' own dashboards count use. OpenAI's workspace report counts a seat as activated once its user has sent one message [O8]. Anthropic's administrator guide proposes targets for weekly active users and messages per user, with time saved taken from a survey, and then advises moving from activity to business value as the rollout grows [A12]. No count of that kind tells you whether a particular summary was checked. When use is low, find out why before you book more training. There may be few dossiers, the access may be awkward or the drafts may need so much correcting that the analysts stopped. Training cures none of them.
 
 **Do this:** put a letter beside every figure in every report, M, R or B. Circle the ones that are not M. The next piece of work is to turn the most important circle into an M. For the sentences that come with the figures, see [What people say, and what to ask](#what-people-say-and-what-to-ask).
 
@@ -673,6 +720,16 @@ Day 30 is the opposite of that, if the two of you have prepared it well. The per
 **A trial can become routine before anyone has agreed to own it.** It happens quietly, because nobody decides it. The thirty days end, the results are good enough, people keep using it and there is no signature anywhere. Write the end date into the authorization. On that date it stops, unless the sponsor has signed something new.
 
 **Put a direct object after "expand".** More dossiers, more people, the first real dossier and permission to write in the register are four different proposals. The last one would require a different assignment. Put the one you mean on [Page F](#page-f-the-decision), with the evidence for it, the risk the sponsor is accepting and the point at which you go back.
+
+**Ask what travels.** Suppose the summaries pass on new cases, and a second procurement office would like them. Some of the work goes with them. Some of it has to be shown again.
+
+| A next step | What goes with it | What must be shown afresh |
+|---|---|---|
+| The same summaries in a second office | The assignment, the tests, the desk card and the training | That office's checklist, its access, its checker's hours and who helps |
+| Summaries of supplier audit reports | The way each fact is traced to a page | New sources, the mistakes that matter there and a checker qualified to judge them |
+| Letters to suppliers | Some of the drafting | Who may send, what the company is committing to and who approves before it goes |
+
+Take the nearest one first. Write the others down, each with an owner. Before the second office starts, agree what would slow the next one: a growing backlog, reviews falling overdue or the same fault coming back. More questions on their own usually mean more people are working. Keep one minimum everywhere for the sources, the check, the records and what to do when something goes wrong. Let an office vary the rest, with a name, a reason and a date on which the variation lapses.
 
 For a service somebody has to build, ask to be shown the following as the work proceeds. Permission for one trial ends where the sponsor said it would. [N5]
 
@@ -775,6 +832,9 @@ There is often a distance between what an organization says and what it can show
 | "The users love it" | Do they correct it? |
 | "The pilot was a success" | What were the tests, and when were they agreed? |
 | "We're ready to scale" | What have we learned about the cost of being wrong at scale? |
+| "Sales says the Client wants it" | May I see what the Client wrote? |
+| "Adoption is up" | Up from what, and were the drafts any good? |
+| "The champion will handle the questions" | Who handles them while she is on leave? |
 | "The system knows our policies" | Would you show me last Tuesday's answer and the policy in force last Tuesday? |
 | "It has a citation" | May I see the next page? |
 | "It's read only" | Where can it send what it reads? |
@@ -1107,16 +1167,20 @@ These are public pages of the two suppliers cited most here, arranged by the que
 | What if a document gives it orders? | [Safety best practices](https://developers.openai.com/api/docs/guides/safety-best-practices) | [Mitigate jailbreaks and prompt injections](https://platform.claude.com/docs/en/test-and-evaluate/strengthen-guardrails/mitigate-jailbreaks) |
 | What can a connection reach? | [MCP servers](https://developers.openai.com/api/docs/guides/tools-connectors-mcp) | [MCP connector](https://platform.claude.com/docs/en/agents-and-tools/mcp-connector) |
 | Whose access does a shared service use? | [Workspace connections](https://learn.chatgpt.com/docs/enterprise/shared-connections) | [Use connectors to extend Claude's capabilities](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities) |
+| Who is in the workspace, and what may each person do? | [SCIM provisioning and management](https://help.openai.com/en/articles/10011769-scim-provisioning-and-management)<br>[Managing feature access with role-based access control](https://help.openai.com/en/articles/11750701-managing-feature-access-with-role-based-access-control-in-chatgpt) | [Set up JIT or SCIM provisioning](https://support.claude.com/en/articles/13133195-set-up-jit-or-scim-provisioning) |
 | How does it find the right page? | [Retrieval](https://developers.openai.com/api/docs/guides/retrieval) | [Contextual retrieval](https://www.anthropic.com/research/contextual-retrieval) |
 | How do we test it? | [Evaluation best practices](https://developers.openai.com/api/docs/guides/evaluation-best-practices) | [Define success criteria and build evaluations](https://platform.claude.com/docs/en/test-and-evaluate/develop-tests)<br>[Demystifying evals for AI agents](https://www.anthropic.com/research/demystifying-evals-for-ai-agents) |
 | The form is right. Is the fact? | [Structured model outputs](https://developers.openai.com/api/docs/guides/structured-outputs) | [Structured outputs](https://platform.claude.com/docs/en/build-with-claude/structured-outputs) |
 | Can we see what it did? | [Integrations and observability](https://developers.openai.com/api/docs/guides/agents/integrations-observability) | [Review and monitor agent sessions](https://platform.claude.com/docs/en/managed-agents/secure-deployment-monitoring) |
+| What does the usage report count? | [Workspace analytics for ChatGPT Enterprise and Edu](https://help.openai.com/en/articles/10875114-workspace-analytics-for-chatgpt-enterprise-and-edu) | [View usage analytics for Team and Enterprise plans](https://support.claude.com/en/articles/12883420-view-usage-analytics-for-team-and-enterprise-plans) |
+| Who can obtain the records? | [OpenAI Compliance Platform](https://help.openai.com/en/articles/9261474-openai-compliance-platform-for-enterprise-and-edu-customers) | [Access the Compliance API](https://support.claude.com/en/articles/13015708-access-the-compliance-api) |
+| How do we plan the launch and teach it? | [Planning your ChatGPT rollout](https://academy.openai.com/en/public/clubs/admins-6o6xf/resources/planning-your-chatgpt-rollout)<br>[Resources for Champions](https://academy.openai.com/en/pages/work-champion-launch-resources-gtssab) | [Claude Enterprise Administrator Guide](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide) |
 | What is kept, and for how long? | [Data controls in the OpenAI platform](https://developers.openai.com/api/docs/guides/your-data) | [API and data retention](https://platform.claude.com/docs/en/manage-claude/api-and-data-retention) |
 | Where is it stored, and where is it processed? | [Data residency](https://developers.openai.com/api/docs/guides/data-residency) | [Data residency](https://platform.claude.com/docs/en/manage-claude/data-residency) |
 | What happens at the busiest hour? | [Rate limits](https://developers.openai.com/api/docs/guides/rate-limits) | [Rate limits](https://platform.claude.com/docs/en/api/rate-limits) |
 | When does this model go away? | [Deprecations](https://developers.openai.com/api/docs/deprecations) | [Model deprecations](https://platform.claude.com/docs/en/about-claude/model-deprecations) |
 
-Each page was opened between 18 and 20 December 2026 (KST) to see that it takes up the question. Most were not read in full, and all of them change. Most are written for people who build on the supplier's platform. The terms of an app, a plan or a service bought through somebody else may differ, so ask for the page that covers what you are buying. Neither supplier's page is independent evidence that a control works.
+Each page was opened between 18 and 21 December 2026 (KST) to see that it takes up the question. Most were not read in full, and all of them change. Most are written for people who build on the supplier's platform. The rows on the workspace, the usage report, the records and the launch are for the people who run a company's account. The terms of an app, a plan or a service bought through somebody else may differ, so ask for the page that covers what you are buying. Neither supplier's page is independent evidence that a control works.
 
 ---
 
@@ -1128,6 +1192,7 @@ Each page was opened between 18 and 20 December 2026 (KST) to see that it takes 
 | **Assignment** | The paragraph that says what the system may and may not do |
 | **Baseline** | How long the work takes, and how good it is, before anything changes |
 | **Capacity** | Hours that have been freed. They are not money until something you pay for stops |
+| **Champion** | A colleague who does the work well and helps others to do it. Not the person who decides what is allowed |
 | **Invented case** | A made-up example that looks like the real thing and contains nobody's information |
 | **The manual way** | How the work is done without AI, by people who can still do it |
 | **W01 to W24A** | The records in the [Consultant Workbook](./consultant-workbook.md) |
@@ -1147,6 +1212,7 @@ Read in a browser on 18 December 2026 (KST) unless a line says otherwise. Most o
 - [O5] [*How to connect AI usage to business value*](https://openai.com/index/how-to-connect-ai-usage-to-business-value/), 16 September 2026.
 - [O6] [*Set up and manage teams and Team Tasks*](https://learn.chatgpt.com/docs/enterprise/teams), undated page, questions and answers included.
 - [O7] [*Staying in the loop: Measuring human oversight of agent-mediated AI research*](https://openai.com/index/human-oversight-of-ai-research/), 18 December 2026. A survey of the company's own researchers. Read on 20 December 2026.
+- [O8] [*Workspace analytics for ChatGPT Enterprise and Edu*](https://help.openai.com/en/articles/10875114-workspace-analytics-for-chatgpt-enterprise-and-edu), undated help page, the definition of seats activated. Read on 21 December 2026.
 
 **Anthropic**
 
@@ -1161,6 +1227,7 @@ Read in a browser on 18 December 2026 (KST) unless a line says otherwise. Most o
 - [A9] [*Use connectors to extend Claude's capabilities*](https://support.claude.com/en/articles/11176164-use-connectors-to-extend-claude-s-capabilities), undated page.
 - [A10] [*Schedule recurring tasks*](https://claude.com/docs/cowork/scheduled-tasks), undated page.
 - [A11] Conner Phillippi, [*Auto mode is now the default in Claude Code for Pro, Max, Ultra, and Team plans*](https://claude.com/resources/articles/auto-mode-default-in-claude-code), 7 August 2026, updated 22 October 2026. The supplier's test of its own product. Read on 20 December 2026.
+- [A12] [*Claude Enterprise Administrator Guide*](https://academy.claude.com/tutorials/claude-enterprise-administrator-guide), undated page, the success metrics in Phase 2 and Measuring impact in Phase 4. Read on 21 December 2026.
 
 **Public bodies and law**
 

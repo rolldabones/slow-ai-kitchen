@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.18.0 | 2026-12-20 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.19.0 | 2026-12-21 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
 A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, six derivation modules and Lean AI (in progress). It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
@@ -95,7 +95,7 @@ A 12-step governed AI methodology for professional work, from individual task di
 | [know-your-ingredients.md](./know-your-ingredients.md) | Reference module for Step 4: what an AI system is made of (model and system, thresholds and review, generative harnesses, retrieval, agents and tool connections, the supply chain), the risks generative systems add, explanations and documentation as evidence, red flags and a Step 4 checklist | You are mapping an AI system at Gate 3 and need to know what is inside it |
 | [the-tasting-spoon.md](./the-tasting-spoon.md) | Reference module for Step 8: turning a use case into requirements with a metric, a zone and a threshold; validity; the test plan; intervals and paired comparisons with a runnable worked example; robustness; benchmarks; red teaming; monitoring and re-validation; reading a vendor's test report | You are the Reviewer at Gate 6 for an AI system, or reading someone else's test report |
 | [service-record.md](./service-record.md) | One-page close-out of a single service, written by the named owner within a day of release; ten records trigger a method review (Step 12) | You have released a service and are closing it out, or you are refining the method against records rather than recollection |
-| [the-front-of-house.md](./the-front-of-house.md) | Handbook for a Client and a consultant to use together: twelve practical sections from the problem page to the handover, the four honest answers, the thirty days, reading the numbers, fees and contracts, six figures and nine pages to copy, one of them for a demonstration | You are about to plan AI work with someone else, from either side of the table |
+| [the-front-of-house.md](./the-front-of-house.md) | Handbook for a Client and a consultant to use together: twelve practical sections from the problem page to the handover, the four honest answers, the thirty days, teaching the people who do the work, reading the numbers, fees and contracts, six figures and nine pages to copy, one of them for a demonstration | You are about to plan AI work with someone else, from either side of the table |
 | [consultant-workbook.md](./consultant-workbook.md) | One Workflow, Thirty Days: the delivery instrument for a bounded engagement, with cadence, calendar, six instruments and twenty-six working records with Done when lines | You are delivering the method to a Client as a bounded engagement, or training the consultants who will |
 | [Consultant Workbook: reading index](./workbook/README.md) | The Consultant Workbook in 48 derived parts, one section or working record per file, verified to rebuild the single file byte for byte | You need one working sheet rather than the whole workbook |
 | [take-out-delivery-and-vending-machines.md](./take-out-delivery-and-vending-machines.md) | Operating companion for AI agents: three service patterns, a service ticket and receipt keyed to Informed Intent and a stop, reconcile and hand-back procedure | You are commissioning an agent run or maintaining a reusable agent service under the existing method |
@@ -595,7 +595,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.18.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.19.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -617,7 +617,7 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.18.0 (2026-12-20)**.
+Current version: **v3.19.0 (2026-12-21)**.
 Patch release: a line in [What Slow AI Kitchen Is](#what-slow-ai-kitchen-is) on where the name Slow AI comes from, on the author's ruling of 1 December 2026. v3.10.1 named the missing term in [Lean AI](./lean-ai.md) as AOTL.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 
