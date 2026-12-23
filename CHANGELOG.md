@@ -2,6 +2,17 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.21.0 (2026-12-23)
+
+Minor release: Who Will Do the Cooking?, the seventh and last derivation module, on Michael Paik's rulings of 19, 21 and 23 December 2026 (KST). It closes the Kitchen: from 1 January 2027 the repository is maintained, not extended. Lean AI, a work in progress, has its last session on 31 December 2026. The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month.
+
+- **`who-will-do-the-cooking.md`** (new, v1.0.0): reworks the author's LinkedIn post of 19 December 2026 on the Netflix series *Cooked*, and its three comments, in the series' order of fire, water, air and earth. It ends on The Community Kitchen, a plain term and not a doctrine, and states five limits of the comparison. It stands before the Coda, which stays the last page.
+- **`README.md`**, Step 9: the sentence that pointed to Chapter 13 of the book is deleted, on the author's approval of 18 December 2026. It was set for the sweep of 4 January 2027 and ships here instead.
+- **`README.md`**, Step 12: a pointer to all the Kitchen's resources and not only the Your Restaurant addendum.
+- **`README.md`**, other lines: the reader's entry and the file table gain the new module; the count of derivation modules reads seven, here, in `coda.md` and in `CITATION.cff`; and the line under Current version, which still described v3.10.2, describes this release.
+- **`lean-ai.md`** to v0.5.2, on the author's request of 21 December 2026: Sources gains [NV1], a pointer to the Navemrya stories in the book's back matter. `lean-ai/README.md` gains a row and `lean-ai/PLAN.md` a log row. No meaning changes, and no chapter of the book is touched.
+- `README.md` title block and How to Cite; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`) and in `primer-workbook/README.md`, to v3.21.0. The Primer stays the dated edition v2.2.2.
+
 ## v3.20.1 (2026-12-21)
 
 Patch release: The Front of House corrected after an outside editorial review of v1.2.0, checked against the text, on Michael Paik's ruling of 21 December 2026 (KST). The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month.

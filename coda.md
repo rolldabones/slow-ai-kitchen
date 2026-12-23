@@ -2,7 +2,7 @@
 
 ### An Ode to Tom Sawyer, and to the Human Whose Mind Is Not for Rent
 
-*A closing passage for Slow AI Kitchen, reached by the coda sign at the end of the method. In music a coda is the passage the player is sent to once the piece has been played through. It adds no new theme. It restates what the piece was for. This coda follows the twelve steps and changes none of them. The six derivation modules say where the method comes from. The coda says who the method needs the reader to be.*
+*A closing passage for Slow AI Kitchen, reached by the coda sign at the end of the method. In music a coda is the passage the player is sent to once the piece has been played through. It adds no new theme. It restates what the piece was for. This coda follows the twelve steps and changes none of them. The seven derivation modules say where the method comes from. The coda says who the method needs the reader to be.*
 
 **Son-U Michael Paik**
 Founder, GRC Solutions Korea
@@ -20,7 +20,7 @@ Founder, GRC Solutions Korea
 
 > **Link currency.** The third-party sources listed under [Sources](#sources) were read on 17 November 2026 (KST). Each was opened in a browser on that date, Twain's text in the two editions cited there. The LinkedIn post that Section VIII draws on and its comments were read in a browser on the same date. All other links are internal to the account.
 
-**Scope note.** The coda does not alter any step, gate, tier, role, rule or principle of the core method. It introduces no gate, no discipline and no doctrine, and it is not a seventh derivation module: the count of six is unchanged. The readings of the song are the author's. Neither the songwriters nor Twain offered a theory of AI governance, and nothing below should be read as a claim about what any of them meant.
+**Scope note.** The coda does not alter any step, gate, tier, role, rule or principle of the core method. It introduces no gate, no discipline and no doctrine, and it is not a derivation module: the seven stand without it. The readings of the song are the author's. Neither the songwriters nor Twain offered a theory of AI governance, and nothing below should be read as a claim about what any of them meant.
 
 ---
 

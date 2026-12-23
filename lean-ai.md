@@ -12,11 +12,11 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v0.5.1 | 2026-12-21 (KST) | WIP (work in progress): documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
+| v0.5.2 | 2026-12-23 (KST) | WIP (work in progress): documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
 
 **Final Liability rests with the Human.**
 
-> **Status: WIP.** This module is a work in progress, first issued at v0.1.0 and open to revision. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), at v0.2.0, 25 November 2026 (KST), at v0.3.0 and v0.3.1, 29 November 2026 (KST), at v0.3.2, 4 December 2026 (KST), at v0.4.0, 6 December 2026 (KST), at v0.5.0, 16 December 2026 (KST), and at v0.5.1, 21 December 2026 (KST), this status is unchanged.
+> **Status: WIP.** This module is a work in progress, first issued at v0.1.0 and open to revision. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), at v0.2.0, 25 November 2026 (KST), at v0.3.0 and v0.3.1, 29 November 2026 (KST), at v0.3.2, 4 December 2026 (KST), at v0.4.0, 6 December 2026 (KST), at v0.5.0, 16 December 2026 (KST), at v0.5.1, 21 December 2026 (KST), and at v0.5.2, 23 December 2026 (KST), this status is unchanged.
 
 > **Scope note.** This module adds an economic operating practice to the Kitchen. It adds no doctrine, step, gate, tier, role or rule. The [doctrine canon](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) governs, and where a formulation below and DOCTRINE.md differ, DOCTRINE.md controls. No claim of novelty or of exclusive ownership of the term "Lean AI" is made.
 
@@ -39,6 +39,8 @@ Founder, GRC Solutions Korea
 **Amendment, 16 December 2026 (KST), v0.5.0.** On the author's rulings of 7, 8, 9 and 10 December 2026 and of 16 December 2026. The module offers the reasoning, the methods and the recommended tests and leaves the testing to others, and the passages that promised tests it will not run are corrected. The five propositions of section 9 are restated, because the result that was to count against each was one the theory predicts or one that could not be reached; the [plan](./lean-ai/PLAN.md) keeps the old wordings. The cost per relied-upon outcome scales the escapes found in a sample to the whole. Section 4 asks for the basis of acceptance beside every count and names an owner's recorded load as a record. Section 5 says where a cap on waiting drafts puts the rest of the demand, and gains a paragraph on the harness moving into the model, with one piece of its own arithmetic on context that grows with the square of an agent's turns. Section 9 names `lean-ai/tools/week.py`. Sources gains [M1], [H1], [S1], [U1] and [F2]. No doctrine, step, gate, tier, role or rule is added, and no saving is established.
 
 **Amendment, 21 December 2026 (KST), v0.5.1.** On the author's ruling of 18 December 2026. Section 4 credits OpenAI's posts of 14 and 17 July 2026, which used the cost per accepted outcome before this module did, and says what the module adds. Sources gains [OA1] and [OA2]. No doctrine, step, gate, tier, role or rule is added, and no saving is established.
+
+**Amendment, 23 December 2026 (KST), v0.5.2.** On the author's request of 21 December 2026, Sources gains [NV1], a pointer to the Navemrya stories in the book's back matter. No meaning changes.
 
 ## Purpose and boundary
 
@@ -422,6 +424,7 @@ Use the Service Record to identify who gained time and who inherited more work. 
 - [V1] Anthropic, [Get started with smart reports](https://support.claude.com/en/articles/16893491-get-started-with-smart-reports), Claude Help Center, read in full on 25 November 2026 (KST); the page gives no publication date. A dated description of a vendor feature, cited as an example, not as a recommendation.
 - [OA1] OpenAI, [How to manage AI investments in the agentic era](https://openai.com/index/managing-ai-investments-in-agentic-era/), 14 July 2026. Read in full in the browser on 18 December 2026 (KST). Cited for the measure, as a precedent.
 - [OA2] Sarah Friar, OpenAI, [A scorecard for the AI age](https://openai.com/index/a-scorecard-for-the-ai-age/), 17 July 2026. Read in full in the browser on 18 December 2026 (KST).
+- [NV1] Son-U Michael Paik, [*Where This Began: Navemrya, July 2025*](./lean-ai/book/11-where-this-began.md), the back matter of the book, twelve LinkedIn posts of 12 to 23 July 2025 printed as posted. Fiction.
 - [O1] Alex Imas, Andrew Koh and Shane Legg, [*Organizing Intelligence*](https://arxiv.org/abs/2611.05417), arXiv:2611.05417v1 [econ.TH], submitted 31 October 2026, CC BY 4.0; the arXiv page read in the browser and the PDF read on 29 November 2026 (KST). Page numbers are the paper's printed pages. The authors present scenarios, not forecasts. Cited to be distinguished, not as support.
 - [Q1] Son-U Michael Paik, [*The Core and the Capability*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-core-and-the-capability.md), AI-Governance-Academy, 15 November 2026, Sections 3 and 4: the reading of Quinn and Drucker used here, on that essay's own source basis.
 - [A1] Son-U Michael Paik, "The Rise and Fall of the Middle Manager.", LinkedIn post and its four comments, 29 November 2026 (KST); quoted from the text as posted.

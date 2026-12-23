@@ -10,9 +10,9 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.20.1 | 2026-12-21 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.21.0 | 2026-12-23 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
-A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, six derivation modules and Lean AI (in progress). It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
+A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, seven derivation modules and Lean AI (in progress). It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
 **Final Liability rests with the Human.**
 
@@ -67,7 +67,7 @@ A 12-step governed AI methodology for professional work, from individual task di
 
 **A business owner, architect or finance reviewer asking what it costs.** Read [lean-ai.md](./lean-ai.md), a work in progress: the cost of one accepted outcome measured with the records the Consultant Workbook already has, and the pilot that a savings claim needs. The work continues in [Lean AI: Plan, Book, Tiny Servants and Evidence](./lean-ai/README.md): a plan, a book in progress and sample workflows, the Lean Tiny Servants.
 
-**A reader who wants the derivations.** Read the six derivation modules: [karpathys-kitchen.md](./karpathys-kitchen.md) (the principles derived from the technology's mechanisms), [newtons-kitchen.md](./newtons-kitchen.md) (the three doctrines as three laws of consequential motion), [coetzees-kitchen.md](./coetzees-kitchen.md) (the epistemics of the working session), [mondrians-kitchen.md](./mondrians-kitchen.md) (the doctrines and the GRCnext™ primitives seen as one composition, and the twelve steps as the method of reaching it), [wiszowatys-kitchen.md](./wiszowatys-kitchen.md) (a software architect's six-part practical reference set against the steps and gates, and the page it does not have) and [my-kitchen.md](./my-kitchen.md) (the author's own place and its names: listening before naming, and what lies beneath a name). They change no step, gate, role or principle.
+**A reader who wants the derivations.** Read the seven derivation modules: [karpathys-kitchen.md](./karpathys-kitchen.md) (the principles derived from the technology's mechanisms), [newtons-kitchen.md](./newtons-kitchen.md) (the three doctrines as three laws of consequential motion), [coetzees-kitchen.md](./coetzees-kitchen.md) (the epistemics of the working session), [mondrians-kitchen.md](./mondrians-kitchen.md) (the doctrines and the GRCnext™ primitives seen as one composition, and the twelve steps as the method of reaching it), [wiszowatys-kitchen.md](./wiszowatys-kitchen.md) (a software architect's six-part practical reference set against the steps and gates, and the page it does not have) [my-kitchen.md](./my-kitchen.md) (the author's own place and its names: listening before naming, and what lies beneath a name) and [who-will-do-the-cooking.md](./who-will-do-the-cooking.md) (an actual kitchen, read through the Netflix series *Cooked*: what is handed on, what is lost with it and who answers for the meal). They change no step, gate, role or principle.
 
 **A reader who has finished the method.** Follow the coda sign to [coda.md](./coda.md), *Coda: An Ode to Tom Sawyer*: the closing passage, on who the method needs the reader to be. It changes no step, gate, role or principle.
 
@@ -92,6 +92,7 @@ A 12-step governed AI methodology for professional work, from individual task di
 | [mondrians-kitchen.md](./mondrians-kitchen.md) | Standalone module: the three doctrines and the GRCnext™ primitives read as a single Mondrian composition, with the twelve steps as the method of arriving at it; states three limits of the analogy; credits Onofrio Napolitano's interactive tribute | You want to see the governed whole before building it one gate at a time, or you teach the method and need one picture of it |
 | [wiszowatys-kitchen.md](./wiszowatys-kitchen.md) | Standalone module: the six-part Practical Reference of Karol Wiszowaty's *The One Minute Architect* (purpose, domain, constraints, style and debt, drawings, tests and people) read part by part against the steps and gates, with the missing page named: no instrument in the reference records the Human who answers for the system | You build, or are learning to, and want to see that the method restates what careful builders already do, and where the builder's reference stops short of Gate 5 |
 | [my-kitchen.md](./my-kitchen.md) | Standalone module: the author's LinkedIn post "Names of places matter" and its first comment reworked against the steps and gates: what a name preserves, listening before naming, the owl in the overlap at Step 5, the post's three moments read against DOCTRINE.md and the comment's standard placed under Gate 6 | You want the method derived from where its author stands, or a plain account of why the machine's elegant sentences must be held to the world |
+| [who-will-do-the-cooking.md](./who-will-do-the-cooking.md) | Standalone module, the last one: chewing, bread, fermentation and The Community Kitchen, taken in the order of Michael Pollan's Netflix series *Cooked* and set against the steps and gates, with five limits of the comparison | You want the whole argument in one kitchen, or a way to ask what a firm loses when it hands its judgment on |
 | [know-your-ingredients.md](./know-your-ingredients.md) | Reference module for Step 4: what an AI system is made of (model and system, thresholds and review, generative harnesses, retrieval, agents and tool connections, the supply chain), the risks generative systems add, explanations and documentation as evidence, red flags and a Step 4 checklist | You are mapping an AI system at Gate 3 and need to know what is inside it |
 | [the-tasting-spoon.md](./the-tasting-spoon.md) | Reference module for Step 8: turning a use case into requirements with a metric, a zone and a threshold; validity; the test plan; intervals and paired comparisons with a runnable worked example; robustness; benchmarks; red teaming; monitoring and re-validation; reading a vendor's test report | You are the Reviewer at Gate 6 for an AI system, or reading someone else's test report |
 | [service-record.md](./service-record.md) | One-page close-out of a single service, written by the named owner within a day of release; ten records trigger a method review (Step 12) | You have released a service and are closing it out, or you are refining the method against records rather than recollection |
@@ -323,7 +324,7 @@ Make the human decision. The pass is the final counter between the kitchen and t
 
 The release carries a test of ownership, the Whiteboard Test. The owner can stand at a whiteboard and explain to another human what was done, how and why, including what was tried and rejected, with no model in the room. If not, the work is not owned, however good the output looks. The listener must come equally prepared: an explanation no one is equipped to question is a performance, not a check. Logs show what the model did; the exchange shows whether the humans understood it.
 
-Where an agent did part of the work, judge it by its actions and do not psychoanalyze it. Ask three questions, in this order. What did it ask to do, and what was it allowed to do? The log answers. What did the human who authorized it intend, before it ran? The authorization answers, if it was written down. What care was taken? The evidence and validation log from Step 8 shows what was checked, and the Whiteboard Test shows whether the owner can explain it. The agent's account of its own reasoning is a lead to follow and settles none of the three. The reasoning behind the order, with the law of mens rea and negligence, is in [Chapter 13 of the book](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip/blob/main/manuscript/14-chapter-13-agents-have-no-reputational-skin-in-the-game.md#do-not-psychoanalyze-the-agent).
+Where an agent did part of the work, judge it by its actions and do not psychoanalyze it. Ask three questions, in this order. What did it ask to do, and what was it allowed to do? The log answers. What did the human who authorized it intend, before it ran? The authorization answers, if it was written down. What care was taken? The evidence and validation log from Step 8 shows what was checked, and the Whiteboard Test shows whether the owner can explain it. The agent's account of its own reasoning is a lead to follow and settles none of the three.
 
 Then review the result: did it achieve the objective, did AI help, where did risk surface and what control should change next time? This post-action review is not a formality. It is the prep list for the next service, and for any organization deploying AI at scale, it is the direct input into Steps 10 through 12.
 
@@ -376,6 +377,8 @@ Operational requirements: audit logging for consequential AI-assisted decisions 
 The event does not end when the last plate goes out. It ends when the debrief is complete, the waste log is filed and the prep list for next service is written. An organization that skips the debrief repeats the same failures under a different tool name.
 
 *Output: Operational audit log, incident record, revised tool registry and updated training standards.*
+
+**The rest of the Kitchen.** The addendum, [Your Restaurant](#addendum-your-restaurant), takes the method to program governance. It is one resource among many. The Cookbook, the prompts, the Consultant Workbook, the handbook for Clients and consultants, the companion for agents, the reference and derivation modules and Lean AI are listed under [Repository Contents](#repository-contents), each with when to use it.
 
 <img src="./coda-sign.svg" alt="Coda sign" height="20"> **To Coda.** The twelve steps end here. The closing passage, [Coda: An Ode to Tom Sawyer](./coda.md), is about the person the method needs to carry them.
 
@@ -595,7 +598,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.20.1. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.21.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -617,8 +620,8 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.20.1 (2026-12-21)**.
-Patch release: a line in [What Slow AI Kitchen Is](#what-slow-ai-kitchen-is) on where the name Slow AI comes from, on the author's ruling of 1 December 2026. v3.10.1 named the missing term in [Lean AI](./lean-ai.md) as AOTL.
+Current version: **v3.21.0 (2026-12-23)**.
+Minor release: [Who Will Do the Cooking?](./who-will-do-the-cooking.md), the last derivation module. From 1 January 2027 the Kitchen is maintained, not extended.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 
 ---
