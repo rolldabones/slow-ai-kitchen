@@ -7,9 +7,9 @@ W02   Workflow ID __________   Version/date __________   Status __________
 
 Prepared by __________   Accountable owner __________   Evidence location __________
 
-Done when: every candidate has a completed entry screen and benefit scores with evidence IDs; the selected candidate answers Yes to every mandatory screen item; and the business owner and risk reviewer have signed.
+Done when: every candidate has a completed entry screen and benefit scores with evidence IDs; every candidate carries one of the four dispositions; the selected candidate answers Yes to every mandatory screen item; and the business owner and risk reviewer have signed.
 
-Interview operators with the discovery interview guide and inspect recent work before ranking candidates. Score value on the benefit scale. A high benefit score cannot override a failed permission or risk screen.
+Interview operators with the discovery interview guide and inspect recent work before ranking candidates. Before scoring, mark each step of the candidate as rule, judgment or language work. Where a written rule gives the answer, use ordinary software and leave AI out of that step. If every step is a rule, record that the candidate does not need AI and remove it from the ranking. Score value on the benefit scale. A high benefit score cannot override a failed permission or risk screen.
 
 | **Candidate and owner** | **Value and frequency** | **Feasibility and constraints** | **Disposition** |
 | --- | --- | --- | --- |
@@ -20,6 +20,10 @@ Interview operators with the discovery interview guide and inspect recent work b
 **Mandatory entry screen**
 
 For each candidate, record Yes, No or Unknown: lawful and policy-permitted use can be established; a named owner can authorize it; approved data/tools are available; a qualified reviewer can inspect outputs; the workflow can be bounded; enough comparable cases can be measured; manual fallback is feasible.
+
+For the first item, name the jurisdictions the answer covers: where the Client, the users and the people affected are, and where the data is held. A Yes for one jurisdiction is Unknown for the rest. W07 carries the obligations in full, and applicability stays with counsel.
+
+Enter one disposition for each candidate. **Select:** every item is Yes. **Resolve:** an item is Unknown, or is No and can be put right within the engagement; name who settles it and by when. **Defer:** every item is Yes and another candidate goes first. **Do not proceed:** the use is prohibited, an item is No and cannot be put right or no one with authority will accept the residual risk. Record who decided and why. A candidate marked Do not proceed returns only on new facts and a new decision.
 
 **Selected candidate and evidence supporting the choice**
 

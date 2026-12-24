@@ -1,6 +1,6 @@
 # Lean AI: Plan, Book, Tiny Servants and Evidence
 
-**Slow AI Kitchen · the working folder of [Lean AI](../lean-ai.md) · v0.5.3 · 2026-12-24 (KST) · closed to additions**
+**Slow AI Kitchen · the working folder of [Lean AI](../lean-ai.md) · v0.5.4 · 2026-12-24 (KST) · closed to additions**
 
 The module is [../lean-ai.md](../lean-ai.md). This folder holds what stands behind it and what was built from it: the plan, a finished book, a sample workflow of the kind called a Lean Tiny Servant, the plan for the pilot that has not been run and the record of the checks that have. The program closed on 24 December 2026. An error of fact is corrected if one is found, and nothing is added. The report, its evidence and its three tools were issued with the module's v0.1.0 on 15 November 2026 (KST) and are unchanged; the report keeps v0.1.0 as the dated record of that day. At v0.2.0, 25 November 2026 (KST), the module and the pilot protocol gain the owner's hours, and `tools/oversight.py` recomputes the module's invented figures for them. At v0.3.0, 29 November 2026 (KST), the module gains review as the serial fraction of Amdahl's Law and a distinction of *Organizing Intelligence*, and `tools/amdahl.py` recomputes its illustrative figures. At v0.4.0, 6 December 2026 (KST), the module gains escapes and the cost per relied-upon outcome, the owner as a queue, the Owner's Ledger, review split into detection and acceptance and five propositions; the pilot protocol gains the escape audit; and `tools/flow.py` recomputes the new figures. At v0.5.0, 16 December 2026 (KST), the five propositions are restated, the escape formula is corrected, the book gains its first page and Chapters 1 to 4, a pace protocol is published for others to run and `tools/week.py` recomputes the book's worked example. At v0.5.1, 21 December 2026 (KST), the module credits OpenAI's earlier use of the cost per accepted outcome. At v0.5.2, 23 December 2026 (KST), its Sources point to the Navemrya stories in the book's back matter. At v0.5.3, 24 December 2026 (KST), the book is finished, and the module and the pilot protocol count a defect in released work as an escape.
 
@@ -28,7 +28,7 @@ It establishes that the Kitchen's measurement instruments exist and reconcile, t
 
 ## Rerunning the checks
 
-The scripts need Python 3 and its standard library. They make no network request and no model call. `repository_checks.py` also needs the `jsonschema` package, for the GRCnext fixture check.
+The scripts need Python 3 and its standard library. They make no network request and no model call. `repository_checks.py` also needs the `jsonschema` package, for the GRCnext™ fixture check.
 
 The captured files are not republished here, because they are the account's own repositories. Place each of the 22 repositories at the commit named in `evidence/snapshot.json` under one directory, each in a folder of its own name, and run:
 

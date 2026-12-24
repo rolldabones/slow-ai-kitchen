@@ -21,6 +21,7 @@ Interview ID ________  Role ________  Date ________  Interviewer ________  Note-
 | Authority | Who can approve, refuse or stop this work today? Whom do you call when it goes wrong? | W04 |
 | Exceptions | Which cases do you dread? How often do they arrive? | W12, synthetic case kit |
 | Tools in use | Is any AI tool already used for this work, approved or not? | W06, W07 |
+| Earlier attempts | Has this work been changed or automated before, with AI or without? What worked, what was dropped and why? | W02, W03 |
 | Trust | What would have to be true for you to rely on a changed process? What would you refuse to sign? | W08, W10 |
 
 **Rules for the interviewer**

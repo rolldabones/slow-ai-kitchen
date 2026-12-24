@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.2.1 | 2026-12-21 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
+| v1.2.2 | 2026-12-24 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
 
 **Final Liability rests with the Human.**
 
@@ -648,7 +648,7 @@ Read them side by side. Six habits make the conversation easier, and they are us
 
 Suppliers are often frank about this in the part of the page that does not get quoted. One Anthropic study estimates that AI cuts the time for a task by about 80%. The same page says the figure cannot count the time people spend checking the work outside the conversation, and that earlier controlled trials found savings of 56%, 40%, 26%, 14% and in some cases less than nothing [A8]. Use the 80% only with the rest of the page.
 
-**2. Divide by what was accepted.** The cost that matters is everything spent, divided by the results good enough to use. Count the failed tries, the checking and the fixing. If it runs on a schedule, count several rounds, the missed ones included. OpenAI's public advice starts in the same place: a guide of July 2026 tells leaders to track "cost per accepted outcome" [O3], and its chief financial officer counts employee time, human review, retries and rework in the cost [O4]. The Kitchen's [Lean AI](./lean-ai.md) module, a work in progress, goes further. It asks what it cost when an accepted result later proved wrong, and whether the person accepting the work had the hours to read it.
+**2. Divide by what was accepted.** The cost that matters is everything spent, divided by the results good enough to use. Count the failed tries, the checking and the fixing. If it runs on a schedule, count several rounds, the missed ones included. OpenAI's public advice starts in the same place: a guide of July 2026 tells leaders to track "cost per accepted outcome" [O3], and its chief financial officer counts employee time, human review, retries and rework in the cost [O4]. The Kitchen's [Lean AI](./lean-ai.md) module goes further. It asks what it cost when an accepted result later proved wrong, and whether the person accepting the work had the hours to read it.
 
 **3. Find the figure that everything hangs on, and halve it.** OpenAI illustrates the return on a sales workflow: 5,520 hours saved in a year, half of them put to productive use, valued at US$75 an hour, against US$60,000 of cost. The answer is a 245% return, and the page says plainly that the figures are hypothetical and that the value is capacity [O5]. The half is an assumption. Change it to a quarter and the same sum gives 72.5%. Below about 14.5% the project loses money. (The last two results are this handbook's arithmetic.) So ask about the half.
 
@@ -1276,7 +1276,7 @@ Read on 20 December 2026 (Korea Standard Time). The references support the parti
 - [consultant-workbook.md](./consultant-workbook.md): the records, calendar and instruments this handbook introduces.
 - [README.md](./README.md): the canonical method. Every other file defers to it.
 - [take-out-delivery-and-vending-machines.md](./take-out-delivery-and-vending-machines.md): the service ticket for anything that keeps running.
-- [lean-ai.md](./lean-ai.md): the cost of an accepted outcome, worked through. A work in progress.
+- [lean-ai.md](./lean-ai.md): the cost of an accepted outcome, worked through.
 - [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md): the map of the whole account.
 
 ---

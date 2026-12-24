@@ -10,11 +10,13 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.4.2 | 2026-11-26 (KST) | Final | CC BY-NC-SA 4.0 (see [License](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md#license-and-attribution)) |
+| v1.5.0 | 2026-12-24 (KST) | Final | CC BY-NC-SA 4.0 (see [License](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md#license-and-attribution)) |
 
 > **Four sources of this workbook were archived on 26 November 2026.** [The Definition of Done](https://github.com/rolldabones/definition-of-done), the [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool), the [AI GRC Copilot](https://github.com/rolldabones/AI-GRC-Copilot) and the [GRC method](https://github.com/rolldabones/grc) are dated editions from that day and receive no corrections, legal ones included. The first three carry an instrument whose last test was not accepted. Use each as a dated reference, check its statements of law against a current primary source, and read its output yourself; [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md) lists what is maintained.
 
 **For:** consultants and Client delivery teams running a 30-day initial engagement on one priority workflow for a named business owner. The canonical method is the [README](https://github.com/rolldabones/slow-ai-kitchen/blob/main/README.md); this workbook adds a delivery sequence, working records, measurement rules and a fictional teaching case.
+
+**Amendment, 24 December 2026 (KST), v1.5.0.** W02 sorts each candidate's steps into rule, judgment and language work before scoring, asks which jurisdictions a Yes covers and records one of four dispositions, a refusal among them. W12 gains the shadow run. W17 states the basis of every benefit figure. W20 says what lighter review requires and revisits the written procedure. The interview guide asks about earlier attempts. Authorship and production names the source of the sorting in W02, of the shadow run and of the two changes to W20. The joints in Why one workflow and thirty days are credited to Cook Ding. Two slips are corrected: W01 is drafted at kickoff and signed on day 5, as the calendar has it, and a missing comma in W19. No gate, tier, role or principle changes; W01 to W24A keep their headings, so inbound anchors resolve.
 
 **Amendment, 18 October 2026 (KST), v1.4.0.** The workbook can now be run cold. Six delivery instruments are added: a thirty-day calendar, a discovery interview guide, a benefit scale for workflow selection, a defect severity scale, a synthetic case kit and a sponsor report. Every working record, W01 to W24A, carries a Done when line. W13 states that a model's review of its own output is not Gate 6, as the README does. The worked case's effort table uses W16's five categories; its totals are unchanged, and the rows that combined categories (manual preparation with production; review with final approval in both methods) are divided between the categories they now span. The resource register is re-verified on 18 October 2026. Links to other files in this repository are now absolute, so they resolve from the derived parts. Each section is also published as a derived part under [workbook/](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/README.md). No gate, tier, role or principle changes; W01 to W24A keep their headings, so inbound anchors resolve.
 
@@ -37,7 +39,7 @@ Founder, GRC Solutions Korea
 
 The business case for AI depends on the quality and cost of work the enterprise can actually use. Review, correction, approvals and operational failures all affect the return. Adoption that lasts requires a disciplined way to establish where AI adds value, under what conditions and who takes responsibility.
 
-Slow AI provides that discipline. Teams define success, examine the underlying problem, authorize bounded AI use, verify results and retain evidence supporting consequential decisions. Slow does not mean uniform friction. It means care at the joints, where judgment and authorization sit, and free movement everywhere else. Controls deepen with the consequences of the work.
+Slow AI provides that discipline. Teams define success, examine the underlying problem, authorize bounded AI use, verify results and retain evidence supporting consequential decisions. Slow does not mean uniform friction. It means care at the joints, where judgment and authorization sit, and free movement everywhere else. The image is Cook Ding's, whose knife passes through the spaces at the joints and stays sharp (*Zhuangzi*, chapter 3, in [James Legge's translation](https://ctext.org/zhuangzi/nourishing-the-lord-of-life), 1891). Controls deepen with the consequences of the work.
 
 For an enterprise this produces three practical advantages.
 
@@ -304,6 +306,7 @@ Interview ID ________  Role ________  Date ________  Interviewer ________  Note-
 | Authority | Who can approve, refuse or stop this work today? Whom do you call when it goes wrong? | W04 |
 | Exceptions | Which cases do you dread? How often do they arrive? | W12, synthetic case kit |
 | Tools in use | Is any AI tool already used for this work, approved or not? | W06, W07 |
+| Earlier attempts | Has this work been changed or automated before, with AI or without? What worked, what was dropped and why? | W02, W03 |
 | Trust | What would have to be true for you to rely on a changed process? What would you refuse to sign? | W08, W10 |
 
 **Rules for the interviewer**
@@ -445,7 +448,7 @@ Prepared by __________   Accountable owner __________   Evidence location ______
 
 Done when: scope, resources, evidence access and acceptance authority are agreed, and the sponsor and business owner have signed and dated the charter.
 
-Complete at kickoff with the sponsor and business owner.
+Draft at kickoff with the sponsor and business owner; sign on day 5.
 
 **Business objective and the decision this engagement will support**
 
@@ -487,9 +490,9 @@ W02   Workflow ID __________   Version/date __________   Status __________
 
 Prepared by __________   Accountable owner __________   Evidence location __________
 
-Done when: every candidate has a completed entry screen and benefit scores with evidence IDs; the selected candidate answers Yes to every mandatory screen item; and the business owner and risk reviewer have signed.
+Done when: every candidate has a completed entry screen and benefit scores with evidence IDs; every candidate carries one of the four dispositions; the selected candidate answers Yes to every mandatory screen item; and the business owner and risk reviewer have signed.
 
-Interview operators with the discovery interview guide and inspect recent work before ranking candidates. Score value on the benefit scale. A high benefit score cannot override a failed permission or risk screen.
+Interview operators with the discovery interview guide and inspect recent work before ranking candidates. Before scoring, mark each step of the candidate as rule, judgment or language work. Where a written rule gives the answer, use ordinary software and leave AI out of that step. If every step is a rule, record that the candidate does not need AI and remove it from the ranking. Score value on the benefit scale. A high benefit score cannot override a failed permission or risk screen.
 
 | **Candidate and owner** | **Value and frequency** | **Feasibility and constraints** | **Disposition** |
 | --- | --- | --- | --- |
@@ -500,6 +503,10 @@ Interview operators with the discovery interview guide and inspect recent work b
 **Mandatory entry screen**
 
 For each candidate, record Yes, No or Unknown: lawful and policy-permitted use can be established; a named owner can authorize it; approved data/tools are available; a qualified reviewer can inspect outputs; the workflow can be bounded; enough comparable cases can be measured; manual fallback is feasible.
+
+For the first item, name the jurisdictions the answer covers: where the Client, the users and the people affected are, and where the data is held. A Yes for one jurisdiction is Unknown for the rest. W07 carries the obligations in full, and applicability stays with counsel.
+
+Enter one disposition for each candidate. **Select:** every item is Yes. **Resolve:** an item is Unknown, or is No and can be put right within the engagement; name who settles it and by when. **Defer:** every item is Yes and another candidate goes first. **Do not proceed:** the use is prohibited, an item is No and cannot be put right or no one with authority will accept the residual risk. Record who decided and why. A candidate marked Do not proceed returns only on new facts and a new decision.
 
 **Selected candidate and evidence supporting the choice**
 
@@ -945,6 +952,10 @@ Agree before running. Set case-level release criteria separately from pilot-wide
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
+**Shadow run**
+
+Required before live use that follows a pilot on synthetic cases alone, and before W20 raises the operating tier. Run the configuration on live cases beside the current process and use none of its output (operating tier 0). The same reviewers grade both against W08. A shadow run reads live data with working credentials, so W10 authorizes it first and write access stays off. Errors it exposes go into the next version of the test set, not the frozen one.
+
 Plan approved by/date __________  Independent checker __________  Evidence store __________
 
 Record all attempts, failures and fallback work. Small samples cannot establish rare-event safety. More difficult tasks require an appropriate evaluation design and specialist input.
@@ -1133,6 +1144,8 @@ Case-processing hours saved = comparable baseline case effort minus pilot case e
 
 Net recurring hours saved = case-processing saving minus incremental recurring oversight versus baseline for the same period. Pilot net hours also deduct one-time setup. Keep tool fees and other costs separate; released capacity is not automatically cash saved.
 
+Beside every benefit figure state its basis: **measured** here, from W16; **reported** by someone else, with the source and its conditions; or **believed**. The basis travels with the figure into W23 and the sponsor report, and a calculation takes the weakest basis among its inputs. Before adding two savings drawn from the same cases, show that they do not overlap.
+
 **Case saving and net benefit**
 
 Baseline oversight; pilot oversight; increment; one-time setup; tool/other cost; units/period. Mark net benefit incomplete if a required cost is unmeasured.
@@ -1219,7 +1232,7 @@ Name the inquiry lead; separate individual error, design weakness, workload and 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| **Corrective or preventive action** | **Owner budget and due date** | **Effectiveness test** |
+| **Corrective or preventive action** | **Owner, budget and due date** | **Effectiveness test** |
 | --- | --- | --- |
 | ________________ | ________________ | ________________ |
 | ________________ | ________________ | ________________ |
@@ -1252,7 +1265,7 @@ Purpose, data class, users, model/provider, configuration, prompt, integration, 
 
 **Impact and affected records**
 
-Revisit risks, DoD, tool registry, legal applicability, staffing, evaluation, monitoring and fallback. Identify scope that must pause.
+Revisit the written procedure people follow, risks, DoD, tool registry, legal applicability, staffing, evaluation, monitoring and fallback. Identify scope that must pause.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1276,7 +1289,7 @@ Approve specified change, reject, defer or retract. Record residual risk, condit
 
 Approver/date __________  Independent reviewer/date __________  W10 reference __________
 
-No silent increase in operating tier or workflow scope. Retraction requires a named decision-maker and a practical path to a lower tier, manual work or shutdown.
+No silent increase in operating tier or workflow scope. Reading a sample in place of every output raises the operating tier. Agree in advance, in writing, what evidence would justify it and what result restores full review. Outputs nobody read still need a named human's release in W13. Retraction requires a named decision-maker and a practical path to a lower tier, manual work or shutdown.
 
 ## W21 Stop and fallback exercise
 
@@ -1629,6 +1642,8 @@ The resources below anchor the workbook. Sources are cited by name throughout; v
 ### Authorship and production
 
 Son-U Michael Paik, GRC Solutions Korea, is the author of record. The workbook draws on the sources above and was reviewed, corrected and authorized by the author before publication. It adds a 30-day delivery sequence and calendar, delivery instruments, working forms, measurement rules and a fictional case. It applies the source doctrines without replacing the canonical method; the README controls in any conflict. The markdown file is the file of record. The [workbook/](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/README.md) folder carries the same text as one derived part per section, generated from this file with the account's splitting tool and verified to rebuild it byte for byte; parts are never edited directly.
+
+On the sorting of steps in W02, the shadow run in W12 and, in W20, the evidence for lighter review and the written procedure: Abby Sticha, with contributions from colleagues, *How Anthropic's engineers turn ideas into AI agents*, Notes from the Field, Anthropic, 7 December 2026, https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents, read in full on 8 December 2026 (KST). It is a vendor's account of its own practice and reports no outcome data. When a shadow run is required, its W10 authorization, the operating tiers and the release of unread outputs are this workbook's own. The article's authors have no involvement in this workbook and do not endorse it.
 
 ### License and attribution
 

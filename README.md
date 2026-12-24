@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.22.0 | 2026-12-24 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.23.0 | 2026-12-24 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
 A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, seven derivation modules and Lean AI. It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
@@ -44,6 +44,7 @@ A 12-step governed AI methodology for professional work, from individual task di
   - [Step 12: Run the Event (Gate 10: Operational Audit and Review Cycle)](#step-12-run-the-event-gate-10-operational-audit-and-review-cycle)
 - [Definition of Done for the Method Itself](#definition-of-done-for-the-method-itself)
 - [The Workshop](#the-workshop)
+- [Addendum: Cooking at Home](#addendum-cooking-at-home)
 - [Addendum: Your Restaurant](#addendum-your-restaurant)
 - [Part of the ecosystem](#part-of-the-ecosystem)
 - [How to Cite](#how-to-cite)
@@ -56,6 +57,8 @@ A 12-step governed AI methodology for professional work, from individual task di
 ## How to Use This Repository
 
 **One professional, one task.** Read [Five Operating Rules](#five-operating-rules) and Steps 1 through 9, then cook from the [Slow AI Cookbook](./slow-ai-cookbook.md). The Cookbook stays in Tier 1 and Tier 2 and needs no org chart.
+
+**A professional learning on your own, where work does not yet allow it.** Read [Cooking at Home](#addendum-cooking-at-home).
 
 **A team lead or trainer.** Run [The Workshop](#the-workshop). Load one of the sample kitchen prompts as the operating prompt for the exercise.
 
@@ -330,7 +333,7 @@ Then review the result: did it achieve the objective, did AI help, where did ris
 
 This step turns the method into a learning system rather than a one-time ritual. The service closes with a Service Record, written by the owner within a day of release; see [service-record.md](./service-record.md).
 
-*Output: Decision record, deployment note and post-action review.*
+*Output: Decision record and post-action review.*
 
 ---
 
@@ -539,6 +542,28 @@ Surface these explicitly in every session. They are not edge cases; they are the
 
 ---
 
+## Addendum: Cooking at Home
+
+Not every kitchen lets its cooks practice. Some employers block AI tools, issue a weak one or forbid it outright. The method still works at home, on your own time. Think of the traveler who keeps fit in a hotel room with push-ups, squats and a plank: no gym, no equipment, only the movements done properly and often. The strength comes back with you, and so do these habits when the door at work opens.
+
+One skill carries all of them, and it needs no equipment either: draw your thinking on a sheet of paper before you ask, and explain the result at a whiteboard after.
+
+1. **Invented ingredients only.** Use a personal account with training turned off. Cook with made-up or public material. Nothing from work comes home: no company documents, Client records or internal messages. Practice that leaks an employer's data is not practice. It is an incident.
+2. **Paper first.** Before you ask, draw the problem on one sheet: the parts, how they connect, the answer you expect and what you would check first. "I don't know" counts. This is the Kitchen's Knife Work (Step 3) at home. Compare afterward. An explanation read before you have committed to anything always seems clear.
+3. **Two lists.** On one, the jobs you stopped asking AI to do at work, with what you did yourself in the ten minutes after you gave up. That is the judgment nobody wrote down. On the other, what people in your role elsewhere now do routinely. Read five postings for your own job, one of them a company's first hire for it, and mark each deliverable you would today have to ask someone else to do for you.
+4. **Taste before you fix.** When a result fails, do not just ask for a fix. Find the last point where the work was right and the first point where it was wrong.
+5. **One judgment, made repeatable.** Take a mistake you would catch today that you would have missed in your first year. Build a small invented case that tests for it. Then move the case to an unfamiliar setting and see whether your rule survives.
+6. **The smallest sanctioned experiment.** Take what works at home to your manager as one request: anonymized cases, read-only access in a test environment or an hour with the person who owns the problem. Put a date three months out on your calendar. If nothing has moved by then, you have learned something about the job as well.
+7. **Whiteboard after.** When the work is done, close the model and explain it to another person at a whiteboard: what you did, how and why, and what you tried and threw away. Ask them to interrupt. If you cannot, you have not learned it yet, however good the output looks. This is the Kitchen's Whiteboard Test (Step 9), and it is the habit that shows at work first.
+
+**What the practice is for.** The work you are practicing toward is changing as well, and three things are worth learning early, at home, on invented work. More agents are not more evidence: several copies of one model that agree have still read the same material once, so each added agent has to earn its place by trying a different approach, reading something the others have not or producing a piece the others can build on. Long runs fail where a correction has no home: write each decision where the next session will find it, and keep what was approved apart from what merely arrived last. Choose the model by the task, not by habit, and remember that a second model repeating the first one's conclusion has not checked it.
+
+Keep a short note for each attempt: what you used to need help with, what you can now do, how you checked it and what almost got past you.
+
+Habits 1 to 6 adapt advice from Nate B. Jones, ["Why the Best AI Users Keep Pulling Away"](https://natesnewsletter.substack.com/p/ai-at-work-falling-behind), Nate's Newsletter (Substack), 15 December 2026. The paragraph on what the practice is for draws on three more of his posts: ["AI Swarms Are Overhyped. Here Is What They're Actually Good For."](https://natesnewsletter.substack.com/p/when-to-use-multi-agent-ai) (10 December 2026), ["OpenAI Has AI Working While Its Engineers Sleep"](https://natesnewsletter.substack.com/p/long-running-ai-agents) (20 November 2026) and ["The Next AI Breakthrough Could Get Bad Reviews"](https://natesnewsletter.substack.com/p/judge-ai-models) (23 November 2026). All four are subscriber posts, described and not quoted. The sheet of paper in habit 2, the Whiteboard Test of habit 7, the account-hygiene line in habit 1 and the mapping to Steps 3 and 9 are this repository's. This addendum changes no step, gate, role or principle.
+
+---
+
 ## Addendum: Your Restaurant
 
 *Sustained Institutional Deployment of AI*
@@ -598,7 +623,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.22.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.23.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -620,15 +645,15 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.22.0 (2026-12-24)**.
-Minor release: the book [*Slow AI, Lean AI*](./lean-ai/book/README.md) is finished, and the Lean AI program is closed. From 1 January 2027 the Kitchen is maintained, not extended.
+Current version: **v3.23.0 (2026-12-24)**.
+Minor release: Cooking at Home, Take-Out, Delivery & Vending Machines v1.3.0 and Consultant Workbook v1.5.0, with corrections. From 1 January 2027 the Kitchen is maintained, not extended.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 
 ---
 
 ## About the Author
 
-Son-U Michael Paik is an attorney, AI auditor and governance architect with more than 25 years of experience designing risk and compliance systems for cross-border institutions in regulated, high-stakes sectors across Asia, Europe and the United States. He is the former General Counsel of BABL AI, a global AI audit provider, and the Founder of GRC Solutions Korea. He holds a Juris Doctor from Columbia Law School, a Master of Business Administration from the Yale School of Management and a Bachelor of Arts in Economics from Syracuse University, is admitted to the New York Bar and holds AI audit certifications from BABL AI and ForHumanity, including certifications under the EU AI Act, GDPR and the Digital Services Act.
+Son-U Michael Paik is an attorney, AI auditor and architect with more than 25 years of experience designing risk and compliance systems for cross-border institutions in regulated, high-stakes sectors across Asia, Europe and the United States. He is the former General Counsel of BABL AI, a global AI audit provider, and the Founder of GRC Solutions Korea. He holds a Juris Doctor from Columbia Law School, a Master of Business Administration from the Yale School of Management and a Bachelor of Arts in Economics from Syracuse University, is admitted to the New York Bar and holds AI audit certifications from BABL AI and ForHumanity, including certifications under the EU AI Act, GDPR and the Digital Services Act.
 
 **GRC Solutions Korea:** [www.grcskorea.com](http://www.grcskorea.com)
 **LinkedIn:** [linkedin.com/in/sonupaik](https://linkedin.com/in/sonupaik)

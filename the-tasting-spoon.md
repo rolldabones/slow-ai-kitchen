@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.0 | 2026-12-17 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.1 | 2026-12-24 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -19,6 +19,8 @@ Founder, GRC Solutions Korea
 > **License.** The text of this module is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). Suggested attribution: "The Tasting Spoon by Son-U Michael Paik, GRC Solutions Korea, licensed under CC BY-NC-SA 4.0." The standards, statutes, papers and handbooks listed under [Sources](#sources) are their owners' work and are excluded from this grant. The code in Section V is released under the same license and may be run freely.
 
 > **Link currency.** The sources listed under [Sources](#sources) were read on 17 December 2026 (KST) in the respects this module relies on. Every figure in the worked examples was computed by the script in Section V or recomputed by the same method on that date.
+
+**Amendment, 24 December 2026 (KST), v1.0.1.** Section V says that the recall requirement of its worked example is that of a first trial. The worked conclusion no longer calls the bearing model's Requirement 1 supported on a lower bound below it, and loses a date that conflicted with its 90-day window. The elements of Informed Intent take the canon's words.
 
 **Scope note.** This module does not alter any step, gate, tier, role, rule or principle of the core method. It introduces no new gate, no new discipline and no new doctrine. It is a reference for Gate 6 (Verification and Validation), whose rule stands as written: the Reviewer checks against something outside the model, and a model's review of its own output does not pass the gate. The counterparty-screening and bearing-failure examples are constructed and continue from [Know Your Ingredients](./know-your-ingredients.md); neither is a Client matter.
 
@@ -100,7 +102,7 @@ Standards say what to measure; they do not give a procedure for getting from a u
 6. Evaluate with confidence bounds. An unmet requirement leads to redesign, retraining, a policy change or a narrower ODD.
 7. State the conclusion with scope, limits and the conditions that end it (Section IX).
 
-The CIDA description, the ODD and the requirements written before testing are the testing-side form of **Informed Intent**: purpose, authority, boundaries and exit conditions fixed before execution. A threshold chosen after the results are seen is its opposite.
+The CIDA description, the ODD and the requirements written before testing are the testing-side form of **Informed Intent**: purpose, authority, boundaries and exit, fixed before execution. A threshold chosen after the results are seen is its opposite.
 
 ---
 
@@ -149,7 +151,7 @@ Write one row per requirement, before running the test.
 
 **How many cases.** To estimate a rate to within a margin E at 95% confidence, n ≥ 1.96² × p(1 − p) / E². With the conservative p = 0.5: 385 cases for 5 points, 1,068 for 3, 2,401 for 2 and 9,604 for 1. Apply the calculation per zone. The denominator for recall is actual positives, so a 10,000-name test set can still leave 15 true matches in one script zone, too few to support a strict miss-rate requirement.
 
-**Worked example.** The screening model is tested on 600 held-out counterparties: 40 true list matches (list entries under variant spellings, 15 of them romanized Korean) and 560 non-matching names. Two requirements were fixed before the run: recall at least 0.80 and false hold rate at most 0.10, each judged on its one-sided 95% bound. Version 2 is then compared with version 1 on the same 600 cases. Standard library only.
+**Worked example.** The screening model is tested on 600 held-out counterparties: 40 true list matches (list entries under variant spellings, 15 of them romanized Korean) and 560 non-matching names. Two requirements were fixed before the run: recall at least 0.80 and false hold rate at most 0.10, each judged on its one-sided 95% bound. This is a first trial. Its recall requirement is looser than Requirement 1 above, because 40 true matches cannot support a miss rate of 0.01, and passing it would not release the system. Version 2 is then compared with version 1 on the same 600 cases. Standard library only.
 
 ```python
 import math
@@ -311,7 +313,7 @@ Each trigger names four things in advance: the signal, the threshold or event, t
 3. **Residual uncertainty**: confidence bounds, open red-team findings, thin subgroups, failure modes not ruled out.
 4. **Validity window**: the horizon, and the triggers that end it early.
 
-A worked form, for the bearing model after re-validation: requirements 1 and 2 supported for container ships and tankers on two-stroke main engines with validated sensors, under version 3.2, through 30 June 2027; bulk carriers out of scope until tested; one red-team finding (a spoofed sensor feed accepted as valid) open with a named owner; recall for container ships 87.5% with a one-sided 95% lower bound of 82.6% on 160 failures; tanker evidence thin; validity window 90 days unless an integrity or ODD trigger fires sooner.
+A worked form, for the bearing model after re-validation: requirement 2 supported and requirement 1 not yet shown, for container ships and tankers on two-stroke main engines with validated sensors, under version 3.2; bulk carriers out of scope until tested; one red-team finding (a spoofed sensor feed accepted as valid) open with a named owner; recall for container ships 87.5% with a one-sided 95% lower bound of 82.6% on 160 failures; tanker evidence thin; validity window 90 days unless an integrity or ODD trigger fires sooner.
 
 **Monitoring checklist.**
 

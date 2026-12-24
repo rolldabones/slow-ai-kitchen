@@ -26,6 +26,8 @@ Case-processing hours saved = comparable baseline case effort minus pilot case e
 
 Net recurring hours saved = case-processing saving minus incremental recurring oversight versus baseline for the same period. Pilot net hours also deduct one-time setup. Keep tool fees and other costs separate; released capacity is not automatically cash saved.
 
+Beside every benefit figure state its basis: **measured** here, from W16; **reported** by someone else, with the source and its conditions; or **believed**. The basis travels with the figure into W23 and the sponsor report, and a calculation takes the weakest basis among its inputs. Before adding two savings drawn from the same cases, show that they do not overlap.
+
 **Case saving and net benefit**
 
 Baseline oversight; pilot oversight; increment; one-time setup; tool/other cost; units/period. Mark net benefit incomplete if a required cost is unmeasured.

@@ -105,7 +105,7 @@ The module directs implementers to select the canonical source or the reading vi
 
 ### A06. Historical acceptance is configuration-specific
 
-The account acceptance rule attaches to the instrument text and model configuration. The GRCnext R2 record accepts one configuration with a residual and rejects the other. A provider switch or cheaper route does not inherit acceptance. The proposed module preserves separate instrument acceptance and business-workflow release decisions.
+The account acceptance rule attaches to the instrument text and model configuration. The GRCnext™ R2 record accepts one configuration with a residual and rejects the other. A provider switch or cheaper route does not inherit acceptance. The proposed module preserves separate instrument acceptance and business-workflow release decisions.
 
 ### A07. Published examples are not field validation
 
@@ -117,14 +117,14 @@ The policy sources cited in the module distinguish explicit support for open mod
 
 ## 4. Retrospective empirical work
 
-Six run manifests from the GRCnext and in-house legal repositories contain 136 generator records. All recorded input/output token values match the corresponding published transcript headers. Two records in the earlier GRCnext Sonnet R1 run are flagged truncated; they remain in the evidence. No truncation appears in the R2 pair.
+Six run manifests from the GRCnext™ and in-house legal repositories contain 136 generator records. All recorded input/output token values match the corresponding published transcript headers. Two records in the earlier GRCnext™ Sonnet R1 run are flagged truncated; they remain in the evidence. No truncation appears in the R2 pair.
 
 | Published run | Configuration identifier | Cases | Input tokens | Output tokens | Truncated |
 |---|---|---:|---:|---:|---:|
-| GRCnext R1, 27 October 2026 | claude-opus-5-5 | 26 | 238,107 | 105,268 | 0 |
-| GRCnext R1, 27 October 2026 | claude-sonnet-5-5 | 26 | 238,107 | 110,127 | 2 |
-| GRCnext R2, 27 October 2026 | claude-opus-5-5 | 26 | 242,629 | 110,892 | 0 |
-| GRCnext R2, 27 October 2026 | claude-sonnet-5-5 | 26 | 242,629 | 127,107 | 0 |
+| GRCnext™ R1, 27 October 2026 | claude-opus-5-5 | 26 | 238,107 | 105,268 | 0 |
+| GRCnext™ R1, 27 October 2026 | claude-sonnet-5-5 | 26 | 238,107 | 110,127 | 2 |
+| GRCnext™ R2, 27 October 2026 | claude-opus-5-5 | 26 | 242,629 | 110,892 | 0 |
+| GRCnext™ R2, 27 October 2026 | claude-sonnet-5-5 | 26 | 242,629 | 127,107 | 0 |
 | Legal T5, 18 October 2026 | claude-opus-5-5 | 16 | 119,247 | 48,175 | 0 |
 | Legal T5, 18 October 2026 | claude-sonnet-5-5 | 16 | 119,247 | 41,286 | 0 |
 
@@ -155,7 +155,7 @@ Five additional offline checks exited successfully. The preserved logs and `repo
 
 | Check | Observed result | Limit |
 |---|---|---|
-| GRCnext fixtures | 41 checked, zero mismatches or missing fixtures | Schema/fixture validation, not model behavior |
+| GRCnext™ fixtures | 41 checked, zero mismatches or missing fixtures | Schema/fixture validation, not model behavior |
 | Definition of Done release | Available checks passed, including 165 internal links | Changed-since-release check not performed without Git history |
 | Origami release | Available checks passed, including 92 internal links and three worked-example packets | Historical substance comparison not performed without Git history |
 | Kitchen canonical figure appendix | Up to date, 256 figures | Agreement with captured figure registry, not independent verification of each figure |

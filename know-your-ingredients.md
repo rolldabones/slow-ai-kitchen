@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.0 | 2026-12-17 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.1 | 2026-12-24 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -19,6 +19,8 @@ Founder, GRC Solutions Korea
 > **License.** The text of this module is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). Suggested attribution: "Know Your Ingredients by Son-U Michael Paik, GRC Solutions Korea, licensed under CC BY-NC-SA 4.0." The standards, statutes, papers and specifications listed under [Sources](#sources) are their owners' work and are excluded from this grant.
 
 > **Link currency.** The sources listed under [Sources](#sources) were read on 17 December 2026 (KST) in the respects this module relies on. Statements of law are as at that date. The law itself is kept in [*AI Governance for Boards*](https://github.com/rolldabones/ai-governance-for-boards); this module states only what Step 4 needs.
+
+**Amendment, 24 December 2026 (KST), v1.0.1.** The statement of Informed Intent takes the canon's words, and one sentence names the training algorithm and the model it speaks of.
 
 **Scope note.** This module does not alter any step, gate, tier, role, rule or principle of the core method. It introduces no new gate, no new discipline and no new doctrine. It is a reference for Gate 3 (Socio-Technical Context): the questions it adds are ways of answering the questions Step 4 already asks. The two running examples, counterparty screening at a steel exporter and bearing-failure prediction on a merchant fleet, are constructed; neither is a Client matter. The same two examples run through [The Tasting Spoon](./the-tasting-spoon.md), the companion module for Step 8.
 
@@ -59,7 +61,7 @@ The organizing idea of the whole module is one sentence: much of what drives a l
 - **Function and policy.** A function maps data to data: a vessel's sensor readings to a failure probability. A policy maps a situation to an action: "probability at or above 0.40, raise a work order at the next port". Most governance turns on the policy, because the policy is what touches the world.
 - **Machine learning.** Methods that derive their behavior from data instead of from rules a person wrote. Generative AI is machine learning that produces new content.
 - **Model and system.** The model is the trained input-output function. The system is the model plus everything that makes its output do something: data feeds, thresholds, interface, business rules, human review and logging. The bearing model is a gradient-boosted model scoring vibration and temperature data; the system is that model plus the 0.40 work-order rule, the port scheduling that follows and the engineer who can overrule it.
-- **Model and training algorithm.** The training algorithm builds the model from data and then sits idle until retraining. Both are in scope of a review: the first explains what the second can be.
+- **Model and training algorithm.** The training algorithm builds the model from data and then sits idle until retraining. Both are in scope of a review: the training algorithm explains what the model can be.
 - **Static and adaptive.** A static model is fixed between releases; an adaptive model changes from data received in use. The difference decides how often evidence goes stale.
 
 **Four questions that find the parts.** Ask them of any system, bought or built, before anything else:
@@ -192,7 +194,7 @@ RAG lowers error; it does not remove it. A preregistered evaluation of commercia
 
 **Tool connections.** The Model Context Protocol (MCP) is an open protocol for connecting AI applications to data and tools: servers offer resources, prompts and tools that the model can call. Its own specification says that tools amount to arbitrary code execution, that tool descriptions should be treated as untrusted unless they come from a trusted server and that the protocol cannot enforce its security principles itself, so implementers must build consent and authorization. For Step 4, each connected server is a supplier and an input channel: inventory them, record who approved each and treat tool descriptions and tool output as untrusted content.
 
-**Informed Intent** is the authorization standard for an agent: purpose, authority, boundaries and exit conditions written by a qualified authorizer before the first run. Prompt injection is its mechanical opposite: the agent infers authority from text it happened to read. In **GRCnext™** terms a tool connection is a Pipe and an approval gate is a Switch; ask whether, once a tool call has gone wrong, the action can be reversed, the credential revoked and the agent stopped without stopping the business service.
+**Informed Intent** is the authorization standard for an agent: purpose, authority, boundaries and exit, given before the first run by a human who meets the five authorizer conditions. Prompt injection is its mechanical opposite: the agent infers authority from text it happened to read. In **GRCnext™** terms a tool connection is a Pipe and an approval gate is a Switch; ask whether, once a tool call has gone wrong, the action can be reversed, the credential revoked and the agent stopped without stopping the business service.
 
 ---
 

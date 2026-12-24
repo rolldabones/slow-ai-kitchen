@@ -31,7 +31,7 @@ Name the inquiry lead; separate individual error, design weakness, workload and 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| **Corrective or preventive action** | **Owner budget and due date** | **Effectiveness test** |
+| **Corrective or preventive action** | **Owner, budget and due date** | **Effectiveness test** |
 | --- | --- | --- |
 | ________________ | ________________ | ________________ |
 | ________________ | ________________ | ________________ |

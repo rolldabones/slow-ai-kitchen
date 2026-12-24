@@ -2,6 +2,19 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.23.0 (2026-12-24)
+
+Minor release: three ruled additions and the corrections that go with them, on Michael Paik's rulings of 6, 8, 18, 19 and 22 December 2026 (KST). The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early.
+
+- **`README.md`, Addendum: Cooking at Home** (new), with its entry in the contents and one line in How to Use This Repository: seven habits for a professional whose work does not yet allow AI. Habits 1 to 6 adapt advice by Nate B. Jones, credited there.
+- **`take-out-delivery-and-vending-machines.md`** to v1.3.0: the section Find the orders already out, with AI Career Pro's five types of agent and four questions; the question to ask before a step is fixed; the accounts and connections of a recurring run and the readers of its results, in the table and the ticket; the test without the agent; and a record of how far the sources were read, in the text and the receipt.
+- **`consultant-workbook.md`** to v1.5.0, with `workbook/` regenerated and verified: W02 sorts steps into rule, judgment and language work, asks which jurisdictions a Yes covers and records one of four dispositions, a refusal among them; W12 gains the shadow run; W17 states the basis of each benefit figure; W20 says what lighter review requires; the interview guide asks about earlier attempts. Cook Ding is credited for the image of the joints. W01 is drafted at kickoff and signed on day 5, as the calendar has it, and W19 regains a comma.
+- **`the-tasting-spoon.md`** to v1.0.1: the worked example says that its recall requirement is that of a first trial and that passing it would not release the system; the worked conclusion no longer calls Requirement 1 supported on a lower bound of 82.6 percent against 0.90, and loses a date that conflicted with its 90-day window.
+- **`know-your-ingredients.md`** to v1.0.1: Informed Intent in the canon's words, and one sentence made plain.
+- **`the-front-of-house.md`** to v1.2.2: Lean AI is no longer called a work in progress, in two places that v3.22.0 missed.
+- **`lean-ai.md`** to v0.5.4, `lean-ai/README.md` and `lean-ai/audit-and-validation-report.md`: the Provider Exit Drill is marked as an archived edition, GRCnext™ carries its mark and one word is struck. The report's figures and date are unchanged.
+- **`README.md`**, other lines: the output of Step 9 matches the table of steps; the author line follows the website's wording; title block, How to Cite and Current version. `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`) and in `primer-workbook/README.md`, to v3.23.0. The Primer stays the dated edition v2.2.2.
+
 ## v3.22.0 (2026-12-24)
 
 Minor release: the book *Slow AI, Lean AI* is finished (Lean AI unit 8, the last, `lean-ai/PLAN.md`), on Michael Paik's rulings of 22, 23 and 24 December 2026 (KST). The Lean AI program is closed. The Kitchen's method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month.

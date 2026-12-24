@@ -36,6 +36,10 @@ Agree before running. Set case-level release criteria separately from pilot-wide
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
+**Shadow run**
+
+Required before live use that follows a pilot on synthetic cases alone, and before W20 raises the operating tier. Run the configuration on live cases beside the current process and use none of its output (operating tier 0). The same reviewers grade both against W08. A shadow run reads live data with working credentials, so W10 authorizes it first and write access stays off. Errors it exposes go into the next version of the test set, not the frozen one.
+
 Plan approved by/date __________  Independent checker __________  Evidence store __________
 
 Record all attempts, failures and fallback work. Small samples cannot establish rare-event safety. More difficult tasks require an appropriate evaluation design and specialist input.

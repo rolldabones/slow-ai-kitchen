@@ -4,7 +4,7 @@ Derived from [consultant-workbook.md](../consultant-workbook.md), which remains 
 
 | Part | Title | Size (KB) |
 |---|---|---|
-| 1 | [Consultant Workbook](00-consultant-workbook.md) | 3 |
+| 1 | [Consultant Workbook](00-consultant-workbook.md) | 4 |
 | 2 | [Why one workflow and thirty days](01-why-one-workflow-and-thirty-days.md) | 3 |
 | 3 | [Purpose · Using this workbook](02-using-this-workbook.md) | 3 |
 | 4 | [Consultant operating brief](03-consultant-operating-brief.md) | 2 |
@@ -20,7 +20,7 @@ Derived from [consultant-workbook.md](../consultant-workbook.md), which remains 
 | 14 | [Synthetic case kit](13-synthetic-case-kit.md) | 3 |
 | 15 | [Sponsor report](14-sponsor-report.md) | 2 |
 | 16 | [W01 Engagement charter](15-w01-engagement-charter.md) | 2 |
-| 17 | [W02 Workflow selection](16-w02-workflow-selection.md) | 2 |
+| 17 | [W02 Workflow selection](16-w02-workflow-selection.md) | 3 |
 | 18 | [W03 Task brief and current process](17-w03-task-brief-and-current-process.md) | 2 |
 | 19 | [W04 Accountability and oversight](18-w04-accountability-and-oversight.md) | 2 |
 | 20 | [W05 Risk and degree of autonomy](19-w05-risk-and-degree-of-autonomy.md) | 2 |
@@ -31,15 +31,15 @@ Derived from [consultant-workbook.md](../consultant-workbook.md), which remains 
 | 25 | [W09 Manual first pass and source record](24-w09-manual-first-pass-and-source-record.md) | 2 |
 | 26 | [W10 Informed Intent authorization](25-w10-informed-intent-authorization.md) | 3 |
 | 27 | [W11 Workflow specification and operator card](26-w11-workflow-specification-and-operator-card.md) | 2 |
-| 28 | [W12 Evaluation and control test plan](27-w12-evaluation-and-control-test-plan.md) | 2 |
+| 28 | [W12 Evaluation and control test plan](27-w12-evaluation-and-control-test-plan.md) | 3 |
 | 29 | [W13 Verification and human release](28-w13-verification-and-human-release.md) | 3 |
 | 30 | [W14 Evidence register and decision pack](29-w14-evidence-register-and-decision-pack.md) | 2 |
 | 31 | [W15 Measurement protocol](30-w15-measurement-protocol.md) | 3 |
 | 32 | [W16 Case observation record](31-w16-case-observation-record.md) | 2 |
-| 33 | [W17 Results and business value](32-w17-results-and-business-value.md) | 2 |
+| 33 | [W17 Results and business value](32-w17-results-and-business-value.md) | 3 |
 | 34 | [W18 Weekly review and learning record](33-w18-weekly-review-and-learning-record.md) | 2 |
 | 35 | [W19 Incident and corrective action record](34-w19-incident-and-corrective-action-record.md) | 2 |
-| 36 | [W20 Change and reauthorization record](35-w20-change-and-reauthorization-record.md) | 2 |
+| 36 | [W20 Change and reauthorization record](35-w20-change-and-reauthorization-record.md) | 3 |
 | 37 | [W21 Stop and fallback exercise](36-w21-stop-and-fallback-exercise.md) | 2 |
 | 38 | [W22 Competence and operator authorization](37-w22-competence-and-operator-authorization.md) | 2 |
 | 39 | [W23 Day 30 recommendation and decision](38-w23-day-30-recommendation-and-decision.md) | 2 |

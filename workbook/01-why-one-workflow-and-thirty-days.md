@@ -5,7 +5,7 @@
 
 The business case for AI depends on the quality and cost of work the enterprise can actually use. Review, correction, approvals and operational failures all affect the return. Adoption that lasts requires a disciplined way to establish where AI adds value, under what conditions and who takes responsibility.
 
-Slow AI provides that discipline. Teams define success, examine the underlying problem, authorize bounded AI use, verify results and retain evidence supporting consequential decisions. Slow does not mean uniform friction. It means care at the joints, where judgment and authorization sit, and free movement everywhere else. Controls deepen with the consequences of the work.
+Slow AI provides that discipline. Teams define success, examine the underlying problem, authorize bounded AI use, verify results and retain evidence supporting consequential decisions. Slow does not mean uniform friction. It means care at the joints, where judgment and authorization sit, and free movement everywhere else. The image is Cook Ding's, whose knife passes through the spaces at the joints and stays sharp (*Zhuangzi*, chapter 3, in [James Legge's translation](https://ctext.org/zhuangzi/nourishing-the-lord-of-life), 1891). Controls deepen with the consequences of the work.
 
 For an enterprise this produces three practical advantages.
 

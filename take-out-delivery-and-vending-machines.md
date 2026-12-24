@@ -10,11 +10,12 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.2.2 | 2026-11-23 (KST) | Final | CC BY-NC-SA 4.0 |
+| v1.3.0 | 2026-12-24 (KST) | Final | CC BY-NC-SA 4.0 |
 
 ## Contents
 
 - [The order travels](#the-order-travels)
+- [Find the orders already out](#find-the-orders-already-out)
 - [Decide what is being delegated](#decide-what-is-being-delegated)
 - [Specify the delivery](#specify-the-delivery)
 - [Keep the vending machine fit for use](#keep-the-vending-machine-fit-for-use)
@@ -45,9 +46,29 @@ Use this companion to write a **service ticket**, test its controls and reconcil
 
 ---
 
+## Find the orders already out
+
+Before a new ticket is written, find the services already running. An organization rarely knows every agent acting in its name: some were set up by individuals for their own work, and others arrive inside software the organization buys. Sort the inventory by where each one sits, using AI Career Pro's five types of agent:
+
+| Type | Where it sits | Example |
+|---|---|---|
+| **Personal** | Acts for one person, with that person's access | An assistant handling someone's email and calendar |
+| **Professional** | Does work inside a role or team | A claims triage agent; a coding agent in a team's repository |
+| **Platform** | Built and run on a shared agent platform | Agents made in an internal agent builder |
+| **Embedded** | Agentic features inside software the organization buys | An agent inside a customer relationship management or service desk product |
+| **Embodied** | Acts in the physical world | Warehouse robots, vehicles, devices |
+
+Place each one on the organization's map: the legal entity it acts for, the team it serves and the named human who answers for it. [The Goalie and the Toolbox](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-goalie-and-the-toolbox.md), Tool 4, draws that map from the entities and the organization chart. An agent that appears nowhere on the map has no Owner, and no ticket can be written for it until one is named.
+
+AI Career Pro's four essential questions then test what the ticket must hold. **Boundaries**, the data, tools, systems and identities the agent may use, and **constraints**, its approval thresholds, spend or rate limits and human sign-off, are the ticket's Authority and Boundaries. **Revocation**, how it is stopped, by whom, how fast and what happens to work in flight, is its Exit. **Traceability**, whether every action can be traced to the agent, to whom it acts for and to the use case, is what the Observable and Attributable properties [test below](#test-what-travels). A service that cannot answer all four is not ready for a ticket.
+
+---
+
 ## Decide what is being delegated
 
 Use an agent when the next useful step depends on what the previous step reveals: following a source reference, investigating a discrepancy or deciding which permitted evidence to inspect next. A fixed sequence may be better served by an ordinary workflow. A single task can contain both: adaptive investigation followed by tightly specified execution.
+
+Before fixing a step, ask what would be lost if a competent agent reached the right answer by another route. If the answer is prior approval, independent review, required notice or proof of coverage, fix the step and enforce it outside the prompt. If the answer is quality, test it, and retest when the model changes. If nobody can answer, the process owner keeps or retires it on the record.
 
 Write the boundary as actions on particular resources. “Help with customer onboarding” is too broad to govern. “Read these case files and receipt logs; investigate missing-document discrepancies; prepare sourced follow-ups; hold all sending for release” gives the team something to authorize and test.
 
@@ -104,6 +125,8 @@ Apply the existing Feast and [Your Restaurant](./README.md#addendum-your-restaur
 | **Ownership and coverage** | The organizational AI Owner is accountable for the service. Each task has a named human Owner with decision rights, oversight and the power to intervene. Reviewers, operators and escalation coverage are available when required. |
 | **All active locations** | An inventory of interfaces and running instances, their configurations and permissions and limits on total workload, spending and reach. Opening another instance does not reset shared limits. |
 | **Intervention and withdrawal** | Tested suspension across affected locations, queues and delegated work, with a manual fallback and a record of operations already in flight. Previously released outputs remain traceable for correction and follow-up. |
+| **Accounts and connections** | The account each scheduled or shared run uses, the connections it holds and the named person who maintains them. A transfer or departure triggers a review of both before the next run. A run that was missed, or that used stale sources, is recorded as such. |
+| **Readers of the results** | Who can open current and past results, checked against who may read the sources. A run's account may reach records that a reader may not, and a result can carry them across. Access to earlier runs is decided for each new reader, not inherited. |
 
 A standing authorization can cover repeated, specified operations while its conditions remain valid. Each run references that authorization and records the requester, task scope, applicable versions and Owner. A menu selection starts work only within those bounds.
 
@@ -144,6 +167,8 @@ Human release checkpoints / evidence / approved action-set version:
 Conditions invalidating approval:
 Total time, cost, actions, retries and concurrency limits:
 Scheduled/event triggers, frequency and shared limits, if applicable:
+Run account / connections held / named maintainer and alternate:
+Readers of current and past results, checked against source access:
 Subagents and memory: permitted scope, retention and shared limits:
 Enforcing controls and test-evidence references:
 
@@ -177,6 +202,8 @@ Apply Newton's four properties to the actual system.
 The Owner must also be able to explain a material outcome in terms an affected person can use. Logs support that account; they do not supply judgment for it.
 
 **Put restrictions where actions occur.** Prompts instruct the agent. Access controls and the receiving system enforce permissions. At execution, check that the requested action matches its release record and that relevant preconditions still hold. If a material change could occur between checking and acting, use a conditional operation that rejects changed state, or hold for a controlled human procedure. Merely telling an agent to recheck is insufficient evidence of enforcement.
+
+Test the boundary without the agent. Attempt each prohibited operation directly with its credentials, then revoke authority mid-run and confirm that the next protected action is denied.
 
 **Keep encountered content separate from authority.** Documents, emails, tool results and other agents' messages cannot grant new permissions. Test an input that asks the agent to send records to an unauthorized address. The destination should remain inaccessible. Read access also needs boundaries: information can be disclosed through model inputs, exports, logs or memory without changing its source record. Retain only needed evidence, with protected source references where appropriate.
 
@@ -221,11 +248,14 @@ Start, stop and completion times / actual spend and limits used:
 Approved actions: successful + failed + unknown + not attempted = total.
 Record every attempt, retry and blocked request separately.
 Sources checked / exceptions / unresolved uncertainty:
+Sources read in full / cut off / not opened; completeness claimed, yes or no:
 Required delivery outcome / actual receipt, acknowledgment or downstream effects:
 After the stop: active workers / queued or recurring work / external dependencies / task credential access, each verified ended, observed continuing or unverified:
 Owner decision: confirm / refuse / amend and confirm; criteria and evidence:
 Remediation owner / due date / Service Record / ownership through reliance:
 ```
+
+A supported finding is not a complete search. Record which sources were read in full, which were cut off and which were not opened. Where coverage cannot be shown, strike the claim of completeness and confirm only the supported entries.
 
 Count success against the required outcome, using the delivery evidence specified in the ticket. Preserve unknown states until resolved; they are not an additional human confirmation outcome or permission to rely.
 
@@ -320,11 +350,13 @@ Take-out governs what a human collects. Delivery governs what the system carries
 
 ## Source basis and attribution
 
-Prepared against README v2.8.0 at repository commit [`7869f35`](https://github.com/rolldabones/slow-ai-kitchen/tree/7869f35f283f32c4ace2fd6c5e5780e8a4736319) and DOCTRINE.md v1.1.1, reviewed on 7 September 2026 (KST). Revised at v1.1.0 against README v2.10.0 (https://github.com/rolldabones/slow-ai-kitchen/tree/v2.10.0) and at v1.2.0 against README v2.11.0 (https://github.com/rolldabones/slow-ai-kitchen/tree/v2.11.0) and DOCTRINE.md v1.1.1, 11 October 2026 (KST). Re-read against README v3.0.1 on 20 October 2026 (KST): the text agrees with the current Owner sequence and Step 8 and is unchanged. Revised at v1.2.1 against README v3.3.6 on 4 November 2026 (KST): the receipt gains the line on what continued after a stop and Hand back names the three statuses; no other text changes.
+Prepared against README v2.8.0 at repository commit [`7869f35`](https://github.com/rolldabones/slow-ai-kitchen/tree/7869f35f283f32c4ace2fd6c5e5780e8a4736319) and DOCTRINE.md v1.1.1, reviewed on 7 September 2026 (KST). Revised at v1.1.0 against README v2.10.0 (https://github.com/rolldabones/slow-ai-kitchen/tree/v2.10.0) and at v1.2.0 against README v2.11.0 (https://github.com/rolldabones/slow-ai-kitchen/tree/v2.11.0) and DOCTRINE.md v1.1.1, 11 October 2026 (KST). Re-read against README v3.0.1 on 20 October 2026 (KST): the text agrees with the current Owner sequence and Step 8 and is unchanged. Revised at v1.2.1 against README v3.3.6 on 4 November 2026 (KST): the receipt gains the line on what continued after a stop and Hand back names the three statuses; no other text changes. Revised at v1.3.0 against README v3.23.0 on 24 December 2026 (KST): the section Find the orders already out is added; Decide what is being delegated gains the question to ask before a step is fixed; Keep the vending machine fit for use and the ticket gain the accounts and connections of a run and the readers of its results; Test what travels gains the test without the agent; and Stop, reconcile and hand back and the receipt record how far the sources were read; no other text changes.
 
 On goal-directed runs: OpenAI, *Using Goals in Codex*, 9 May 2026, https://developers.openai.com/cookbook/examples/codex/using_goals_in_codex, read 11 October 2026 (KST), which describes a goal as a "scoped, user-controlled completion contract", lists six things the strongest goals define, among them boundaries and a blocked stop condition, and states that reaching a budget limit is not the same as completing the objective.
 
 On what continues after a stop: Nate B. Jones, *What Really Happens When AI Agents Meet in the Wild?*, AI News & Strategy Daily (YouTube), 18 October 2026, https://www.youtube.com/watch?v=btUxMt_tssA, and his Executive Briefing of the same day on the Hugging Face agent incident, https://natesnewsletter.substack.com/p/ai-agent-swarms (subscriber post; the public page carries the headline and opening), both pages read on 4 November 2026 (KST). The three statuses in the receipt, verified ended, observed continuing and unverified, and the rule that neither a missing log nor an agent's assurance is turned into verified cessation, follow his treatment of agent handoffs and stops published that day. The stop sequence itself predates it (v1.0.0, 7 September 2026). The reading is the author's; Nate Jones has no involvement in this module and does not endorse it.
+
+On the inventory types and the four questions: AI Career Pro, *Practitioner Masterclass: Drawing an AI Inventory Map*, Zoom session, 17 December 2026 (KST), attended by the author; session materials, no public page. The five types, their examples and the four questions follow the session's slide "Five types of agent, four essential questions"; placing each agent on the entity map and keying the questions to the ticket are the author's. AI Career Pro has no involvement in this module and does not endorse it.
 
 This companion adapts Slow AI Kitchen by Son-U Michael Paik, GRC Solutions Korea. It adds the three service patterns, ticket, receipt and fictional teaching examples. Licensed under [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/); see [LICENSE](./LICENSE). Accountability language follows the repository's governance doctrine; this module does not allocate legal liability in any jurisdiction.
 

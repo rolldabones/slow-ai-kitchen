@@ -9,7 +9,7 @@ Prepared by __________   Accountable owner __________   Evidence location ______
 
 Done when: scope, resources, evidence access and acceptance authority are agreed, and the sponsor and business owner have signed and dated the charter.
 
-Complete at kickoff with the sponsor and business owner.
+Draft at kickoff with the sponsor and business owner; sign on day 5.
 
 **Business objective and the decision this engagement will support**
 
