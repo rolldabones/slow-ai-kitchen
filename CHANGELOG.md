@@ -2,6 +2,18 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.22.0 (2026-12-24)
+
+Minor release: the book *Slow AI, Lean AI* is finished (Lean AI unit 8, the last, `lean-ai/PLAN.md`), on Michael Paik's rulings of 22, 23 and 24 December 2026 (KST). The Lean AI program is closed. The Kitchen's method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month.
+
+- **`lean-ai/book/`**, the first page, Chapters 1 to 10 and the opening note of the back matter: revised after the author's read of the whole on paper, two attacks by a model from another maker (22 and 24 December 2026) and a plain-language edit. The invented firm belongs to a panda, and no longer to a founder. The first page gains ten lessons and three directions. The twelve Navemrya posts are as posted.
+- **Evidence against the book, added:** a randomized trial in breast screening in which reading fell by 44.3 percent and missed cancers did not rise (Chapter 9); what Chen and Stratton found and projected on jobs (Chapter 1); two studies of learning with AI, one on each side (Chapter 8); and the head-to-head result of Anthropic's test (Chapter 4).
+- **Corrected:** the units of the figures from He and others and from Chen and Stratton (Chapters 1, 6 and 9); the account of OpenAI's incident, after its update of 23 December 2026 (Chapter 7); the definition of an escape, which now covers work released under an authorization (Chapter 2); and what would fall if the first question went against the book (Chapter 9).
+- **`lean-ai/book/signet-ring-impression.png`** (new): the image in Chapter 2.
+- **`lean-ai.md`** to v0.5.3 and **`lean-ai/pilot-protocol.md`** to v0.3.2: the same definition of an escape. The module's result set against Proposition 5 counts outcomes and not escapes. The five propositions are unchanged. `lean-ai/tools/week.py` says panda where it said founder, and its figures are the same.
+- **`lean-ai/PLAN.md`:** the unit 8 rows, both attacks, the oversight log, the five tests and the close. **`lean-ai/README.md`**, **`lean-ai/book/README.md`**, `lean-ai/pace-protocol.md`, `lean-ai/ledger-exercise.md` and `lean-ai/tiny-servants/README.md` no longer say work in progress.
+- `README.md` title block, the Lean AI lines, How to Cite and Current version; `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`) and in `primer-workbook/README.md`, to v3.22.0. The Primer stays the dated edition v2.2.2. No saving is claimed.
+
 ## v3.21.0 (2026-12-23)
 
 Minor release: Who Will Do the Cooking?, the seventh and last derivation module, on Michael Paik's rulings of 19, 21 and 23 December 2026 (KST). It closes the Kitchen: from 1 January 2027 the repository is maintained, not extended. Lean AI, a work in progress, has its last session on 31 December 2026. The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month.

@@ -1,6 +1,6 @@
 # Chapter 10. The Firm We Would Build, and Who Pays
 
-**Slow AI, Lean AI · Part III, Keeping It Lean · 21 December 2026 (KST) · WIP (work in progress)**
+**Slow AI, Lean AI · Part III, Keeping It Lean · 24 December 2026 (KST)**
 
 > "Systems must remember they are not sovereign."
 >
@@ -8,7 +8,7 @@
 
 The first Han emperor had won his empire in the saddle, and he told the scholar Lu Jia that he had no use for the classics. Lu Jia asked him whether an empire won on horseback could be ruled from horseback.
 
-Some fourteen centuries later the Mongols met the same question. After the death of Genghis Khan some of his successor's courtiers proposed clearing the people from the north of China to make pasture. The minister Yelü Chucai answered with an estimate of what those people would pay in tax if they were left where they were. He set up tax offices in ten circuits and staffed them with scholars. In the autumn of 1231 the registers, the gold and the silk were laid before the emperor. Yelü Chucai's epitaph gives him Lu Jia's line.
+Some fourteen centuries later the Mongols met the same question. After the death of Genghis Khan some of his successor's courtiers proposed clearing the people from the north of China to make pasture. The minister Yelü Chucai answered with an estimate of what those people would pay in tax if they were left where they were. He set up tax offices in ten circuits and put scholars at the head of them. In the autumn of 1231 the registers, the gold and the silk were laid before the emperor. Yelü Chucai's epitaph gives him Lu Jia's line.
 
 What wins is one thing, and what makes the winning last is another. A firm that has just discovered what its agents can do is on the horse.
 
@@ -34,30 +34,40 @@ A harness is often pictured as a restraint. It is first a way of carrying power 
 
 People and agents do not belong in the same harness. We have always wrapped people in organizations, and the wrapping works because people have something to lose: pay, standing, the good opinion of colleagues. An agent has nothing to lose. What makes it answerable has to be built around it: the permission boundary, the decision a person must make and the stop. The question is the same for both, and the mechanism is different.
 
-Part of that harness is being taken up into the model, and two reports of December 2026 agree on which part stays outside. Anthropic removed over 80% of Claude Code's system prompt for two of its models with no measurable loss on coding evaluations, and its advice still keeps narrow tools that enforce a boundary, required approvals and hard limits as backstops. The researchers behind Freehand, a harness that leaves the solving to the model, keep the same things with the host: "permissions, sandboxing, and total budgets limit what an agent may do, not how it should solve the task." Both measured benchmarks and not firms. What I take from them is an inference: the next model may need less help, and it will not bring its own authorization.
+Part of that harness is being taken up into the model, and two reports of December 2026 agree on which part stays outside. Anthropic removed over 80% of Claude Code's system prompt for two of its models with no measurable loss on coding evaluations, and its advice still keeps narrow tools that enforce a boundary, required approvals and hard limits as backstops. The researchers behind Freehand, a harness that leaves the solving to the model, keep the same things with the host: "permissions, sandboxing, and total budgets limit what an agent may do, not how it should solve the task." Both measured benchmarks and not firms, and with weaker models Freehand did worse than the makers' own harnesses. What I take from them is an inference: the next model may need less help, and it will not bring its own authorization.
 
 The three doctrines fit on the same picture. Slow AI says when the harness goes on, which is before the load moves. **Informed Intent** says what the load is and how far it may go, in writing, before the start. Final Liability says where the reins end, in a human hand. Lean AI is a practice and not a fourth doctrine. It is about the hand: what the driver must be able to hold. Reins that nobody has the attention to hold steer nothing.
 
 ## The order
 
-Suppose the founder and his four colleagues were starting again this year. The paper works out an order of decisions for them. Shortened, and with this book's chapters beside it:
+Suppose the panda and his four colleagues were starting again this year. The paper works out an order of decisions for them. Shortened, with this book's chapters beside it and three things they add:
 
 1. Decide whom the firm serves and why that should matter.
-2. For each promise, choose who performs it: your people, another firm, ordinary software or an agent you direct (Chapters 5 and 6).
+2. For each promise, find out what the law and the contract ask of you. Then choose who performs it: your people, another firm, ordinary software or an agent you direct (Chapters 5 and 6).
 3. Give every agent an authorization, a named owner and a definition of done before its first run (Chapter 2).
-4. Build the stop before the flow, and rehearse the fallback (Chapter 3).
+4. Build the stop before the flow, rehearse the fallback and test the workflow before anyone relies on it (Chapters 3 and 7).
 5. Check each owner's hours at the busiest week, and after a model change (Chapter 4).
 6. Rent the model, and own the specification, the evidence, the permissions and the exit (Chapter 7).
-7. Have someone other than the operator oversee each workflow, even at five people.
+7. Have someone other than the operator oversee each workflow, and go back to a sample of what it let out, even at five people (Chapter 2).
 8. Let the number of people be what the first seven decisions leave.
 
 The aim is the smallest arrangement that can keep its promises and govern what is done in its name. Below that size a firm is short of the people its own authorizations require, and calling it lean does not change that.
 
 Headcount comes last in the list. Where the work is physical, where a license must be held by the person who does it, where the customer is buying a relationship or where checking costs as much as making, the same eight decisions will leave more people and not fewer.
 
-The first decision is the one a better analysis does not make for the firm. Nate B. Jones argued in December 2026 that several answers to what a business should do can each work, and that each of them builds a different firm. Tell a model how much each aim counts and it will optimize well. Deciding how much each aim counts was already the strategy. He adds a case in which the count comes out wrong. A group of marketing agents lowers what a sales lead costs, and the work it makes lands on sales, product and support. Marketing's own figures show a success. The cost has moved to people whose hours nobody counted, and that is the subject of the next section.
+The first decision is the one a better analysis does not make for the firm. Nate B. Jones argued in December 2026 that several answers to what a business should do can each work, and that each of them builds a different firm. Tell a model how much each aim counts and it will optimize well. Deciding how much each aim counts was already the strategy. He adds a case in which the count comes out wrong. A group of marketing agents lowers what a sales lead costs, and the work it makes lands on sales, product and support. Marketing's own figures show a success. The cost has moved to people whose hours nobody counted.
+
+In the series *Cooked*, a market researcher for the food industry says that the future of eating comes down to one question: who will do the cooking? He adds that the answer has always been that somebody else should. A firm with agents has the same question and the same temptation.
+
+Hand over the grinding. The mill took it from our teeth and AI can take it from our desks, and I would not give it back. Keep the tasting, which is any work that keeps a person able to judge the meal. The *Slow AI Kitchen* is my method for doing that, in twelve steps. *The Front of House* is for the table outside, where a Client and a consultant settle what is to be cooked. Of each piece of work they might choose, it asks whether someone can tell good from bad. The answer to look for is "Yes, and there is a person with time to do it".
+
+This book has been about the second half of that answer. The people who can taste are few, and they have work of their own. *Cooked* shows one way to live with that. In Mumbai the richer members of a community pay into a kitchen that sends the same home-cooked meal to everyone, poorer members included. In a firm, I call this The Community Kitchen. The people who can judge the work spend some of their hours on what everybody else relies on, and those hours are in the plan. It is a standing arrangement and not a kindness. A kitchen that depends on goodwill closes when the goodwill does.
+
+Cheap work is not the problem. Unpriced work is. When the tasting is in nobody's plan, somebody pays for it all the same.
 
 ## Who pays
+
+In 1988 I sat in Jerry Evensky's economics class at Syracuse. He explained a line that Walt Kelly, who drew the comic strip *Pogo*, wrote for an Earth Day poster in 1970: "We have met the enemy and he is us." As I remember them, his explanations kept coming back to the tradeoff between equity and efficiency: what a gain costs and who pays for it. I have been working on the explanation ever since.
 
 Up to the limit of its owners' hours a firm faces a real trade, and it can see the price. Past the limit, if the work still goes out, the price does not go away. Somebody else pays it.
 
@@ -73,7 +83,11 @@ The log, the permission check and the stop are the receiving set. A firm that le
 
 Two limits belong with that. It is an old American admiralty case, and I use it to think with. What a court would require of a firm using AI today depends on the country, the harm and the facts, and it is a question for counsel there. Final Liability, for its part, names the person who answers inside the organization. It does not decide whom a court will hold liable, and that is often the enterprise. A doctrine that let the enterprise point at the named owner and walk away would have the matter backward.
 
-There are three quantities here, and this book has counted two. One is the care a design asks for. Another is the care its owner can give. The third is the care that is owed, and no ledger shows it. A workflow can run at half its owner's capacity and still ask for too little. The law has worked on that third quantity for a long time, and the answer Chapter 2 took from Judge Learned Hand is that there is no general rule. It depends on how likely the harm is, how bad it would be and how much trouble it is to prevent. Someone has to judge it, beforehand, and be willing to explain the judgment afterwards. That is where this exploration ends up. Lean AI can tell an owner whether the care can be given. It cannot say how much is owed.
+There are three quantities here, and this book has counted two. The first is the care a design asks for. The second is the care its owner can give. The third is the care that is owed, and no ledger shows it. A workflow can run at half its owner's capacity and still ask for too little.
+
+The law has worked on that third quantity for a long time. The answer Chapter 2 took from Judge Learned Hand is that there is no general rule. It depends on how likely the harm is, how bad it would be and how much trouble it is to prevent. Someone has to judge it, beforehand, and be willing to explain the judgment afterwards.
+
+That is where this exploration ends up. Lean AI can tell an owner whether it is possible to give the care a design asks for. It cannot say how much is owed.
 
 ## What would end the argument
 
@@ -81,7 +95,7 @@ This book holds while outcomes attach to people. It would have to be written aga
 
 ## The reckoning
 
-There is an English play from about 1500 called *Everyman*. Its hero is summoned to his reckoning, and he asks the others to come with him. Fellowship will not. Kindred will not, and neither will Goods, whom he has loved all his life. Knowledge goes with him as far as the edge and no further. At the end he says it himself: "How they that I loved best do forsake me, / Except my Good-Deeds that bideth truly."
+There is an English play of the late fifteenth century called *Everyman*. Its hero is summoned to his reckoning, and he asks the others to come with him. Fellowship will not. Kindred will not, and neither will Goods, whom he has loved all his life. Knowledge goes with him as far as the edge and no further. At the end he says it himself: "How they that I loved best do forsake me, / Except my Good-Deeds that bideth truly."
 
 Navemrya was meant to be an anagram of Everyman. He is one letter off, an A where there should be an E. I did not notice until a machine counted the letters, and I have left him as he is.
 
@@ -111,8 +125,9 @@ Take the name you wrote down at the end of Chapter 1. Ask that person three thin
 | The half of the harness that sets limits stays outside the model | Inference from two reports on benchmarks | Martin; Zeng and others |
 | The order of decisions | Reasoning | The paper, Section 11.1 |
 | Better analysis does not settle what a firm should want | Others' argument | Jones, 10 December 2026 |
+| The hours of those who can judge the work belong in the plan | Recommendation, by analogy with food | Who Will Do the Cooking? |
 | Past the limit, others pay | Reasoning | The paper, Section 7.4 |
-| A ledger can show whether the care can be given and not how much is owed | Reasoning | Chapters 2 and 4; *Carroll Towing*, by analogy |
+| A ledger can show whether it is possible to give the care a design asks for, and not how much is owed | Reasoning | Chapters 2 and 4; *Carroll Towing*, by analogy |
 | A trade's custom does not by itself settle what care is due | Others' rule, by analogy | *The T.J. Hooper*, United States admiralty law |
 | Every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene | Doctrine | DOCTRINE.md, section 3 |
 
@@ -128,6 +143,9 @@ Take the name you wrote down at the end of Chapter 1. Ask that person three thin
 - [*The Boundary and the Limit*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md), Sections 7.4, 10.2, 11.1 and 13; [*The Compression and the Harness*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-compression-and-the-harness.md), Section 4; the LinkedIn posts of 4 and 23 November 2026; the Navemrya series, Parts 3 and 10, 20 and 23 July 2025.
 - Nate B. Jones, "AI Swarms Are Overhyped. Here Is What They're Actually Good For.", Nate's Newsletter (Substack), 10 December 2026, https://natesnewsletter.substack.com/p/when-to-use-multi-agent-ai. A subscriber post, read in full on 18 December 2026 (KST). Described, not quoted; none of its figures is used, and the sources it cites were not opened.
 - The Kitchen's [Coda](https://github.com/rolldabones/slow-ai-kitchen/blob/main/coda.md), Section I, for the two Tom Sawyers.
+- His LinkedIn post of 17 November 2026, on Professor Evensky, and [*The Boundary and the Limit*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md), which is dedicated to him and gives the source of Kelly's line.
 - *Everyman*, late fifteenth century, in the public domain. The lines are quoted from the Lumen Learning edition, opened on 1 December 2026.
+- *Cooked*, Netflix, 2016, https://www.netflix.com/title/80022456, as reported in the Kitchen's [Who Will Do the Cooking?](https://github.com/rolldabones/slow-ai-kitchen/blob/main/who-will-do-the-cooking.md), which checked it against a fan-made transcript. Described, not quoted.
+- The Kitchen's [method](https://github.com/rolldabones/slow-ai-kitchen/blob/main/README.md) and [The Front of House](https://github.com/rolldabones/slow-ai-kitchen/blob/main/the-front-of-house.md), section 4, quoted.
 
 **Final Liability rests with the Human.**

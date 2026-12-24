@@ -4,7 +4,7 @@
 
 *Slow cooking, lean kitchen.*
 
-*A book in progress, written in the open inside Slow AI Kitchen. It is for the named owner: the person who answers for a workflow and its budget, and who has to stand behind what AI produces in that workflow's name.*
+*Written in the open inside Slow AI Kitchen and finished on 24 December 2026. It is for the named owner: the person who answers for a workflow and its budget, and who has to stand behind what AI produces in that workflow's name.*
 
 **Son-U Michael Paik**
 Founder, GRC Solutions Korea
@@ -12,11 +12,11 @@ Founder, GRC Solutions Korea
 
 | Date | Status | License |
 |---|---|---|
-| 2026-12-21 (KST) | WIP (work in progress): the first page, Chapters 1 to 10 and the back matter | CC BY-NC-SA 4.0 |
+| 2026-12-24 (KST) | Finished: the first page, Chapters 1 to 10 and the back matter | CC BY-NC-SA 4.0 |
 
 **Final Liability rests with the Human.**
 
-> **Status: WIP.** All ten chapters are here. The book reports no measurement of any firm by its author, and no saving is established. What remains, under the [plan](../PLAN.md), is one read of the whole by the author and the five tests on the first page. The last session is 31 December 2026.
+> **Status: finished, 24 December 2026 (KST).** The book reports no measurement of any firm by its author, and no saving is established. The author has read and ruled on the whole, and the five tests on the [first page](00-what-this-book-is.md) are met; the [plan](../PLAN.md) records each one. An error of fact is corrected if one is found. Nothing is added.
 
 > **Scope note.** The book explains a practice. It adds no doctrine, step, gate, tier, role or rule. The [doctrine canon](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) governs on doctrine, the working paper [*The Boundary and the Limit*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md) on the theory and the module [Lean AI](../../lean-ai.md) on the practice. No claim of novelty or of exclusive ownership of the term "Lean AI" is made; the paper's Section 9.2 records earlier uses of it.
 
@@ -24,7 +24,7 @@ Founder, GRC Solutions Korea
 
 ## An exploration
 
-This book turned out to be more of an exploration than a definitive answer, and it says so on its [first page](00-what-this-book-is.md). Its arithmetic can be checked, its doctrine is the author's commitment and most of the rest is open. It also has its own definition of done. When that is met the author stops: an error of fact is corrected if one is found, and the rest stands with its date.
+This book turned out to be more of an exploration than a definitive answer, and it says so on its [first page](00-what-this-book-is.md). Its arithmetic can be checked, its doctrine is the author's commitment and most of the rest is open. It also has its own definition of done. That was met on 24 December 2026, and the author has stopped: an error of fact is corrected if one is found, a link is added if someone runs the test in Chapter 9 and the rest stands with its date.
 
 ## The thesis
 
@@ -57,7 +57,7 @@ Both are hypotheses. The figures behind them so far are the invented ones in the
 
 ## Five propositions
 
-On the author's ruling of 1 December 2026 the book states its claims as five propositions, each with the result that would count against it and the test that could produce that result. They are the same five as in the module's [section 9](../../lean-ai.md#five-propositions-and-what-would-count-against-each), where r_a (the acceptance review) and the other terms are defined. None has been tested. Propositions 1 and 4 were restated on 7 December 2026, Proposition 1 twice, and Propositions 2, 3 and 5 on 8 December 2026, Proposition 3 twice. On 10 December 2026 the result set against Proposition 1 was reworded a third time, its claim was then restated as the part that result tests, and Proposition 4 was given a floor named beforehand. Later that day Proposition 2 was restated as a claim about waits that grow, Proposition 3 was given a price list fixed beforehand and Proposition 5 was restated to count the accepted outcomes left after an audit. In every row, no rise means within a margin and in an audit of a size both written down before the count. All of this was before any Run or pilot; the [plan](../PLAN.md) gives the old wordings and the reasons. Proposition 1 stands on two things that are not its claim: a full owner, with the minutes per item fixed, can accept no more than the hours allow; and review becomes the slow stage when AI adds production. Its claim is the third: more cannot be accepted by reviewing each item less without more escapes. The first is arithmetic and not a finding. The author recommends the tests and leaves them to others.
+On the author's ruling of 1 December 2026 the book states its claims as five propositions, each with the result that would count against it and the test that could produce that result. They are the same five as in the module's [section 9](../../lean-ai.md#five-propositions-and-what-would-count-against-each), where r_a (the acceptance review) and the other terms are defined. None has been tested. Propositions 1 and 4 were restated on 7 December 2026, Proposition 1 twice, and Propositions 2, 3 and 5 on 8 December 2026, Proposition 3 twice. On 10 December 2026 the result set against Proposition 1 was reworded a third time, its claim was then restated as the part that result tests, and Proposition 4 was given a floor named beforehand. Later that day Proposition 2 was restated as a claim about waits that grow, Proposition 3 was given a price list fixed beforehand and Proposition 5 was restated to count the accepted outcomes left after an audit. On 24 December 2026 the result set against Proposition 5 was reworded to count the outcomes with an escape and not the escapes. In every row, no rise means within a margin and in an audit of a size both written down before the count. All of this was before any Run or pilot; the [plan](../PLAN.md) gives the old wordings and the reasons. Proposition 1 stands on two things that are not its claim: a full owner, with the minutes per item fixed, can accept no more than the hours allow; and review becomes the slow stage when AI adds production. Its claim is the third: more cannot be accepted by reviewing each item less without more escapes. The first is arithmetic and not a finding. The author recommends the tests and leaves them to others.
 
 | # | Proposition | What would count against it | How it could be tested |
 |---|---|---|---|
@@ -65,7 +65,7 @@ On the author's ruling of 1 December 2026 the book states its claims as five pro
 | 2 | With drafts released as they are made, the wait for the owner grows well before the owner's hours are full | With no cap on items awaiting review, no leveling of release and the minutes per item unchanged, waits stay flat as D / O climbs from 0.5 to 0.8 | The flow column of the Owner's Ledger over at least four weeks with no cap. That waits rise with load is queueing theory. What is open is how soon, for an owner who chooses what to read first |
 | 3 | Review that is skipped because the owner is full costs more in extra escapes than the minutes it saved | At a tier and a price list fixed before the audit, items that got less review than the design asked for are compared with similar items that got all of it, and the extra escapes cost less than the minutes saved | The escape audit of the pilot protocol, scaled to the cohort. Lighter review decided in advance for work of low consequence is outside the claim |
 | 4 | Built-in checks cut detection minutes by a larger share than acceptance minutes, and acceptance has a floor below which escapes rise | Acceptance minutes fall by as large a share as detection minutes, or fall below a floor that the owner named beforehand, with no rise in escapes | Time a workflow before and after checks are built in, split by W16 category, with an escape audit over repeated periods |
-| 5 | At the same demand, drawing drafts at the owner's rate leaves no fewer accepted outcomes standing after an audit than pushing them | Over alternating periods of equal demand, the pushed periods leave more: accepted outcomes less the escapes that an audit scaled to the cohort finds | A pilot that alternates the two. That a cap shortens the line in front of the owner is arithmetic: the rest of the demand waits as requests |
+| 5 | At the same demand, drawing drafts at the owner's rate leaves no fewer accepted outcomes standing after an audit than pushing them | Over alternating periods of equal demand, the pushed periods leave more: accepted outcomes less those in which an audit scaled to the cohort finds an escape | A pilot that alternates the two. That a cap shortens the line in front of the owner is arithmetic: the rest of the demand waits as requests |
 
 ## Who it is for
 
@@ -73,20 +73,20 @@ The named owner of a workflow, first. Then the architect who builds the workflow
 
 ## Contents
 
-The module defines its subject in one sentence: "Lean AI is the disciplined removal of avoidable work, inference and dependency from AI-enabled workflows, while preserving defined outcomes, required controls and human accountability." The book unfolds that sentence. Chapters 2 to 4 take what is preserved and chapters 5 to 7 what is removed. The titles are working titles. A [first page](00-what-this-book-is.md) says what kind of book this is and when it is done. On the author's ruling of 1 December 2026 the chapters stand in three parts, and no chapter is added or dropped. The book is written in three registers: the moral, which asks who answers; the method, which is the measures; and the experience, which is music and Navemrya, the auditor of the author's LinkedIn series of July 2025.
+The module defines its subject in one sentence: "Lean AI is the disciplined removal of avoidable work, inference and dependency from AI-enabled workflows, while preserving defined outcomes, required controls and human accountability." The book unfolds that sentence. Chapters 2 to 4 take what is preserved and chapters 5 to 7 what is removed. A [first page](00-what-this-book-is.md) says what kind of book this is and when it is done. On the author's ruling of 1 December 2026 the chapters stand in three parts, and no chapter is added or dropped. The book is written in three registers: the moral, which asks who answers; the method, which is the measures; and the experience, which is music and Navemrya, the auditor of the author's LinkedIn series of July 2025.
 
-| Part | # | Working title | What it unfolds | Status |
+| Part | # | Title | What it unfolds | Date |
 |---|---|---|---|---|
-| I. Who Answers | 1 | [Not Headcount](01-not-headcount.md) | Which lean: the two pillars of the Toyota Production System, what "lean" has come to mean for AI and why headcount is what a good design leaves, not what it targets | 16 December 2026 |
-| I. Who Answers | 2 | [The Accepted Outcome](02-the-accepted-outcome.md) | Defined outcomes: done is defined before the work and confirmed before reliance | 16 December 2026 |
-| II. The Owner's Ledger | 3 | [The Stop](03-the-stop.md) | Required controls: the work done by hand first, the check built into each step and the workflow that stops itself | 16 December 2026 |
-| II. The Owner's Ledger | 4 | [The Owner's Hours](04-the-owners-hours.md) | Human accountability: the power to intervene, improved by AI and not overwhelmed by it; the oversight a design demands of each named owner, and the hours that owner has | 21 December 2026 |
-| II. The Owner's Ledger | 5 | [Avoidable Work](05-avoidable-work.md) | Work that no recipient needs, output that nobody will accept and busywork manufactured for a person to check | 21 December 2026 |
-| II. The Owner's Ledger | 6 | [Avoidable Inference](06-avoidable-inference.md) | Ordinary software where a rule can be stated, the smallest sufficient configuration and the whole cost counted once | 18 December 2026 |
-| III. Keeping It Lean | 7 | [Avoidable Dependency](07-avoidable-dependency.md) | What the enterprise rents and what it owns, and an exit that has been rehearsed | 18 December 2026 |
-| III. Keeping It Lean | 8 | [Kaizen](08-kaizen.md) | Keeping it lean: the weekly review, and the specification as the thing improved | 18 December 2026 |
-| III. Keeping It Lean | 9 | [The Pilot](09-the-pilot.md) | What a savings claim needs, the tests that would count against the thesis and an invitation to run them | 18 December 2026 |
-| III. Keeping It Lean | 10 | [The Firm We Would Build, and Who Pays](10-the-firm-we-would-build-and-who-pays.md) | The order of decisions, and who bears the cost when a firm directs more than its people can stand behind | 21 December 2026 |
+| I. Who Answers | 1 | [Not Headcount](01-not-headcount.md) | Which lean: the two pillars of the Toyota Production System, what "lean" has come to mean for AI and why headcount is what a good design leaves, not what it targets | 24 December 2026 |
+| I. Who Answers | 2 | [The Accepted Outcome](02-the-accepted-outcome.md) | Defined outcomes: done is defined before the work and confirmed before reliance | 24 December 2026 |
+| II. The Owner's Ledger | 3 | [The Stop](03-the-stop.md) | Required controls: the work done by hand first, the check built into each step and the workflow that stops itself | 24 December 2026 |
+| II. The Owner's Ledger | 4 | [The Owner's Hours](04-the-owners-hours.md) | Human accountability: the power to intervene, improved by AI and not overwhelmed by it; the oversight a design demands of each named owner, and the hours that owner has | 24 December 2026 |
+| II. The Owner's Ledger | 5 | [Avoidable Work](05-avoidable-work.md) | Work that no recipient needs, output that nobody will accept and busywork manufactured for a person to check | 24 December 2026 |
+| II. The Owner's Ledger | 6 | [Avoidable Inference](06-avoidable-inference.md) | Ordinary software where a rule can be stated, the smallest sufficient configuration and the whole cost counted once | 24 December 2026 |
+| III. Keeping It Lean | 7 | [Avoidable Dependency](07-avoidable-dependency.md) | What the enterprise rents and what it owns, and an exit that has been rehearsed | 24 December 2026 |
+| III. Keeping It Lean | 8 | [Kaizen](08-kaizen.md) | Keeping it lean: the weekly review, and the specification as the thing improved | 24 December 2026 |
+| III. Keeping It Lean | 9 | [The Pilot](09-the-pilot.md) | What a savings claim needs, the tests that would count against the thesis and an invitation to run them | 24 December 2026 |
+| III. Keeping It Lean | 10 | [The Firm We Would Build, and Who Pays](10-the-firm-we-would-build-and-who-pays.md) | The order of decisions, and who bears the cost when a firm directs more than its people can stand behind | 24 December 2026 |
 
 ## Back matter: where this began
 
@@ -94,17 +94,17 @@ The author's twelve LinkedIn posts on Navemrya, 12 to 23 July 2025, are printed 
 
 ## Appendices: the test records
 
-Each [Lean Tiny Servant](../tiny-servants/README.md) keeps its own record: the cases, every logged run, the result and the failures. The appendices will list each record and say what it shows. So far there is one, the hand pass of the [qualifier check](../tiny-servants/qualifier-check/README.md). No model has been run.
+Each [Lean Tiny Servant](../tiny-servants/README.md) keeps its own record: the cases, every logged run, the result and the failures. There is one, the hand pass of the [qualifier check](../tiny-servants/qualifier-check/README.md). No model has been run.
 
-## How it is being written
+## How it was written
 
-Under the [plan](../PLAN.md), several chapters in each of two sessions and then the last. The author reads every chapter before it ships and answers for every sentence. Sources are read at the source in the week they are used, and each chapter says how each was read.
+Under the [plan](../PLAN.md), in eight units from 19 November to 24 December 2026. The author read every chapter before it shipped, read the whole again on paper at the end and answers for every sentence. Each chapter says how far each source was read.
 
 ## How to cite
 
-> Paik, Son-U Michael. *Slow AI, Lean AI: The Owner's Acceptance and the Power to Stop*. Book in progress. In *Slow AI Kitchen*. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen/blob/main/lean-ai/book/README.md
+> Paik, Son-U Michael. *Slow AI, Lean AI: The Owner's Acceptance and the Power to Stop*. In *Slow AI Kitchen*. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen/blob/main/lean-ai/book/README.md
 
-Cite it with the date on which you read it. It will change.
+Cite it with the date on which you read it. An error of fact may still be corrected.
 
 ## License
 

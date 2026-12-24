@@ -10,9 +10,9 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.21.0 | 2026-12-23 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.22.0 | 2026-12-24 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
-A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, seven derivation modules and Lean AI (in progress). It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
+A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, seven derivation modules and Lean AI. It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
 **Final Liability rests with the Human.**
 
@@ -65,7 +65,7 @@ A 12-step governed AI methodology for professional work, from individual task di
 
 **A consultant or facilitator delivering an engagement.** Read [consultant-workbook.md](./consultant-workbook.md): One Workflow, Thirty Days, the engagement on one priority workflow for a named business owner, with the delivery cadence, the thirty-day calendar, six delivery instruments and twenty-six working records keyed to the steps and gates, each with a Done when line, also published one record per file under workbook/, with its [Consultant Workbook: reading index](./workbook/README.md). It changes no step, gate, tier, role or principle.
 
-**A business owner, architect or finance reviewer asking what it costs.** Read [lean-ai.md](./lean-ai.md), a work in progress: the cost of one accepted outcome measured with the records the Consultant Workbook already has, and the pilot that a savings claim needs. The work continues in [Lean AI: Plan, Book, Tiny Servants and Evidence](./lean-ai/README.md): a plan, a book in progress and sample workflows, the Lean Tiny Servants.
+**A business owner, architect or finance reviewer asking what it costs.** Read [lean-ai.md](./lean-ai.md): the cost of one accepted outcome measured with the records the Consultant Workbook already has, and the pilot that a savings claim needs. The rest is in [Lean AI: Plan, Book, Tiny Servants and Evidence](./lean-ai/README.md): the finished book, *Slow AI, Lean AI*, the plan it was written under and one sample workflow, specified and not run.
 
 **A reader who wants the derivations.** Read the seven derivation modules: [karpathys-kitchen.md](./karpathys-kitchen.md) (the principles derived from the technology's mechanisms), [newtons-kitchen.md](./newtons-kitchen.md) (the three doctrines as three laws of consequential motion), [coetzees-kitchen.md](./coetzees-kitchen.md) (the epistemics of the working session), [mondrians-kitchen.md](./mondrians-kitchen.md) (the doctrines and the GRCnext™ primitives seen as one composition, and the twelve steps as the method of reaching it), [wiszowatys-kitchen.md](./wiszowatys-kitchen.md) (a software architect's six-part practical reference set against the steps and gates, and the page it does not have) [my-kitchen.md](./my-kitchen.md) (the author's own place and its names: listening before naming, and what lies beneath a name) and [who-will-do-the-cooking.md](./who-will-do-the-cooking.md) (an actual kitchen, read through the Netflix series *Cooked*: what is handed on, what is lost with it and who answers for the meal). They change no step, gate, role or principle.
 
@@ -100,8 +100,8 @@ A 12-step governed AI methodology for professional work, from individual task di
 | [consultant-workbook.md](./consultant-workbook.md) | One Workflow, Thirty Days: the delivery instrument for a bounded engagement, with cadence, calendar, six instruments and twenty-six working records with Done when lines | You are delivering the method to a Client as a bounded engagement, or training the consultants who will |
 | [Consultant Workbook: reading index](./workbook/README.md) | The Consultant Workbook in 48 derived parts, one section or working record per file, verified to rebuild the single file byte for byte | You need one working sheet rather than the whole workbook |
 | [take-out-delivery-and-vending-machines.md](./take-out-delivery-and-vending-machines.md) | Operating companion for AI agents: three service patterns, a service ticket and receipt keyed to Informed Intent and a stop, reconcile and hand-back procedure | You are commissioning an agent run or maintaining a reusable agent service under the existing method |
-| [lean-ai.md](./lean-ai.md) | Operating module, a work in progress (WIP): the cost of one accepted outcome, counted once across every attempt and everyone's effort; oversight load per owner and the governed share; review as the serial fraction of Amdahl's Law, split into detection and acceptance; escapes and the cost per relied-upon outcome; the owner as a queue and the Owner's Ledger; constrained model choice as a scenario; a resource envelope in the authorization; an exit that is tested. Connects W15 to W17, F22 and F24 and adds no step, gate, tier or doctrine | You must show what an AI-enabled workflow costs per accepted outcome, or whether it survives a narrower or dearer choice of models |
-| [Lean AI: Plan, Book, Tiny Servants and Evidence](./lean-ai/README.md) | The Lean AI working folder, all of it a work in progress (WIP): the plan and its log; the book in progress, *Slow AI, Lean AI: The Owner's Acceptance and the Power to Stop*, with its first page, Chapters 1 to 10 and its back matter; the Lean Tiny Servants, sample workflows specified and then run and tested one at a time; the pilot protocol (not yet run); a pace protocol for others to run and the dated evidence behind the module, the audit and validation report of 15 November 2026 with its derived records and the scripts that rerun them | You want to follow Lean AI as it is developed, are planning a Lean AI pilot or are checking what the module's evidence does and does not establish |
+| [lean-ai.md](./lean-ai.md) | Operating module: the cost of one accepted outcome, counted once across every attempt and everyone's effort; oversight load per owner and the governed share; review as the serial fraction of Amdahl's Law, split into detection and acceptance; escapes and the cost per relied-upon outcome; the owner as a queue and the Owner's Ledger; constrained model choice as a scenario; a resource envelope in the authorization; an exit that is tested. Connects W15 to W17, F22 and F24 and adds no step, gate, tier or doctrine | You must show what an AI-enabled workflow costs per accepted outcome, or whether it survives a narrower or dearer choice of models |
+| [Lean AI: Plan, Book, Tiny Servants and Evidence](./lean-ai/README.md) | The Lean AI folder, closed to additions on 24 December 2026: the plan and its log; the finished book, *Slow AI, Lean AI: The Owner's Acceptance and the Power to Stop*, with its first page, Chapters 1 to 10 and its back matter; one Lean Tiny Servant, a sample workflow, specified and not run; the pilot protocol (not yet run); a pace protocol for others to run and the dated evidence behind the module, the audit and validation report of 15 November 2026 with its derived records and the scripts that rerun them | You want to read the book, are planning a Lean AI pilot or are checking what the module's evidence does and does not establish |
 | [coda.md](./coda.md) | Closing passage, reached by the coda sign at the end of the twelve steps: Rush's "Tom Sawyer" and Twain's *The Adventures of Tom Sawyer* read for the person the method needs, with Rush's integration of Anika Nilles as the model for bringing AI into a going concern; adds no step, gate, tier or doctrine and is not a derivation module | You have finished the method and want to be reminded who it needs you to be |
 
 Both sample prompts carry scope notes identifying where they deviate from the canonical method. The scope note governs. Where a prompt and this README conflict, this README controls.
@@ -598,7 +598,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.21.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.22.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -620,8 +620,8 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.21.0 (2026-12-23)**.
-Minor release: [Who Will Do the Cooking?](./who-will-do-the-cooking.md), the last derivation module. From 1 January 2027 the Kitchen is maintained, not extended.
+Current version: **v3.22.0 (2026-12-24)**.
+Minor release: the book [*Slow AI, Lean AI*](./lean-ai/book/README.md) is finished, and the Lean AI program is closed. From 1 January 2027 the Kitchen is maintained, not extended.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 
 ---

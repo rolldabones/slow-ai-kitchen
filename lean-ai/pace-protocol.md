@@ -1,6 +1,6 @@
 # The Pace Protocol
 
-**Slow AI Kitchen · [Lean AI](../lean-ai.md) · a test for someone else to run · 16 December 2026 (KST) · WIP (work in progress)**
+**Slow AI Kitchen · [Lean AI](../lean-ai.md) · a test for someone else to run · 16 December 2026 (KST) · published, not yet run**
 
 This is a design for a small experiment. Nobody has run it. The author will not run it and asks others to: he holds the thesis it bears on, and he would be a poor judge. It is written so that a person who thinks the thesis is wrong can use it.
 

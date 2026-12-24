@@ -1,17 +1,17 @@
 # Lean AI: Plan and Log
 
-**Slow AI Kitchen · [Lean AI](../lean-ai.md) · the plan for this folder and the log of what has shipped · 2026-12-21 (KST) · WIP (work in progress)**
+**Slow AI Kitchen · [Lean AI](../lean-ai.md) · the plan for this folder and the log of what has shipped · 2026-12-24 (KST) · closed**
 
-Lean AI is being developed in the open, one unit a week. This page says what is being built, in what order and under what rules, and it logs each unit as it ships. It is a plan, so it will change, and each change is dated in the log.
+Lean AI was developed in the open, in eight units, from 19 November to 24 December 2026. This page says what was built, in what order and under what rules, and it logs each unit as it shipped. The program is closed, and this page is its record.
 
-## What is being built
+## What was built
 
-| Piece | What it is | Where | State on 21 December 2026 |
+| Piece | What it is | Where | State on 24 December 2026 |
 |---|---|---|---|
-| The module | The operating practice: the cost of one accepted outcome, counted once | [../lean-ai.md](../lean-ai.md) | v0.5.2: a pointer to the Navemrya stories. v0.5.1 (unit 7): OpenAI's earlier use of the cost per accepted outcome credited. v0.5.0 (unit 5): the five propositions restated, escapes scaled to the whole, the basis of acceptance beside every count and the reset of 7 December 2026. v0.4.0 (unit 4): escapes and the cost per relied-upon outcome, the owner as a queue with a planning ceiling of 0.8, the Owner's Ledger, review split into detection and acceptance, the release rule, five practice rules and five propositions. v0.3.0 (unit 2): review as the serial fraction of Amdahl's Law; *Organizing Intelligence* distinguished. v0.2.0 (unit 1): the owner's hours, the order of the two pillars and a vendor's usage analytics |
-| The book | *Slow AI, Lean AI: The Owner's Acceptance and the Power to Stop* | [book/](book/README.md) | The first page and Chapters 1 to 4 (unit 5), Chapters 5 to 9 (unit 6), Chapter 10 and the back matter (unit 7). The whole text is out |
+| The module | The operating practice: the cost of one accepted outcome, counted once | [../lean-ai.md](../lean-ai.md) | v0.5.3 (unit 8): a defect in work released under an authorization is an escape too, and the result set against Proposition 5 counts outcomes. v0.5.2: a pointer to the Navemrya stories. v0.5.1 (unit 7): OpenAI's earlier use of the cost per accepted outcome credited. v0.5.0 (unit 5): the five propositions restated, escapes scaled to the whole, the basis of acceptance beside every count and the reset of 7 December 2026. v0.4.0 (unit 4): escapes and the cost per relied-upon outcome, the owner as a queue with a planning ceiling of 0.8, the Owner's Ledger, review split into detection and acceptance, the release rule, five practice rules and five propositions. v0.3.0 (unit 2): review as the serial fraction of Amdahl's Law; *Organizing Intelligence* distinguished. v0.2.0 (unit 1): the owner's hours, the order of the two pillars and a vendor's usage analytics |
+| The book | *Slow AI, Lean AI: The Owner's Acceptance and the Power to Stop* | [book/](book/README.md) | The first page and Chapters 1 to 4 (unit 5), Chapters 5 to 9 (unit 6), Chapter 10 and the back matter (unit 7). Read as a whole, revised and finished on 24 December 2026 (unit 8) |
 | The Lean Tiny Servants | Sample workflows for the workplace, each specified, then run and tested | [tiny-servants/](tiny-servants/README.md) | The first, the [qualifier check](tiny-servants/qualifier-check/README.md), Specified (unit 3). None run |
-| The pilot protocol and the evidence | The plan for a pilot and the dated record behind the module | [pilot-protocol.md](pilot-protocol.md), [audit-and-validation-report.md](audit-and-validation-report.md) | The protocol at v0.3.1 (units 4 and 5), with the record of an owner's hours and the escape audit; the report and evidence as issued on 15 November 2026. No pilot run |
+| The pilot protocol and the evidence | The plan for a pilot and the dated record behind the module | [pilot-protocol.md](pilot-protocol.md), [audit-and-validation-report.md](audit-and-validation-report.md) | The protocol at v0.3.2 (units 4, 5 and 8), with the record of an owner's hours and the escape audit; the report and evidence as issued on 15 November 2026. No pilot run |
 | The proposals | The proposals of 1 December 2026 and the author's rulings on them | [proposals/](proposals/) | Ruled, and merged in unit 4 as the dated record |
 | The pace protocol | A test of a neighboring claim, for someone else to run | [pace-protocol.md](pace-protocol.md) | Published (unit 5). Nobody has run it |
 | The Ledger exercise | One class session on the Owner's Ledger | [ledger-exercise.md](ledger-exercise.md) | In draft (unit 4). Not yet taught |
@@ -36,7 +36,7 @@ This is a hypothesis. The only figures behind it so far are the invented ones in
 5. **Every Servant is tested, and its test record is kept,** failures included. The records are the book's appendices.
 6. **The author keeps a log of his own oversight:** the minutes he spends reading, correcting and approving each unit, and whether he accepted it at the first read. It is published in this folder from unit 1 as self-administered evidence from one owner, and as nothing more.
 7. **A case drawn from Client work appears only with the Client's written consent,** anonymized and as derived figures. No Client data is kept in this repository.
-8. **Twelve sessions make a cycle,** and the twelfth is a review of the plan against the log. The last session, on 31 December 2026, takes in that review, and there is no second cycle.
+8. **Twelve sessions make a cycle,** and the twelfth is a review of the plan against the log. The last session, on 24 December 2026, took in that review, and there is no second cycle.
 
 Lean AI adds no doctrine, step, gate, tier, role or rule to the Kitchen. The [doctrine canon](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) governs.
 
@@ -51,22 +51,29 @@ Lean AI adds no doctrine, step, gate, tier, role or rule to the Kitchen. The [do
 | 5 | Wednesday 16 December 2026 | Module v0.5.0, the pace protocol, the book's first page and Chapters 1 to 4 | Shipped |
 | 6 | Friday 18 December 2026 | Chapters 5 to 9 | Shipped |
 | 7 | Monday 21 December 2026 | Chapter 10 and the back matter | Shipped |
+| 8 | Thursday 24 December 2026 | The book read as a whole, attacked once more, revised and finished. The five tests, the review of the plan and the close | Shipped |
 
-On 29 November 2026 the session moved to Sundays and unit 2 became a module revision. On 1 December 2026 the author ruled that module v0.4.0 ships as unit 4, so Chapter 1 moved to unit 5 and every later unit moved with it. On 5 December 2026 the session moved to Wednesdays and to one hour. On 8 December 2026 the author set the sessions of 23 and 30 December at three hours each and ruled that the book is an exploration with an end. On 16 December 2026 he brought unit 5 forward from 23 December to that afternoon, and the evening of 23 December has no session. On 18 December 2026 he brought unit 6 forward from 30 December to that day, and the evening of 30 December has no session. The same day he brought units 7 and 8 forward from 6 and 13 January 2027 to 23 and 31 December 2026, and on 21 December 2026 he brought unit 7 forward again, to that day.
+On 29 November 2026 the session moved to Sundays and unit 2 became a module revision. On 1 December 2026 the author ruled that module v0.4.0 ships as unit 4, so Chapter 1 moved to unit 5 and every later unit moved with it. On 5 December 2026 the session moved to Wednesdays and to one hour. On 8 December 2026 the author set the sessions of 23 and 30 December at three hours each and ruled that the book is an exploration with an end. On 16 December 2026 he brought unit 5 forward from 23 December to that afternoon, and the evening of 23 December has no session. On 18 December 2026 he brought unit 6 forward from 30 December to that day, and the evening of 30 December has no session. The same day he brought units 7 and 8 forward from 6 and 13 January 2027 to 23 and 31 December 2026, and on 21 December 2026 he brought unit 7 forward again, to that day. On 24 December 2026 he brought unit 8 forward from 31 December to that day.
 
 ## The backlog
 
-The author's reading is the drum: the units below are sized to what one person can read and accept. An idea raised in a session goes to the parked list, not into the unit.
+The backlog is empty. While there was one, the author's reading was the drum: each unit was sized to what one person can read and accept, and an idea raised in a session went to the parked list and not into the unit.
 
-| Unit | Session (KST) | Work |
-|---|---|---|
-| 8 | Thursday 31 December 2026 | The book is read through once as one text. The five tests on its first page are ticked or not. The plan is read against the log, and the program closes |
-
-The session of 31 December 2026 is the last. It takes in the review of rule 8. The book was attacked twice by a model from another maker, on 8 and 10 December 2026, before any chapter shipped. There is no second cycle. The first Servant's Run is not on the path to the book. It was offered for Wednesday 20 January 2027, and the author dropped it on 12 December 2026, so the Servant stays at its Specified stage.
+The session of 24 December 2026 was the last. It took in the review of rule 8. A model from another maker attacked the book on 8 and 10 December 2026, before any chapter shipped, on 22 December, in what had been added or changed since, and once more as a whole on 24 December. There is no second cycle. The first Servant's Run is not on the path to the book. It was offered for Wednesday 20 January 2027, and the author dropped it on 12 December 2026, so the Servant stays at its Specified stage.
 
 ## When this ends
 
-Lean AI turned out to be more of an exploration than a definitive answer (the author, 8 December 2026). It has an end. The definition of done is on the book's [first page](book/00-what-this-book-is.md), and proving the thesis is not part of it. After the last session an error of fact is corrected at the monthly sweep if one is found. Nothing is added: no chapter, source, proposition or Servant. The parked list is kept as a record of ideas, and none of it is promised. The program reopens only by a new ruling of the author, with a reason that comes from his work and not from the list.
+Lean AI turned out to be more of an exploration than a definitive answer (the author, 8 December 2026). It has an end. The definition of done is on the book's [first page](book/00-what-this-book-is.md), and proving the thesis is not part of it. It was met on 24 December 2026. From then on an error of fact is corrected at the monthly sweep if one is found. Nothing is added: no chapter, source, proposition or Servant. The parked list is kept as a record of ideas, and none of it is promised. The program reopens only by a new ruling of the author, with a reason that comes from his work and not from the list.
+
+### The five tests, 24 December 2026
+
+| # | The test on the first page | What it rests on |
+|---|---|---|
+| 1 | The author has read and accepted every chapter, one by one | The oversight log below: each chapter when it shipped, and the whole again on paper on 23 and 24 December 2026 |
+| 2 | Every figure recomputes, and every quotation matches its source | `tools/week.py` and `tools/flow.py`, run on the finished text; each chapter's Sources list says how each source was read |
+| 3 | Every claim is labeled with the kind of claim it is | The table at the end of each chapter |
+| 4 | The strongest evidence the author knows against the book is in the book | Chapters 1, 4, 8 and 9. The trial in Chapter 9 came in with the last attack |
+| 5 | A model from another maker has attacked the whole text once, and the author has ruled on what it found | The log rows of 22 and 24 December 2026, which say what was sent and what was not |
 
 ## Parked
 
@@ -127,6 +134,10 @@ Lean AI was worked out by trying things and letting some of them go. This table 
 | 21 December 2026 | Unit 7: Chapter 10 of the book, drafted on 8 December 2026 and revised on 10 December 2026, after the second attack by a model from another maker, and the back matter, the author's twelve Navemrya posts of July 2025, each compared with his archive character for character. Added after both outside audits, which did not see them: a paragraph on the half of the harness that stays outside the model, with Lance Martin (Anthropic, 8 December 2026) and *Freehand* (Zeng and others, version 2 of 9 December 2026) as its sources (ruled 10 December 2026); the Jones note on choosing the weights, from his subscriber post of 10 December 2026, read in full on 18 December 2026, described and not quoted (ruled 16 December 2026); the paragraph on the care that is owed, from the author's message of 8 December 2026, in place of the paragraph on the owner's hours as the care the firm takes; and, in chapters already out, two passages approved on 20 December 2026: Anthropic's test of its own product in Chapter 4 and the Netflix series *Cooked* in Chapter 5. The hashtags at the end of Part 1 are left out, by his ruling of 1 December 2026. Planned for the session of 6 January 2027, brought forward to 23 December 2026 by the author's instruction of 18 December 2026 and to 21 December 2026 by his instruction of that day. | slow-ai-kitchen v3.20.0 |
 | 21 December 2026 | The module, v0.5.1: section 4 credits OpenAI's posts of 14 and 17 July 2026, which used the cost per accepted outcome before this module first did on 15 November 2026, and says what the module adds. Sources gains [OA1] and [OA2]. On the author's ruling of 18 December 2026. | slow-ai-kitchen v3.20.0 |
 | 23 December 2026 | The module, v0.5.2: Sources gains [NV1], and the folder's file table a row, each a pointer to the Navemrya stories in the book's back matter. On the author's request of 21 December 2026. No meaning changes, and no chapter of the book is touched. | slow-ai-kitchen v3.21.0 |
+| 22 December 2026 | The third attack by a model from another maker, OpenAI's GPT-6.2, in two batches: the fourteen passages added after the attack of 10 December, then everything else new or changed since that text, about 1,560 words and the changed table rows, sent as sentences out of their paragraphs. Not sent: the whole text, the Sources lists and the back matter. It made 97 findings (50 and 47). 20 were accepted, as 15 changes, 76 were refused and 1 repeated a point already met | slow-ai-kitchen v3.22.0 |
+| 24 December 2026 | The last attack, by the same maker's model, on the whole text as it stood after the author's read on paper: the first page, Chapters 1 to 10 with their Sources lists and the opening note of the back matter, in twelve parts in one conversation. Not sent: the twelve Navemrya posts, the image in Chapter 2, the book's README, the module and this plan. It made 357 findings. 73 were accepted and 284 dismissed. It found the trial in breast screening that is now in Chapter 9, units misstated in two studies and a definition of an escape that left out released work. By the end it could no longer see its first 166 findings, so its ranking of the worst ten is provisional. No other attack is run | slow-ai-kitchen v3.22.0 |
+| 24 December 2026 | Unit 8, the last: the book read as a whole and finished. The author read it on paper on 23 and 24 December, marked it by hand and ruled on every change. He widened the rule for this read: his marks went beyond errors of fact. Twenty additions drawn from his own posts and practice, ruled on 24 December, reopened for this unit the rule that nothing is added. A plain-language edit followed, and the invented founder became a panda. Then came the last attack, his rulings on it and one more read of the finished text. The five propositions are unchanged. The result set against Proposition 5 now counts the outcomes with an escape, because one outcome can hold several; until this version it read "accepted outcomes less the escapes that an audit scaled to the whole finds". Planned for 31 December 2026 and brought forward to this day | slow-ai-kitchen v3.22.0 |
+| 24 December 2026 | The module, v0.5.3, and the pilot protocol, v0.3.2: a material defect in an outcome released under an authorization is an escape too, counted apart. The module's result against Proposition 5 as above. Both on the author's rulings of this day | slow-ai-kitchen v3.22.0 |
 
 ## The author's oversight log
 
@@ -149,6 +160,9 @@ Rule 6: the author's own minutes on each unit, reading, correcting and approving
 | 21 December 2026 | Unit 7, Chapter 10, read by email on 18 December 2026 | 15, reading and approving together | 0, one wording change asked for | in the 15 | Yes, with one wording change |
 | 21 December 2026 | Unit 7, the two passages added on 20 December 2026, Chapters 4 and 5, approved in chat | not recorded | not recorded | not recorded | Approved; whether at first read not recorded |
 | 21 December 2026 | Unit 7, the OpenAI credit in the module, approved on 18 December 2026 | not recorded | not recorded | not recorded | Approved; whether at first read not recorded |
+| 23 December 2026 | Unit 8, the last read on paper, part 1: the first page and Chapters 1 to 5 | 300, reading, correcting and approving together | in the 300 | in the 300 | No, with changes |
+| 24 December 2026 | Unit 8, the last read on paper, part 2: Chapters 6 to 10 and the back matter, with the plain-language edit and the twenty additions; the minutes are from his calendar | 120, reading, correcting and approving together | in the 120 | in the 120 | No, with changes |
+| 24 December 2026 | Unit 8, the last attack and the rulings on it | 45, reading, correcting and approving together | in the 45 | in the 45 | No, with changes |
 
 **Found after acceptance, unit 4.** Six faults in what was accepted on 6 December 2026: the wording of each of the five propositions and the escape formula. Two were found the next day and four the day after. None shows in the minutes above. Chapter 2 of the book tells it.
 

@@ -1,10 +1,10 @@
 # Lean Tiny Servants
 
-**Slow AI Kitchen · [Lean AI](../../lean-ai.md) · sample workflows for the workplace · 2026-12-04 (KST) · WIP (work in progress): one specified, none run**
+**Slow AI Kitchen · [Lean AI](../../lean-ai.md) · sample workflows for the workplace · 2026-12-24 (KST) · one specified, none run**
 
 **Tiny Servants** are narrow AI services with one purpose, clear boundaries and a named owner, which do one useful task well and then stop ([profile README](https://github.com/rolldabones/rolldabones#definitions)). A Lean Tiny Servant is a Tiny Servant published with its ledger: what one accepted outcome costs, what it asks of its owner and how it stops. A Servant of this kind is a tool with a named owner. It is not a person and should not be taken for one.
 
-This folder holds the Servants as they are built, one at a time, under the [plan](../PLAN.md). Each is a small workflow for a real kind of work, written so that a reader can read every instruction, run it and check the result. The first, the [qualifier check](qualifier-check/README.md), is specified; none has been run.
+This folder was set up to hold the Servants as they were built, one at a time, under the [plan](../PLAN.md), which closed on 24 December 2026. Each is a small workflow for a real kind of work, written so that a reader can read every instruction, run it and check the result. The first, the [qualifier check](qualifier-check/README.md), is specified; none has been run.
 
 *GRC Solutions Korea is not affiliated with Anthropic, and Anthropic has not reviewed or endorsed these samples. Claude is Anthropic's product name, used here to refer to the product.*
 

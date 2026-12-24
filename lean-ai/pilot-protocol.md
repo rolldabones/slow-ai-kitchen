@@ -1,6 +1,6 @@
 # Lean AI: Prospective Pilot Protocol
 
-**Slow AI Kitchen · companion to [Lean AI](../lean-ai.md) · v0.3.1 · 2026-12-16 (KST) · WIP, not yet run**
+**Slow AI Kitchen · companion to [Lean AI](../lean-ai.md) · v0.3.2 · 2026-12-24 (KST) · not yet run**
 
 This is a ready-to-complete extension of Kitchen W15 to W17, not a record of a pilot already run. No Client facts, thresholds, observations or approval have been filled in by inference. A field marked Unknown is a field the Client's named owner must complete.
 
@@ -9,6 +9,8 @@ This is a ready-to-complete extension of Kitchen W15 to W17, not a record of a p
 **Amendment, 6 December 2026 (KST), v0.3.0.** On the author's ruling of 1 December 2026, the escape audit is added: one charter row, three case fields, section 3b, the planning ceiling in section 3a, step 11, adversarial case 12 and the audit among the evidence of section 6. It gives the module's [cost per relied-upon outcome](../lean-ai.md#escapes-and-the-relied-upon-outcome). Nothing else changes.
 
 **Amendment, 16 December 2026 (KST), v0.3.1.** A correction. The escapes found in a sample are scaled to the cohort before they are priced. Until this version the cost fell as the audit got smaller. Nothing else changes.
+
+**Amendment, 24 December 2026 (KST), v0.3.2.** On the author's ruling of the same day, section 3b says that a material defect in an outcome released under an authorization is an escape too, counted apart. Nothing else changes.
 
 ## 1. Charter before data collection
 
@@ -86,7 +88,7 @@ The minutes here are the minutes already in the case records, read against the o
 
 ## 3b. Escape audit
 
-One record per cohort. An escape is a material defect in an accepted outcome, found after the outcome was relied upon. The sample, the interval and the auditor are fixed in the charter before the cohort starts, and the auditor is not the person who accepted the outcome.
+One record per cohort. An escape is a material defect in an accepted outcome, found after the outcome was relied upon. A material defect in an outcome released under an authorization is an escape too. It is counted and scaled apart, against the outcomes released. The sample, the interval and the auditor are fixed in the charter before the cohort starts, and the auditor is not the person who accepted the outcome.
 
 | Field | Entry required | Source |
 |---|---|---|

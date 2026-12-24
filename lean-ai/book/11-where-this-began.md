@@ -1,10 +1,10 @@
 # Where This Began: Navemrya, July 2025
 
-**Slow AI, Lean AI · back matter · 21 December 2026 (KST) · WIP (work in progress)**
+**Slow AI, Lean AI · back matter · 24 December 2026 (KST)**
 
 Navemrya is an auditor. In the third of these stories he finds a file that says he was activated and not born, and he archives it under Myths. The stories leave it open. I prefer to think of him as an augmented Human. I wrote about him in twelve LinkedIn posts between 12 and 23 July 2025, on vacation, more than a year before this book had a name. He walks from one governed city to the next with a bamboo staff that carries a gauge, a stylus and a coil. The staff measures, and it does not command.
 
-His name was meant to be an anagram of Everyman, the hero of the English play that closes Chapter 10. It is one letter off, and Part 1 says otherwise. The posts are fiction. They are printed here as they were posted, each with its date and a link, because several of the questions in this book were asked there first. Nothing has been corrected.
+His name was meant to be an anagram of Everyman, the hero of the English play that closes Chapter 10. It is one letter off, and Part 1 below says otherwise. The posts are fiction. They are printed here as they were posted, each with its date and a link, because several of the questions in this book were asked there first. Nothing has been corrected.
 
 ## The introduction
 

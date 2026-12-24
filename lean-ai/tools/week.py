@@ -1,4 +1,4 @@
-"""Recompute the figures of the founder's week, the one worked example the book carries through its chapters.
+"""Recompute the figures of the panda's week, the one worked example the book carries through its chapters.
 
 Standard library only. No sources, no network, no model call. The week is the founder's row of Table 5 of
 The Boundary and the Limit (36 proposals, 12 minutes to read each, one in four needing 20 minutes of
@@ -23,7 +23,7 @@ def pct(x, places='0.1'):
 
 RATE = D('1.40')        # price of a minute, as in the module's illustration
 DRAFT = D('2.00')       # model and tool charge per attempt, as in the module's illustration
-O, S = D(10), D(1)      # the founder's qualified hours; the standing hour
+O, S = D(10), D(1)      # the panda's qualified hours; the standing hour
 A, T = D(12), D(20)     # minutes to read a proposal; minutes to correct one that needs it
 
 
@@ -139,8 +139,8 @@ f['firm'] = {
 }
 
 # The model update of Chapter 7, on the week as Chapter 4 left it: 28 proposals, the share needing correction doubled.
-f['update'] = {'founder, hours in the update week after Chapter 4': str(q(hours(28, A, '0.25', T, S), '0.1')),
-               'founder, hours in the update week as the paper has it': str(q(hours(36, A, '0.5', T, S), '0.1'))}
+f['update'] = {'panda, hours in the update week after Chapter 4': str(q(hours(28, A, '0.25', T, S), '0.1')),
+               'panda, hours in the update week as the paper has it': str(q(hours(36, A, '0.5', T, S), '0.1'))}
 
 # Which figures each chapter displays. The key is the start of the chapter's file name.
 SHOWN = {

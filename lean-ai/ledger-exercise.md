@@ -1,6 +1,6 @@
 # The Owner's Ledger: A One-Session Exercise
 
-**Slow AI Kitchen · [Lean AI](../lean-ai.md) · a class exercise · 2026-12-16 (KST) · WIP (work in progress): a draft for the author's syllabus, not yet taught**
+**Slow AI Kitchen · [Lean AI](../lean-ai.md) · a class exercise · 2026-12-16 (KST) · a draft for the author's syllabus, not yet taught**
 
 This is one class session built on [The Owner's Ledger](../lean-ai.md#the-owners-ledger). Each Student keeps a ledger of their own use of AI for one week, and the class tests one of the module's [five propositions](../lean-ai.md#five-propositions-and-what-would-count-against-each) on what they recorded. It was ruled in by the author on 1 December 2026 for the graduate class he teaches in 2027. It adds no doctrine, step, gate, tier, role or rule, and it claims no saving. The figures below are invented.
 
