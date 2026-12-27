@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.23.0 | 2026-12-24 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.24.0 | 2026-12-27 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
 A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, seven derivation modules and Lean AI. It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
@@ -294,6 +294,8 @@ Inappropriate uses: replacing the first pass, substituting for expert review, ma
 Before relying on any consequential AI-assisted output, confirm the accountable human named in the task brief at Step 1. The chef de partie is the station chef who owns a specific section of the kitchen and is answerable for everything that leaves it. Confirm the equivalent here: the decision owner named at Step 1, and name the reviewer, approver and escalation path for this output. If no one owns the outcome, the process stops.
 
 This step prevents the standard institutional dodge: "the system said so."
+
+Final Liability allocates accountability within the organization. Legal liability follows the law. The law is the floor, and accountability asks for more. That "more" is how we improve, along with the technology. Meeting a doctrine does not show that the law has been met.
 
 *Output: Accountability record.*
 
@@ -623,7 +625,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.23.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.24.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -645,7 +647,7 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.23.0 (2026-12-24)**.
+Current version: **v3.24.0 (2026-12-27)**.
 Minor release: Cooking at Home, Take-Out, Delivery & Vending Machines v1.3.0 and Consultant Workbook v1.5.0, with corrections. From 1 January 2027 the Kitchen is maintained, not extended.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 

@@ -2,6 +2,16 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.24.0 (2026-12-27)
+
+Minor release: the Kitchen follows DOCTRINE.md v1.3.0, on Michael Paik's rulings of 27 December 2026 (KST). No step, gate, tier or role is added or varied. A further December release, on his instruction of the same day.
+
+- **`README.md`**, Step 6: what Final Liability allocates and what the law decides, in the words of the note in DOCTRINE.md section 8. Title block, How to Cite and Current version.
+- **`lean-ai.md`** to v0.6.0, as an exception to its closing: How much care is due, the third quantity beside the two the load compares; what an accepted risk does not cover; practice rule 4 allows a named kind of irreversible act inside a bounded class. The book *Slow AI, Lean AI* is unchanged.
+- **`newtons-kitchen.md`** to v1.1.3: Law III says what the owner confirms where the authorization covers a class of acts.
+- **`take-out-delivery-and-vending-machines.md`** to v1.3.1: the ticket's Boundaries gain a line for the care due, and completion criteria are no longer called the Exit. Take-Out still asks for human release of newly generated work. It is stricter than the canon requires, on purpose.
+- `CITATION.cff`; the Kitchen version in the Primer's How to Cite (monolith and `primer/00`) and in `primer-workbook/README.md`. The Primer stays the dated edition v2.2.2.
+
 ## v3.23.0 (2026-12-24)
 
 Minor release: three ruled additions and the corrections that go with them, on Michael Paik's rulings of 6, 8, 18, 19 and 22 December 2026 (KST). The method is unchanged: no step, gate, tier, role, rule or doctrine is added or varied. A further December release, as an exception to one release per repository per month, on his instruction of 24 December 2026 to run the January sweep early.

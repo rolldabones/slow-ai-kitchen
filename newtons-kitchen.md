@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.1.2 | 2026-11-23 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.1.3 | 2026-12-27 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -19,6 +19,8 @@ Founder, GRC Solutions Korea
 > **Amendment, 17 October 2026 (KST), v1.1.0.** Law I now names the authorizer's five conditions beside the four elements, and Law III states when the task-level owner is named; the doctrine block takes the uniform form shared by the three derivation modules. No law, corollary or property is added or removed.
 
 > **Amendment, 23 November 2026 (KST), v1.1.2.** The doctrine lines of Law I and Law II and Law II of the General Scholium no longer narrow the doctrines to consequential action; each states its doctrine for every AI system, as DOCTRINE.md does. No law, corollary or property is added or removed.
+
+> **Amendment, 27 December 2026 (KST), v1.1.3.** Law III says what the owner confirms where the authorization covers a class of acts, as DOCTRINE.md v1.3.0 does. No law, corollary or property is added or removed.
 
 > **License.** The text of this module is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). Suggested attribution: "Newton's Kitchen by Son-U Michael Paik, GRC Solutions Korea, licensed under CC BY-NC-SA 4.0."
 
@@ -125,7 +127,7 @@ An AI system can exercise delegated agency. It cannot absorb institutional respo
 
 The name is necessary and not sufficient. The owner holds three attributes, all of them: decision rights over the delegation; oversight of the system's material behavior, with access to the evidence needed to exercise judgment; and the power to constrain or terminate the system. A person who is named but holds none of these is a nominee, and nominating one is worse than naming nobody, because it manufactures the appearance of accountability.
 
-Final Liability does not require a human to confirm every machine action. That would remove most of the value of delegation. It requires something more precise. Every material outcome is confirmed by the named owner against criteria defined in advance, with three lawful outcomes (confirm, refuse or amend and confirm), each with a record and no fourth. And accountability, once attached, holds for as long as the organization or anyone else relies on the output, which is usually far longer than the project that produced it.
+Final Liability does not require a human to confirm every machine action. That would remove most of the value of delegation. It requires something more precise. Every material outcome is confirmed by the named owner against criteria defined in advance, with three lawful outcomes (confirm, refuse or amend and confirm), each with a record and no fourth. Where the authorization covers a bounded class of acts, what the owner confirms is the class, before the first act. And accountability, once attached, holds for as long as the organization or anyone else relies on the output, which is usually far longer than the project that produced it.
 
 The motion ends. The reliance does not, and the accountability runs with the reliance.
 

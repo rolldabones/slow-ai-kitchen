@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.3.0 | 2026-12-24 (KST) | Final | CC BY-NC-SA 4.0 |
+| v1.3.1 | 2026-12-27 (KST) | Final | CC BY-NC-SA 4.0 |
 
 ## Contents
 
@@ -163,6 +163,7 @@ Permitted actions, sources, accounts, targets and data uses:
 Approved menu item / requester access / source currency requirements:
 Delivery recipient/system, channel, approved item/version and effects on arrival:
 Prohibited actions and destinations:
+Care due (what is checked, by whom or by what, how deeply, how often) and the reasons:
 Human release checkpoints / evidence / approved action-set version:
 Conditions invalidating approval:
 Total time, cost, actions, retries and concurrency limits:
@@ -221,7 +222,7 @@ Implementation detail is already available in the Primer's [access controls](./p
 
 ## Stop, reconcile and hand back
 
-**Goal-directed runs.** An agent may be instructed to keep working until a stated outcome is true. That is a loop held to the ticket's completion criteria, the Exit of Informed Intent, inside its Boundaries: the limits on time, cost, actions and retries bound the loop, and the run must stay bounded, observable, interruptible and attributable throughout. A failed check may be retried within those limits. A refusal is a stop condition, not an obstacle: a denied permission, a blocked command, a guardrail or a person who says no ends that line of work, is reported and is neither retried nor routed around. An exhausted budget is not success; the receipt reconciles the run as it actually ended.
+**Goal-directed runs.** An agent may be instructed to keep working until a stated outcome is true. That is a loop held to the ticket's completion criteria, inside its Boundaries: the limits on time, cost, actions and retries bound the loop, and the run must stay bounded, observable, interruptible and attributable throughout. A failed check may be retried within those limits. A refusal is a stop condition, not an obstacle: a denied permission, a blocked command, a guardrail or a person who says no ends that line of work, is reported and is neither retried nor routed around. An exhausted budget is not success; the receipt reconciles the run as it actually ended.
 
 Specify whether an exception blocks one case or the entire run. A conflicting source may hold one independent case; loss of required logging may stop every action. Continuing unaffected work is permissible only where the ticket allows it and the dependency is understood.
 
