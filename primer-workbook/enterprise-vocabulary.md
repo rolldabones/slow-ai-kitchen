@@ -1,6 +1,6 @@
 # Enterprise Vocabulary, by Domain
 
-*Primer Workbook, slow-ai-kitchen v3.0.0. Moved from the Enterprise AI Architecture Primer v1.0.0, Appendix H (the enterprise vocabulary run; the core terms stay in the Primer), on 18 October 2026, so that the Primer is a reference and this folder the practice set; text unchanged except the corrections itemized in the slow-ai-kitchen CHANGELOG at v3.0.0 and v3.4.0; section references are to the [Primer](https://github.com/rolldabones/slow-ai-kitchen/blob/main/enterprise-ai-architecture-primer.md).*
+*Primer Workbook, slow-ai-kitchen v3.0.0. Moved from the Enterprise AI Architecture Primer v1.0.0, Appendix H (the enterprise vocabulary run; the core terms stay in the Primer), on 18 October 2026, so that the Primer is a reference and this folder the practice set; text unchanged except the corrections itemized in the slow-ai-kitchen CHANGELOG; section references are to the [Primer](https://github.com/rolldabones/slow-ai-kitchen/blob/main/enterprise-ai-architecture-primer.md).*
 
 Grouped by domain. Where a term is commonly confused with another, the distinction is stated in the same line.
 
@@ -154,7 +154,7 @@ Grouped by domain. Where a term is commonly confused with another, the distincti
 
 **Population, sample and completeness.** The population is every event subject to a control in the period. Completeness is the demonstration that the population is whole, by reconciliation to an independent count. Sampling tests operating effectiveness once the population is established. Most first audits fail on completeness rather than on quality.
 
-**Preventive, detective and corrective control.** Preventive stops the event. Detective reveals that it happened. Corrective restores the position afterward. A detective control presented as protection for an irreversible action is the most common control-design error in artificial intelligence designs. Related to compensating control in the core terms above, which names the same trap.
+**Preventive, detective and corrective control.** Preventive stops the event. Detective reveals that it happened. Corrective restores the position afterward. A detective control presented as protection for an irreversible action is the most common control-design error in artificial intelligence designs. Related to compensating control in the core terms of the Primer's Appendix H, which names the same trap.
 
 **Risk appetite versus risk tolerance.** Appetite is how much risk the organization seeks to take in pursuit of objectives, set at board level. Tolerance is the acceptable variation around a specific objective, set operationally. Appetite is a sentence; tolerance is a number.
 

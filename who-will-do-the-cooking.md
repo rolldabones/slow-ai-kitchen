@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.0 | 2026-12-23 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.1 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -106,7 +106,7 @@ I call this The Community Kitchen. Inside a firm it is senior attention: the peo
 
 Who will do the cooking? That is **Final Liability**, asked in an apron. The answer the method has always given is: a Human who can be named, who tasted on the way and who answers for the meal.
 
-A sourdough starter has to be fed or it dies. From 1 January 2027 nothing new is baked here. The starter is kept alive: a monthly sweep, corrections of fact and of links, and the translations kept in step.
+A sourdough starter has to be fed or it dies. From 1 January 2027 nothing new is baked here. The starter is kept alive: a weekly check and a monthly gate, corrections of fact and of links, and the translations kept in step.
 
 ---
 

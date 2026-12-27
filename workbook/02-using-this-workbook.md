@@ -16,7 +16,7 @@ Begin with the delivery guide. Complete the working sheets with the people who p
 | **Part** | **Use** |
 | --- | --- |
 | Delivery guide | Read the operating brief, 30-day cadence and calendar, method map and workshop agenda before kickoff. |
-| Delivery instruments | Run interviews, score candidates, grade defects, build synthetic cases and report to the sponsor with the guide, scales, kit and report before W01. |
+| Delivery instruments | Run interviews, score candidates, grade defects, build synthetic cases and report to the sponsor, using the guide, scales, kit and report that precede W01. |
 | Working sheets W01 to W08 | Agree scope, select a workflow, establish authority, classify risk, approve tools and define done. |
 | Working sheets W09 to W16 | Retain human first-pass work, authorize bounded use, test and verify, then record comparable performance. |
 | Working sheets W17 to W24 | Evaluate results, run reviews, handle incidents and changes, verify competence, decide and hand over. |

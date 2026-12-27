@@ -32,9 +32,14 @@ OVERRIDES APPLIED
  [ ] 2  output affects legal rights, entitlements, employment,
         credit, health or liberty: floor T3 plus human decision
         authority
- [ ] 3  autonomy >= 3 AND reversibility <= 1: floor T4
+ [ ] 3  autonomy >= 3 AND reversibility >= 3: floor T4
  [ ] 4  novelty = 4: one tier above computed for the first
         operating period, then re-score
+
+OBJECTIVE TRIGGERS (Primer 4.2), whatever the score
+ [ ] write access to a system of record, third-party content
+     ingested, a public interface or special-category data:
+     floor T3
 
 FINAL TIER              T3
 Rationale               Data sensitivity carries the entire
@@ -56,6 +61,8 @@ Next scheduled review   2026-09-30 (illustrative)
 Regulatory band field   [separate field, left blank unless a
                         determination has been made by counsel]
 ```
+
+*Correction: Primer 4.2 and its Cases B and C state override 3 as reversibility at or below 1. On the scale of 4.2, 0 is fully reversible and 4 is irreversible, so this form reads 3 or above. Read this way, override 3 fires in Case C. Its tier is T4 either way.*
 
 **Never merge the internal tier field with the regulatory classification field.** They classify by different inputs, internal tiering by what the system can do and regulatory schemes typically by what it is for, and a tier quietly relabeled as a legal classification is a misrepresentation waiting to be found.
 

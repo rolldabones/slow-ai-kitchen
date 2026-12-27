@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.1.3 | 2026-12-27 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.1.4 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -21,6 +21,8 @@ Founder, GRC Solutions Korea
 > **Amendment, 23 November 2026 (KST), v1.1.2.** The doctrine lines of Law I and Law II and Law II of the General Scholium no longer narrow the doctrines to consequential action; each states its doctrine for every AI system, as DOCTRINE.md does. No law, corollary or property is added or removed.
 
 > **Amendment, 27 December 2026 (KST), v1.1.3.** Law III says what the owner confirms where the authorization covers a class of acts, as DOCTRINE.md v1.3.0 does. No law, corollary or property is added or removed.
+>
+> **Amendment, 28 December 2026 (KST), v1.1.4.** The table of what a specification states gains the care due and an exit held outside the model's control. No law, corollary or property is added or removed.
 
 > **License.** The text of this module is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). Suggested attribution: "Newton's Kitchen by Son-U Michael Paik, GRC Solutions Korea, licensed under CC BY-NC-SA 4.0."
 
@@ -92,8 +94,8 @@ At the altitude of a working deployment, the four elements unfold into the speci
 |---|---|
 | Purpose | The objective and the criteria by which performance will be judged |
 | Authority | On whose authority the agent moves and who is named to own its outcomes |
-| Boundaries | The permitted actions and the prohibited actions; the systems and data in reach; the evidence required before a material decision |
-| Exit | The conditions that require human intervention and the conditions that require termination |
+| Boundaries | The permitted actions and the prohibited actions; the systems and data in reach; the evidence required before a material decision; the care due: what is checked, by whom or by what, how deeply and how often, with the reasons |
+| Exit | The conditions that require human intervention and the conditions that require termination, held outside the model's control |
 
 An authorization without an exit is not an authorization. It is a hope. A general permission to use AI authorizes nothing in particular and therefore authorizes nothing.
 
@@ -214,7 +216,7 @@ This module is one component of a larger body of AI governance, risk management 
 - [README.md](./README.md): the twelve-step method this module compresses. On any question of method, the README controls.
 - [karpathys-kitchen.md](./karpathys-kitchen.md): the technical derivation, from what the technology is. This module is the conceptual derivation, from what the technology is permitted to do.
 - [enterprise-ai-architecture-primer.md](./enterprise-ai-architecture-primer.md): the architecture reference for the systems whose authority and reach the Second Law governs.
-- [grc](https://github.com/rolldabones/grc): the GRCnext™ primitives, Services, Tolerances, Pipes, Switches and Exits, which are the instruments that make an agent bounded, observable, interruptible and attributable in practice.
+- [GRCnext-Copilot](https://github.com/rolldabones/GRCnext-Copilot): the GRCnext™ primitives, Services, Tolerances, Pipes, Switches and Exits, which are the instruments that make an agent bounded, observable, interruptible and attributable in practice.
 - [final-liability-rests-with-the-human-book-wip](https://github.com/rolldabones/final-liability-rests-with-the-human-book-wip): the argument developing the Third Law at length.
 
 ---

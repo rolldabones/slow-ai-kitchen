@@ -23,7 +23,7 @@ Lines 1 to 10 are the ten-line Tiny Servant spec of [The AI Generalist](https://
 | 7 | Evidence | For each run: the inputs, the output, the instruction version, the model and its configuration, the date and the owner's acceptance or correction |
 | 8 | Review | The owner reads every output before the sentence is used. The Servant detects; the owner accepts. The two are kept apart and timed apart |
 | 9 | Tier | Low at this stage: synthetic cases, output to the owner only, no action taken. When it is used on a post that cites figures, its misses carry that post's consequence, which is why acceptance stays with the owner |
-| 10 | Done-when | On the cases below: every dropped or changed qualifier in the eight positive cases is listed, and nothing is flagged in the four negative cases. The critical cases are the owner's to name at Run, under [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md) |
+| 10 | Done-when | On the cases in [cases.md](cases.md): every dropped or changed qualifier in the eight positive cases is listed, and nothing is flagged in the four negative cases. The critical cases are the owner's to name at Run, under [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md) |
 | 11 | Unit | One sentence whose qualifier list the owner accepts as complete and correct. A list the owner rejects is refused. A stop message is unresolved and is counted apart, never as accepted |
 | 12 | Means | Hypothesis, tested at Run: ordinary software compares the qualifier markers of source and draft against a fixed list (approximations, floors and ceilings, populations, comparison bases, periods, scope words, modal verbs and source status); a model is used only to judge whether a qualifier survives in other words. The smallest configuration that clears the cases is found at Run |
 | 13 | Envelope | One sentence and one passage an item; at most one model call an item; a passage of at most 400 words. Time, spend and the number of items waiting for review are set at Run |
@@ -34,7 +34,7 @@ No service ticket: the Servant uses no tools and takes no action.
 
 ## How done is judged
 
-The Servant is a detector. Its definition of done is stated in a detector's terms: the share of dropped qualifiers it catches on the cases, and the false alarms it raises on the cases where nothing was dropped. One good run proves little; at Run the result is stated over repeated trials. The model behind this framing, and the four questions on when an agent is worth it, are from *The Little Book of Agent Engineering* (Gappy + Agents), Section 1.5. "Compounding errors" is Anthropic's phrase, in [Building effective agents](https://www.anthropic.com/research/building-effective-agents) (19 December 2024).
+The Servant is a detector. Its definition of done is stated in a detector's terms: the share of dropped qualifiers it catches on the cases, and the false alarms it raises on the cases where nothing was dropped. One good run proves little; at Run the result is stated over repeated trials. The model behind this framing is from *The Little Book of Agent Engineering* (Gappy + Agents), Section 1.5. "Compounding errors" is Anthropic's phrase, in [Building effective agents](https://www.anthropic.com/research/building-effective-agents) (19 December 2024).
 
 A detector needs a definition of good before it can be built. Rebecca Hinds, of the Work AI Institute at Glean, puts the point as knowing "what good looks like". This Servant writes down one narrow piece of it: a sentence keeps its source's qualifiers.
 
@@ -42,7 +42,7 @@ A detector needs a definition of good before it can be built. Rebecca Hinds, of 
 
 The owner checks every case by hand before any model does, with the expected answers hidden. His result is the baseline: what he caught, his false alarms and his minutes. It is one owner's self-administered record and nothing more (n = 1).
 
-Result, 4 December 2026: 6 of 10 dropped or changed qualifiers caught, no false alarms, in 4 minutes. Three of the four misses sat beside a qualifier the owner did catch in the same sentence. The record is in [cases.md](cases.md).
+Result, 4 December 2026: 6 of 10 dropped or changed qualifiers caught, no false alarms, in about 5 minutes. Three of the four misses sat beside a qualifier the owner did catch in the same sentence. The record is in [cases.md](cases.md).
 
 ## Reading note: a worked example from the record
 
@@ -52,7 +52,7 @@ In a recorded talk (Conversations in Action, Imagination in Action, at about 9:4
 
 | Said in the talk | The report, as published | Qualifier lost |
 |---|---|---|
-| About 70 percent of knowledge workers ship unchecked AI content | 69 percent of AI users admit to "botshitting", a composite of behaviors | Approximation, population and the composite definition |
+| About 70 percent of knowledge workers ship unchecked AI content | 69 percent of AI users admit to "botshitting", a composite of behaviors | The figure (about 70 for 69), the population and the composite definition |
 | 61 percent find AI more helpful than their human colleagues | 61 percent say AI helps more with day-to-day work than their own manager | Comparison base |
 | About 33 percent more coordination delegated | High-achiever managers offload 32 percent more coordination work to AI | The figure (33 for 32) and the population |
 | Six and a half hours a week of botsitting | 6.4 hours a week, 37 percent of AI time | The figure, rounded up |

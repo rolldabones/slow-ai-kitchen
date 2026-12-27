@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.0 | 2026-11-01 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.1 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -104,7 +104,7 @@ Each sentence points at the right doctrine, and none goes as far as the doctrine
 
 **During.** "Go slowly enough to follow the line" is the sentence most likely to be misread, and DOCTRINE.md section 1 anticipates the misreading: **Slow AI** is not a speed limit. Slow AI: AI that cannot be governed, explained and audited is not deployed; the three tests are conjunctive, and the doctrine is a precondition, not a speed limit. The reading that survives is this. A line that nobody followed cannot be explained, because no one can say why it went where it went; and a drawing whose making left no record cannot be audited. Following the line is how a single piece of work is made to pass the tests of explanation and audit. The pace is a means. The three tests are the doctrine. In the method, the gates from Step 3 to Step 8 are where the tests are made to hold for one piece of work.
 
-**After.** "A Human signs the drawing, never the machine" is Step 9, Open the Pass, Gate 7: the human release decision, made with no model in the room. But **Final Liability** does not begin at the signature. Final Liability rests with the Human: every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene. DOCTRINE.md has three moments of its own, and they are not the post's: the owner is named at specification, attaches at confirmation, holds through reliance. The owner was named at Step 1 and named again at Step 6, Name the Chef de Partie, Gate 5, before the machine's output was relied on. The release decision at the Pass, made against the Definition of Done, is the confirmation at which accountability attaches. It holds for as long as anyone relies on the drawing, which is usually long after the artist has put down the pen.
+**After.** "A Human signs the drawing, never the machine" is Step 9, Open the Pass, Gate 7: the human release decision, made with no model in the room. But **Final Liability** does not begin at the signature. Final Liability rests with the Human: every material outcome attaches to a named human owner with decision rights, oversight and the power to intervene. DOCTRINE.md has three moments of its own, and they are not the post's: the owner is named at specification, attaches at confirmation, holds through reliance. The owner was named at Step 1 and confirmed at Step 6, Name the Chef de Partie, Gate 5, before the machine's output was relied on. The release decision at the Pass, made against the Definition of Done, is the confirmation at which accountability attaches. It holds for as long as anyone relies on the drawing, which is usually long after the artist has put down the pen.
 
 So the post's three moments say when each doctrine is most visible. The canon says where each lives. Informed Intent is seen before the work and governs its whole frame. Slow AI is seen during the work and is a condition on whether the work may be deployed at all. Final Liability is seen at the end and was settled at the beginning.
 

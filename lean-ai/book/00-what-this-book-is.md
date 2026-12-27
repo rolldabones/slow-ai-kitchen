@@ -59,7 +59,7 @@ The book asks owners to write down what done means before the work, so here is i
 
 The attack was made in rounds. The model read the whole draft on 8 and 10 December 2026, and on 22 December, in two batches, what had been added or changed since. The lists of sources and the back matter were not sent in those rounds.
 
-The last read was on paper. I printed the book, marked it by hand, photographed the pages and gave them to the AI. It transcribed the marks and proposed wording, and I ruled on the list before anything changed. The reading, the markup and the rulings on the first page and Chapters 1 to 5 took five hours. Chapters 6 to 10 and the back matter took two more. When the edits from that read were in, a model from another maker attacked the whole book once more, and I ruled on what it found. It was sent everything but the twelve stories in the back matter.
+The last read was on paper. I printed the book, marked it by hand, photographed the pages and gave them to the AI. It transcribed the marks and proposed wording, and I ruled on the list before anything changed. The reading, the markup and the rulings on the first page and Chapters 1 to 5 took five hours. Chapters 6 to 10 and the back matter took two more. When the edits from that read were in, a model from another maker attacked the whole book once more, and I ruled on what it found. It was sent the first page, the ten chapters and the opening note of the back matter. It was not sent the twelve stories, the image in Chapter 2 or the book's README.
 
 Proving the thesis is not on the list. Neither is answering every question it raises.
 

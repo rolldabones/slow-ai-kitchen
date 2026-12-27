@@ -7,7 +7,7 @@ Source basis: [Slow AI Kitchen](https://github.com/rolldabones/slow-ai-kitchen) 
 
 Use for the value column of W02. Score each candidate 0 to 3 on four factors from interview evidence and inspected work, never from a sponsor estimate alone. Record the evidence ID beside each score. The Client may set its own bands; record them in W02 before any candidate is scored.
 
-Done when: every candidate carries four scores with evidence IDs; any Client bands are recorded before scoring; and candidates are ranked only after they pass the mandatory entry screen.
+Done when: every candidate left in the ranking carries four scores with evidence IDs; any Client bands are recorded before scoring; and candidates are ranked only after they pass the mandatory entry screen.
 
 | **Factor** | **0** | **1** | **2** | **3** |
 | --- | --- | --- | --- | --- |

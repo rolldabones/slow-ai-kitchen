@@ -10,9 +10,9 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.5.0 | 2026-12-24 (KST) | Final | CC BY-NC-SA 4.0 (see [License](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md#license-and-attribution)) |
+| v1.5.1 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see [License](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md#license-and-attribution)) |
 
-> **Four sources of this workbook were archived on 26 November 2026.** [The Definition of Done](https://github.com/rolldabones/definition-of-done), the [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool), the [AI GRC Copilot](https://github.com/rolldabones/AI-GRC-Copilot) and the [GRC method](https://github.com/rolldabones/grc) are dated editions from that day and receive no corrections, legal ones included. The first three carry an instrument whose last test was not accepted. Use each as a dated reference, check its statements of law against a current primary source, and read its output yourself; [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md) lists what is maintained.
+> **Five sources of this workbook were archived on 26 November 2026.** [The Definition of Done](https://github.com/rolldabones/definition-of-done), the [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool), the [AI GRC Copilot](https://github.com/rolldabones/AI-GRC-Copilot), the [GRC method](https://github.com/rolldabones/grc) and the [AI GRC Master List of Questions](https://github.com/rolldabones/AI-GRC-Master-List-of-Questions) are dated editions from that day and receive no corrections, legal ones included. The first three carry an instrument whose last test was not accepted. Use each as a dated reference, check its statements of law against a current primary source, and read its output yourself; [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md) lists what is maintained.
 
 **For:** consultants and Client delivery teams running a 30-day initial engagement on one priority workflow for a named business owner. The canonical method is the [README](https://github.com/rolldabones/slow-ai-kitchen/blob/main/README.md); this workbook adds a delivery sequence, working records, measurement rules and a fictional teaching case.
 
@@ -21,6 +21,8 @@ Founder, GRC Solutions Korea
 **Amendment, 18 October 2026 (KST), v1.4.0.** The workbook can now be run cold. Six delivery instruments are added: a thirty-day calendar, a discovery interview guide, a benefit scale for workflow selection, a defect severity scale, a synthetic case kit and a sponsor report. Every working record, W01 to W24A, carries a Done when line. W13 states that a model's review of its own output is not Gate 6, as the README does. The worked case's effort table uses W16's five categories; its totals are unchanged, and the rows that combined categories (manual preparation with production; review with final approval in both methods) are divided between the categories they now span. The resource register is re-verified on 18 October 2026. Links to other files in this repository are now absolute, so they resolve from the derived parts. Each section is also published as a derived part under [workbook/](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/README.md). No gate, tier, role or principle changes; W01 to W24A keep their headings, so inbound anchors resolve.
 
 **Amendment, 17 October 2026 (KST), v1.3.0.** The doctrine paragraph copies the short forms of DOCTRINE.md section 8, so Final Liability carries the canon's three attributes and no others; the resource register is re-verified against the released versions of 17 October 2026 and names the GRC Workbook's release tiering as it states it; seven headings and labels regain the hyphens and commas a conversion stripped. No record, gate or measurement rule changes.
+
+**Amendment, 28 December 2026 (KST), v1.5.1.** W10 asks for the care due and for an exit held outside the model's control, as DOCTRINE.md v1.3.0 does. Day 10 records each operator's training before the rehearsal. W02 records a candidate that needs no AI without scoring it. A fifth archived source is named. No worksheet is added.
 
 **Final Liability rests with the Human.**
 
@@ -74,7 +76,7 @@ Begin with the delivery guide. Complete the working sheets with the people who p
 | **Part** | **Use** |
 | --- | --- |
 | Delivery guide | Read the operating brief, 30-day cadence and calendar, method map and workshop agenda before kickoff. |
-| Delivery instruments | Run interviews, score candidates, grade defects, build synthetic cases and report to the sponsor with the guide, scales, kit and report before W01. |
+| Delivery instruments | Run interviews, score candidates, grade defects, build synthetic cases and report to the sponsor, using the guide, scales, kit and report that precede W01. |
 | Working sheets W01 to W08 | Agree scope, select a workflow, establish authority, classify risk, approve tools and define done. |
 | Working sheets W09 to W16 | Retain human first-pass work, authorize bounded use, test and verify, then record comparable performance. |
 | Working sheets W17 to W24 | Evaluate results, run reviews, handle incidents and changes, verify competence, decide and hand over. |
@@ -162,7 +164,7 @@ Done when: every day carries an actual date and an owner for its output, and eve
 | 7 | Obligations and prerequisite controls; questions with legal effect sent to counsel. | W07; W05A for each material scenario. |
 | 8 | Business owner writes the acceptance tests; build the synthetic case set; approve the training environment. | W08 frozen; case kit issued; W06 approved for rehearsal; W12 drafted. |
 | 9 | Full-day workshop on authorized material. | Workshop outputs; W09 and W11 drafted; W22 evidence started. |
-| 10 | Authorize the bounded rehearsal; finalize the operator card and test plan. | W10 signed; W11 and W12 approved. |
+| 10 | Authorize the bounded rehearsal; confirm each operator's training and rehearsal scope; finalize the operator card and test plan. | W10 signed; W11 and W12 approved; W22 records training and rehearsal scope. |
 | 11 | First matched baseline and AI-assisted cases. | W09, W16 and W13 per case. |
 | 12 | Cases continue; check every W16 for completeness the same day. | W16, W13, W14. |
 | 13 | Cases continue; weekly clinic 2 on a failed or disputed case. | W18; W19 where triggered. |
@@ -327,7 +329,7 @@ Source basis: [Slow AI Kitchen](https://github.com/rolldabones/slow-ai-kitchen) 
 
 Use for the value column of W02. Score each candidate 0 to 3 on four factors from interview evidence and inspected work, never from a sponsor estimate alone. Record the evidence ID beside each score. The Client may set its own bands; record them in W02 before any candidate is scored.
 
-Done when: every candidate carries four scores with evidence IDs; any Client bands are recorded before scoring; and candidates are ranked only after they pass the mandatory entry screen.
+Done when: every candidate left in the ranking carries four scores with evidence IDs; any Client bands are recorded before scoring; and candidates are ranked only after they pass the mandatory entry screen.
 
 | **Factor** | **0** | **1** | **2** | **3** |
 | --- | --- | --- | --- | --- |
@@ -490,7 +492,7 @@ W02   Workflow ID __________   Version/date __________   Status __________
 
 Prepared by __________   Accountable owner __________   Evidence location __________
 
-Done when: every candidate has a completed entry screen and benefit scores with evidence IDs; every candidate carries one of the four dispositions; the selected candidate answers Yes to every mandatory screen item; and the business owner and risk reviewer have signed.
+Done when: every candidate that does not need AI is recorded as such; every other candidate has a completed entry screen, benefit scores with evidence IDs and one of the four dispositions; the selected candidate answers Yes to every mandatory screen item; and the business owner and risk reviewer have signed.
 
 Interview operators with the discovery interview guide and inspect recent work before ranking candidates. Before scoring, mark each step of the candidate as rule, judgment or language work. Where a written rule gives the answer, use ordinary software and leave AI out of that step. If every step is a rule, record that the candidate does not need AI and remove it from the ranking. Score value on the benefit scale. A high benefit score cannot override a failed permission or risk screen.
 
@@ -506,7 +508,7 @@ For each candidate, record Yes, No or Unknown: lawful and policy-permitted use c
 
 For the first item, name the jurisdictions the answer covers: where the Client, the users and the people affected are, and where the data is held. A Yes for one jurisdiction is Unknown for the rest. W07 carries the obligations in full, and applicability stays with counsel.
 
-Enter one disposition for each candidate. **Select:** every item is Yes. **Resolve:** an item is Unknown, or is No and can be put right within the engagement; name who settles it and by when. **Defer:** every item is Yes and another candidate goes first. **Do not proceed:** the use is prohibited, an item is No and cannot be put right or no one with authority will accept the residual risk. Record who decided and why. A candidate marked Do not proceed returns only on new facts and a new decision.
+Enter one disposition for each candidate that needs AI. **Select:** every item is Yes. **Resolve:** an item is Unknown, or is No and can be put right within the engagement; name who settles it and by when. **Defer:** every item is Yes and another candidate goes first. **Do not proceed:** the use is prohibited, an item is No and cannot be put right or no one with authority will accept the residual risk. Record who decided and why. A candidate marked Do not proceed returns only on new facts and a new decision.
 
 **Selected candidate and evidence supporting the choice**
 
@@ -846,7 +848,7 @@ Informed Intent has two limbs. Both are required and they answer different quest
 
 **The instrument: what the authorization must contain**
 
-Four elements, all required. Purpose: the specific action, workflow and version, linked to W03 and W08. Authority: on whose authority the action proceeds, with the W04 record. Boundaries: tool and data (W06), users, outputs, permitted decisions and limits. Exit: expiry, retraction conditions and the practical path to a lower tier, manual work or shutdown (W20, W21). An authorization missing its exit is not an authorization.
+Four elements, all required. Purpose: the specific action, workflow and version, linked to W03 and W08. Authority: on whose authority the action proceeds, with the W04 record. Boundaries: tool and data (W06), users, outputs, permitted decisions, limits and the care due: what is checked, by whom or by what, how deeply and how often, with the reasons. Exit: expiry, retraction conditions and the practical path to a lower tier, manual work or shutdown (W20, W21), held outside the model's control. An authorization missing its exit is not an authorization.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1380,7 +1382,7 @@ Source basis: [GRC Workbook](https://github.com/rolldabones/grc-workbook) · [Sl
 | Quality and business value | W13, W16, W17 __________________ |
 | Authorization and mandatory controls | W04 to W10 __________________ |
 | Competence and usable oversight | W04, W22 __________________ |
-| Fallback change and incident readiness | W19 to W21 __________________ |
+| Fallback, change and incident readiness | W19 to W21 __________________ |
 | Continuing ownership and resources | W24 __________________ |
 
 **Recommendation and evidence limitations**
@@ -1669,7 +1671,7 @@ The Handover, 28 August 2026. Connects the published argument to the maintained 
 
 [AI GRC Master List of Questions](https://github.com/rolldabones/AI-GRC-Master-List-of-Questions)
 
-Optional discovery companion for gathering facts needed by the AI GRC Copilot. Apply only within the Client's authorized scope.
+Archived 26 November 2026 at v1.2.8. Optional discovery companion for gathering facts needed by the AI GRC Copilot. Apply only within the Client's authorized scope.
 
 [AI Governance for Boards](https://github.com/rolldabones/ai-governance-for-boards)
 

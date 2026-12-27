@@ -20,7 +20,7 @@ Done when: every day carries an actual date and an owner for its output, and eve
 | 7 | Obligations and prerequisite controls; questions with legal effect sent to counsel. | W07; W05A for each material scenario. |
 | 8 | Business owner writes the acceptance tests; build the synthetic case set; approve the training environment. | W08 frozen; case kit issued; W06 approved for rehearsal; W12 drafted. |
 | 9 | Full-day workshop on authorized material. | Workshop outputs; W09 and W11 drafted; W22 evidence started. |
-| 10 | Authorize the bounded rehearsal; finalize the operator card and test plan. | W10 signed; W11 and W12 approved. |
+| 10 | Authorize the bounded rehearsal; confirm each operator's training and rehearsal scope; finalize the operator card and test plan. | W10 signed; W11 and W12 approved; W22 records training and rehearsal scope. |
 | 11 | First matched baseline and AI-assisted cases. | W09, W16 and W13 per case. |
 | 12 | Cases continue; check every W16 for completeness the same day. | W16, W13, W14. |
 | 13 | Cases continue; weekly clinic 2 on a failed or disputed case. | W18; W19 where triggered. |

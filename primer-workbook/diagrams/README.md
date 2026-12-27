@@ -4,6 +4,8 @@ These are the eighteen diagrams of Appendix G of the Enterprise AI Architecture 
 
 > Eighteen diagrams. Each should be drawable on a whiteboard in under two minutes, from memory, while talking. For each: what it shows, the three things to point at and the failure it makes visible. The last of those three is the reason to draw it at all; a diagram that reveals nothing is decoration.
 
+G18 names four things to point at.
+
 | ID | Diagram | File |
 | --- | --- | --- |
 | G1 | The socio-technical system | [G01-the-socio-technical-system.md](G01-the-socio-technical-system.md) |

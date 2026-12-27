@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.1 | 2026-12-24 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.2 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -21,6 +21,8 @@ Founder, GRC Solutions Korea
 > **Link currency.** The sources listed under [Sources](#sources) were read on 17 December 2026 (KST) in the respects this module relies on. Every figure in the worked examples was computed by the script in Section V or recomputed by the same method on that date.
 
 **Amendment, 24 December 2026 (KST), v1.0.1.** Section V says that the recall requirement of its worked example is that of a first trial. The worked conclusion no longer calls the bearing model's Requirement 1 supported on a lower bound below it, and loses a date that conflicted with its 90-day window. The elements of Informed Intent take the canon's words.
+
+**Amendment, 28 December 2026 (KST), v1.0.2.** A declared trigger, the Switch it throws and an Exit are told apart, as GRCnext™ Copilot defines them.
 
 **Scope note.** This module does not alter any step, gate, tier, role, rule or principle of the core method. It introduces no new gate, no new discipline and no new doctrine. It is a reference for Gate 6 (Verification and Validation), whose rule stands as written: the Reviewer checks against something outside the model, and a model's review of its own output does not pass the gate. The counterparty-screening and bearing-failure examples are constructed and continue from [Know Your Ingredients](./know-your-ingredients.md); neither is a Client matter.
 
@@ -328,7 +330,7 @@ A worked form, for the bearing model after re-validation: requirement 2 supporte
 - Responses graded (investigate, restrict scope, add review, roll back, suspend), with the authority to suspend assigned and tested.
 - Records, not dashboards: dated metric values, sample sizes, intervals, trigger events and decisions.
 
-In **GRCnext™** terms the acceptance thresholds are Tolerances, the declared triggers are Switches and scope restriction, rollback and suspension are Exits. A monitoring plan that assigns no authority to use them leaves no choices when the risk happens.
+In **GRCnext™** terms the acceptance thresholds are Tolerances, the declared triggers say when to throw a Switch, scope restriction, rollback and suspension are Switches and replacing the model or its supplier is an Exit. A monitoring plan that assigns no authority to use them leaves no choices when the risk happens.
 
 ---
 

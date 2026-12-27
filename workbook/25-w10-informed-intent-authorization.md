@@ -15,7 +15,7 @@ Informed Intent has two limbs. Both are required and they answer different quest
 
 **The instrument: what the authorization must contain**
 
-Four elements, all required. Purpose: the specific action, workflow and version, linked to W03 and W08. Authority: on whose authority the action proceeds, with the W04 record. Boundaries: tool and data (W06), users, outputs, permitted decisions and limits. Exit: expiry, retraction conditions and the practical path to a lower tier, manual work or shutdown (W20, W21). An authorization missing its exit is not an authorization.
+Four elements, all required. Purpose: the specific action, workflow and version, linked to W03 and W08. Authority: on whose authority the action proceeds, with the W04 record. Boundaries: tool and data (W06), users, outputs, permitted decisions, limits and the care due: what is checked, by whom or by what, how deeply and how often, with the reasons. Exit: expiry, retraction conditions and the practical path to a lower tier, manual work or shutdown (W20, W21), held outside the model's control. An authorization missing its exit is not an authorization.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

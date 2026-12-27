@@ -16,7 +16,7 @@ Source basis: [GRC Workbook](https://github.com/rolldabones/grc-workbook) · [Sl
 | Quality and business value | W13, W16, W17 __________________ |
 | Authorization and mandatory controls | W04 to W10 __________________ |
 | Competence and usable oversight | W04, W22 __________________ |
-| Fallback change and incident readiness | W19 to W21 __________________ |
+| Fallback, change and incident readiness | W19 to W21 __________________ |
 | Continuing ownership and resources | W24 __________________ |
 
 **Recommendation and evidence limitations**

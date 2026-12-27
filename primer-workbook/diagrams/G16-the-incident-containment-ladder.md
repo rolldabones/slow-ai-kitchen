@@ -15,7 +15,7 @@ flowchart TD
         R1 ~~~ R2 ~~~ R3 ~~~ R4 ~~~ R5 ~~~ R6
     end
     N1["Take the NARROWEST option that contains the harm."]
-    N2["Every rung must be executable WITHOUT A DEPLOYMENT and<br/>must be rehearsed before launch, evidenced in the<br/>readiness gate under resilience.<br/>A kill switch that requires a release is not a kill<br/>switch. A rollback path nobody has exercised is a<br/>hypothesis."]
+    N2["Every rung must be executable WITHOUT A DEPLOYMENT and<br/>must be rehearsed before launch, evidenced in the<br/>readiness gate under the operational dimension.<br/>A kill switch that requires a release is not a kill<br/>switch. A rollback path nobody has exercised is a<br/>hypothesis."]
     N3["Before any rung: PRESERVE. Logs, retrieved sets, prompt<br/>version, model identifier, reviewer records. The instinct<br/>to disable and tidy destroys the only evidence."]
     LAD ~~~ N1
     N1 ~~~ N2
@@ -23,6 +23,8 @@ flowchart TD
     class N1,N2,N3 note
     classDef note stroke-dasharray: 4 4
 ```
+
+*Correction: the ASCII original reads "under resilience"; Part 8 and F7 place rollback without a deployment under the operational dimension, so the Mermaid reads "under the operational dimension". The ASCII original is preserved verbatim below.*
 
 **What it shows.** Six containment options ordered by blast radius, with the time each takes to have effect.
 

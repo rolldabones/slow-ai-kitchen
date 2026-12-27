@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.1.2 | 2026-11-23 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.1.3 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -19,6 +19,8 @@ Founder, GRC Solutions Korea
 > **Amendment, 17 October 2026 (KST), v1.1.0.** Section VII gains the question of authority and the authorizer, Final Liability is stated with the canon's three attributes and as governing the whole span rather than exit, and the scope note counts the five gates the disciplines land on. No discipline, gate or doctrine is added.
 
 > **Amendment, 23 November 2026 (KST), v1.1.2.** Section VIII states Slow AI as a precondition, not a speed limit, with the architecture of attention as its reading at the level of the session. No discipline, gate or doctrine is added.
+>
+> **Amendment, 28 December 2026 (KST), v1.1.3.** One sentence says what Slow AI governs in the words of DOCTRINE.md. No discipline or gate changes.
 
 > **License.** The text of this module is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). Suggested attribution: "Coetzee's Kitchen by Son-U Michael Paik, GRC Solutions Korea, licensed under CC BY-NC-SA 4.0."
 
@@ -277,7 +279,7 @@ Put together, the architecture begins to look quite simple:
 
 **Informed Intent → Slow AI → Final Liability**
 
-Informed Intent governs entry, Slow AI governs the interaction and Final Liability governs the whole span: the owner was named before the loop opened and remains answerable after it closes. And two complementary disciplines run through the whole process. Return to Source protects the connection between representation and reality; Cognitive Provenance protects visibility into how the human-machine interaction shaped the reasoning itself. One looks outward and asks whether this account is sufficiently connected to the world. The other looks inward and asks what this interaction has done to the person making the decision.
+Informed Intent governs entry, Slow AI governs the condition of the thing authorized and Final Liability governs the whole span: the owner was named before the loop opened and remains answerable after it closes. And two complementary disciplines run through the whole process. Return to Source protects the connection between representation and reality; Cognitive Provenance protects visibility into how the human-machine interaction shaped the reasoning itself. One looks outward and asks whether this account is sufficiently connected to the world. The other looks inward and asks what this interaction has done to the person making the decision.
 
 And all of it runs somewhere. Intent is declared, the loop turns and liability is owned inside a socio-technical system, among incentives, workloads and customs the specification never fully captures. The architecture is only as strong as the deployment that carries it, which is why mapping the system is not a preliminary. It is part of the governance.
 

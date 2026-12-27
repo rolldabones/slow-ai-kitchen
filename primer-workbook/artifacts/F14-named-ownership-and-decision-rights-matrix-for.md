@@ -30,7 +30,7 @@ source: "Enterprise AI Architecture Primer, Appendix F"
 | Design approval | Architect | Delivery team | Second-line risk, security, privacy, legal at T3 and above | System owner |
 | Data approval | Data owner for the source system | Delivery team | Privacy, legal, records management | Architect, system owner |
 | Evaluation sign-off | Quality owner | Delivery team | Second-line risk, affected business function | Governance committee |
-| Go-live | Business system owner at T1, function head at T2, governance committee at T3, executive or board at T4 | Delivery lead | Security, operations, second line | All parties |
+| Go-live | Business system owner, a named executive by role, at every tier. Approves: the business system owner for T1, the function head for T2, the governance committee for T3, the executive or the board for T4 | Delivery lead | Security, operations, second line | All parties |
 | Change | Asset owner for the asset changed | Delivery team | Second line where the change crosses a re-tier trigger | System owner |
 | Incident | Incident commander, pre-named per tier | Response team | Legal, privacy, communications, second line | Executive, per severity |
 | Retirement | Business system owner | Delivery team | Records management, legal for holds, privacy for erasure | Governance committee |

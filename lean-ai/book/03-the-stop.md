@@ -75,7 +75,7 @@ Everyone who shortens a review believes they are cutting waste. Some of them are
 
 If a cut passes all four, the owner can still intervene. Whether what it took out was waste is a separate question, and the rest of this chapter comes back to it. If it fails any of the first three, it took out control. If it passes them on paper and fails the fourth, it has left somebody's name where the control used to be. Madeleine Clare Elish named that situation the "moral crumple zone".
 
-The fourth check is older than this book. Chapter 12 of my first one says that governance begins only when the person in the loop has "the knowledge, authority, time, evidence and permission to change what the system is about to do."
+The fourth check is older than this book. Chapter 12 of my first one says that governance begins only when the person in the loop has "the knowledge, evidence, authority, time and permission to change what the system is about to do."
 
 I learned what that permission is worth in shipbuilding. A ship is handed over against a punch list, the items that must be complete before the risk passes to the buyer. While one of those is open, the ship stays in the yard. The buyer can agree to take a small item later, but then somebody has decided it and signed. I remember the first time I stood in Oslo harbor and looked at a finished cruise ship. I was not thinking about the engineering. I was thinking about the contracts, and about the thousands of punch lists that had to be completed for that ship to be floating there. I have also watched punch lists signed off by people who had no authority to refuse. "The ship sailed anyway. The consequences arrived later."
 

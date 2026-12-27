@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.1 | 2026-12-24 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.2 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -21,6 +21,8 @@ Founder, GRC Solutions Korea
 > **Link currency.** The sources listed under [Sources](#sources) were read on 17 December 2026 (KST) in the respects this module relies on. Statements of law are as at that date. The law itself is kept in [*AI Governance for Boards*](https://github.com/rolldabones/ai-governance-for-boards); this module states only what Step 4 needs.
 
 **Amendment, 24 December 2026 (KST), v1.0.1.** The statement of Informed Intent takes the canon's words, and one sentence names the training algorithm and the model it speaks of.
+
+**Amendment, 28 December 2026 (KST), v1.0.2.** Final Liability attaches to the named owner who has all three attributes, and not to whoever sets a threshold.
 
 **Scope note.** This module does not alter any step, gate, tier, role, rule or principle of the core method. It introduces no new gate, no new discipline and no new doctrine. It is a reference for Gate 3 (Socio-Technical Context): the questions it adds are ways of answering the questions Step 4 already asks. The two running examples, counterparty screening at a steel exporter and bearing-failure prediction on a merchant fleet, are constructed; neither is a Client matter. The same two examples run through [The Tasting Spoon](./the-tasting-spoon.md), the companion module for Step 8.
 
@@ -144,7 +146,7 @@ A threshold set by a person turns a score into an outcome, and that is where the
 - **Logging** must trace input, model version, output, threshold, human action and final decision. That trace is the basis for contestability and incident work.
 - **Monitoring** often checks uptime, not behavior. Ask what behavior is monitored and who receives the report.
 
-In **GRCnext™** terms the threshold is a Tolerance, version pinning and rollback are Switches and retirement is an Exit. The Step 4 question is which of them will still be available on the day drift is found. And **Final Liability** attaches to the person who sets the threshold: a threshold with no named owner is a decision no one answers for.
+In **GRCnext™** terms the threshold is a Tolerance, version pinning and rollback are Switches and retirement is an Exit. The Step 4 question is which of them will still be available on the day drift is found. And **Final Liability** attaches to the named human owner with decision rights, oversight and the power to intervene, and the threshold is among that person's decisions: a threshold with no named owner is a decision no one answers for.
 
 ---
 

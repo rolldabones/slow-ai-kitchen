@@ -21,7 +21,7 @@ The Handover, 28 August 2026. Connects the published argument to the maintained 
 
 [AI GRC Master List of Questions](https://github.com/rolldabones/AI-GRC-Master-List-of-Questions)
 
-Optional discovery companion for gathering facts needed by the AI GRC Copilot. Apply only within the Client's authorized scope.
+Archived 26 November 2026 at v1.2.8. Optional discovery companion for gathering facts needed by the AI GRC Copilot. Apply only within the Client's authorized scope.
 
 [AI Governance for Boards](https://github.com/rolldabones/ai-governance-for-boards)
 

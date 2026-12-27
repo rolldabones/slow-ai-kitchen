@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.2.2 | 2026-11-23 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.2.3 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -21,12 +21,14 @@ Founder, GRC Solutions Korea
 > **Amendment, 18 October 2026 (KST), v1.2.0.** Section 11 gains the evidence note of 11 October 2026 (Kamoi et al. 2024, Huang et al. 2024 and the author's test of 7 October 2026) that stood in the README's Step 8, moved here without change of text so that the twelve steps keep their register; the README keeps the Gate 6 rule and a pointer to this section. Two sources are added; no derivation or quotation changes.
 
 > **Amendment, 23 November 2026 (KST), v1.2.2.** The note on the blogs names microgpt as the one post since 2024 on the original blog, read against the karpathy.github.io and Bear blog indexes on 23 November 2026 (KST). No derivation or quotation changes.
+>
+> **Amendment, 28 December 2026 (KST), v1.2.3.** The link notes say which links came after the check of 24 August 2026. Two phrases are made clear. No derivation or quotation changes.
 
 > **Attribution and independence.** This module is an independent reading of Andrej Karpathy's published work. He has no involvement in it, has not reviewed it and does not endorse it. The governance conclusions drawn from his work are the author's own and should not be attributed to him. The title is descriptive of the subject and signals no association, affiliation, sponsorship or endorsement.
 
 > **License and third-party materials.** The text of this module is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). Suggested attribution: "Karpathy's Kitchen by Son-U Michael Paik, GRC Solutions Korea, licensed under CC BY-NC-SA 4.0." Quotations, titles, project names and reported figures drawn from third-party sources, including Andrej Karpathy's published essays, lectures, repositories and recorded interviews, are used with attribution for identification, description and commentary. They remain the property of their owners and are excluded from this license grant. Trademarks belong to their respective holders.
 
-> **Link currency.** Every external link in this module was checked on 24 August 2026 (KST). The status of each is recorded in the [Link Register](#link-register) at the end. Third-party material moves, and a link that resolved on that date may not resolve later. Check the register before relying on any citation.
+> **Link currency.** Every external link that this module carried on 24 August 2026 (KST) was checked that day. The status of each is recorded in the [Link Register](#link-register) at the end, which also says which links came later. Third-party material moves, and a link that resolved on that date may not resolve later. Check the register before relying on any citation.
 
 **Scope note.** This module does not alter any step, gate, role or principle of the core method. It supplies the derivation beneath the method's controls: what fact about the technology forces each gate to exist. It assumes no other module and requires none.
 
@@ -537,7 +539,7 @@ He then generalizes off the road and into ordinary software, unprompted:
 
 **Governance lesson:** A demonstration carries almost no information about production reliability, and the remaining distance is not a matter of polish. It is a fixed, repeated cost per nine.
 
-This is the answer to the most common failure of AI procurement. A vendor demonstrates a system that works, the room is impressed and the impression is converted into an authorization. Nothing in the demonstration establishes the ninth-tenth-hundredth case, and the party that will carry the consequence of those cases is not the party doing the demonstrating.
+This is the answer to the most common failure of AI procurement. A vendor demonstrates a system that works, the room is impressed and the impression is converted into an authorization. Nothing in the demonstration establishes the tenth case, the hundredth or the thousandth, and the party that will carry the consequence of those cases is not the party doing the demonstrating.
 
 Note also what he says about which work has this property. Vibe coding does not. Production code does, because a single mistake becomes a security vulnerability or a mass disclosure of personal data. Regulated work sits on the same side of that line as self-driving, not the same side as the weekend project.
 
@@ -615,7 +617,7 @@ That is the person who coined vibe coding, in 2025, about the state of the art. 
 
 **Framework connection:** **Final Liability**. An entity that is not an animal, not a person and not a legal subject cannot hold responsibility, however capable it becomes.
 
-**Control implication:** Ban the anthropomorphic register from governance artifacts. Risk registers, incident reports and board papers should record what the system produced and who relied on it, never what it knew, understood or decided. And treat any factual claim a model makes from memory alone as unsourced until it is checked, because on the author's own account that is precisely what it is.
+**Control implication:** Ban the anthropomorphic register from governance artifacts. Risk registers, incident reports and board papers should record what the system produced and who relied on it, never what it knew, understood or decided. And treat any factual claim a model makes from memory alone as unsourced until it is checked, because on Karpathy's own account that is precisely what it is.
 
 ---
 
@@ -823,7 +825,7 @@ A note on the blogs, because it costs an hour to discover the hard way. Karpathy
 
 ## Link Register
 
-Every external link in this module was opened in a browser on 24 August 2026 (KST) and the destination checked against the citation. All of them resolve, with one exception recorded below.
+Every external link that this module carried on 24 August 2026 (KST) was opened in a browser that day and the destination checked against the citation. All of those links resolved, with one exception recorded below. The links to DOCTRINE.md came later, with v1.1.0 of 17 October 2026, and so did the two arXiv links in section 11, with v1.2.0 of 18 October 2026. They are not in this register.
 
 | Link | Cited at | Destination as loaded |
 |---|---|---|

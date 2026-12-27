@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.0 | 2026-11-17 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.1 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -196,7 +196,7 @@ In written music the coda sign marks the place where the player leaves the main 
 
 The sign is drawn as an image, [coda-sign.svg](./coda-sign.svg), a circle crossed by a vertical and a horizontal line. Unicode has a character for it, U+1D10C MUSICAL SYMBOL CODA, but the fonts GitHub asks for do not carry it. On 17 November 2026 (KST) it rendered as an empty placeholder box in a desktop browser on macOS, so the repository uses the image, with "Coda sign" as its alternative text and the word "Coda" beside it wherever it appears.
 
-The sign marks only this passage. It is not a gate, a step or a mark of status, and no other file uses it.
+The sign marks only this passage. It is not a gate, a step or a mark of status, and no other module uses it.
 
 ---
 
@@ -218,7 +218,7 @@ The machine supplied the reading on which the coda turns: that the song's hero i
 - Neil Peart's death on 7 January 2020: "Neil Peart", Wikipedia, read 17 November 2026 (KST): https://en.wikipedia.org/wiki/Neil_Peart
 - Son-U Michael Paik, "Rush did not replace Neil Peart. They integrated Anika Nilles.", LinkedIn post and three comments listing its sources, 3 November 2026 (KST): https://lnkd.in/p/gxgCztgx . Read in a browser 17 November 2026 (KST). The rehearsal account, the band's rules and Geddy Lee's words in Section VIII are as the post reports them, from the sources its comments list. The tour's opening date and venue: "Fifty Something", rush.com, read the same day: https://www.rush.com/tour/fifty-something/
 - Mark Twain, *The Adventures of Tom Sawyer* (1876), Chapter II, read in a browser 17 November 2026 (KST) in the Mark Twain in His Times edition, University of Virginia (Harper and Brothers, 1903 text): https://twain.lib.virginia.edu/tomsawye/text/TS2.html . Chapter III, read the same day in the Standard Ebooks edition: https://standardebooks.org/ebooks/mark-twain/the-adventures-of-tom-sawyer/text/chapter-3
-- Son-U Michael Paik, *The Boundary and the Limit: Effectiveness, Lean AI and the Theory of the Governed Firm*, working paper, version 1.4, 17 November 2026, in [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy); and its graphic novel, *Can Your Reach exceed Your Grasp?*. The source of the one fact that changes, the two boundaries, the rule on what to own and the limit set by qualified attention, and of the Evensky and Walt Kelly material in Section III.
+- Son-U Michael Paik, *The Boundary and the Limit: Effectiveness, Lean AI and the Theory of the Governed Firm*, working paper, version 1.5, 17 November 2026, corrected 24 December 2026, in [AI-Governance-Academy](https://github.com/rolldabones/AI-Governance-Academy); and its graphic novel, *Can Your Reach exceed Your Grasp?*. The source of the one fact that changes, the two boundaries, the rule on what to own and the limit set by qualified attention, and of the Evensky and Walt Kelly material in Section III.
 - Slow AI, Informed Intent and Final Liability: [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md), and this repository.
 - The coda sign: Unicode Standard, Musical Symbols block, U+1D10C MUSICAL SYMBOL CODA. Drawn for this repository as [coda-sign.svg](./coda-sign.svg).
 

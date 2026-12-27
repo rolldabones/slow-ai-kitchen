@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.2.2 | 2026-12-24 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
+| v1.2.3 | 2026-12-28 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
 
 **Final Liability rests with the Human.**
 
@@ -1086,6 +1086,7 @@ Copy these, change them and make them yours. Write Unknown where you do not know
 
 | | Your answer |
 |---|---|
+| What it is for | ________________________ |
 | What starts it | ________________________ |
 | What it may read, and nothing else | ________________________ |
 | What it produces, and for whom | ________________________ |
@@ -1093,9 +1094,11 @@ Copy these, change them and make them yours. Write Unknown where you do not know
 | The verbs it may not do, and how we know that it cannot | ________________________ |
 | What it does when something is missing or two sources disagree | ________________________ |
 | Who checks, and what only that person may do | ________________________ |
+| What is checked, how closely and how often, and why that is enough | ________________________ |
 | What counts as finished | ________________________ |
-| What stops it, and who | ________________________ |
+| What stops it, who holds the stop, and how we know that the AI cannot change it | ________________________ |
 | The day this permission ends | ________________________ |
+| Who authorizes it, on what authority, and the date | ________________________ |
 
 ### Page H. Questions to keep handy
 

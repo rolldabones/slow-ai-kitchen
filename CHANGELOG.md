@@ -2,6 +2,37 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.24.1 (2026-12-28)
+
+Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived. No step, gate, tier or role is added or varied. A further December release, on his instruction of the same day.
+
+**The forms follow DOCTRINE.md v1.3.0**
+
+- **`slow-ai-cookbook.md`** (the strip), **`the-front-of-house.md`** v1.2.3 (Page G), **`consultant-workbook.md`** v1.5.1 (W10) and **`newtons-kitchen.md`** v1.1.4: an authorization states the care due and an exit the model cannot change. Page G also gains the purpose and the authorizer.
+- **`take-out-delivery-and-vending-machines.md`** v1.3.2: the completed ticket states the care due that its template asks for.
+- **`lean-ai.md`** v0.6.1, **`lean-ai/pilot-protocol.md`** v0.3.3 and three passages of the book: as their amendments and `lean-ai/PLAN.md` record. The book does change here, which v3.24.0 said it did not.
+- **`know-your-ingredients.md`** v1.0.2 and **`coetzees-kitchen.md`** v1.1.3: the doctrines in the canon's sense.
+
+**The method (`README.md`)**
+
+- The Definition of Done gains a test: a named human made and recorded the release decision (Gate 7). In Tier 3 work the Reviewer, the Approver and the Owner are distinct in a small team too. Tier 1 work takes one to three tests. The Executive Sponsor is accountable for the program; liability is for the law.
+- **Both sample prompts:** the assistant helps the human write the first pass and does not write it.
+- **`slow-ai-cookbook.md`:** Tier 2 recipes name a reviewer, and Recipe 1 becomes Tier 3 once the advisory states a determination or goes to the Client as advice.
+
+**Primer and `primer-workbook/`**
+
+- **Primer, Appendix B**, monolith and part: the three grounds of Article 25(1) of the EU AI Act carry their high-risk conditions. Read in the consolidated text of 27 July 2026. The Primer stays the dated edition v2.2.2; its masthead records the one correction.
+- **Risk tiering (F03, G11):** override 3 reads reversibility at or above 3. On the Primer's scale 4 is irreversible, so "at or below 1" caught the acts that are easily undone. F03 gains the objective triggers of Primer 4.2.
+- **F14, F19, F21, F23, G15, G16:** go-live accountability, audiences, waves, availability, dependencies and rollback agree with the Primer. ASCII originals stay verbatim, with a correction note.
+- **`scenario-drills.md` and `self-check-bank.md`:** answer keys corrected where they contradicted the Primer or their own brief: the staffing and token arithmetic, what options B, C and D have in common, what bypassing permissions does, the order of the latency steps and the input stage. No question is removed.
+- **`enterprise-vocabulary.md`, `diagrams/README.md`:** one note each.
+
+**Other modules**
+
+- **`mondrians-kitchen.md`** v1.0.4, **`wiszowatys-kitchen.md`** v1.0.2, **`the-tasting-spoon.md`** v1.0.2: the link for the GRCnext™ primitives goes to GRCnext-Copilot, and a Switch, its trigger and an Exit are told apart.
+- **`karpathys-kitchen.md`** v1.2.3, **`coda.md`** v1.0.1, **`my-kitchen.md`** v1.0.1, **`who-will-do-the-cooking.md`** v1.0.1, **`federal-workforce-literacy-bridge.md`**, `lean-ai/ledger-exercise.md`, `lean-ai/tiny-servants/` and `front-of-house/four-answers.svg`: statements of fact, counts and pointers.
+- README, How to Cite, Current version and `CITATION.cff`, and the Kitchen version in the Primer and `primer-workbook/README.md`, to v3.24.1. The parts in `primer/` and `workbook/` rebuild their files byte for byte.
+
 ## v3.24.0 (2026-12-27)
 
 Minor release: the Kitchen follows DOCTRINE.md v1.3.0, on Michael Paik's rulings of 27 December 2026 (KST). No step, gate, tier or role is added or varied. A further December release, on his instruction of the same day.

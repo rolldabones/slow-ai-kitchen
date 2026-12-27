@@ -10,13 +10,15 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.1 | 2026-11-23 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.2 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
-> **Doctrine.** The three doctrines engaged here, Slow AI, Informed Intent and Final Liability, are stated normatively once, in [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) in the profile repository. This module sets them against the practice of software architecture. It does not vary them. Where a formulation below and DOCTRINE.md differ, DOCTRINE.md controls. Where this module compresses a doctrine, it copies the short forms of [DOCTRINE.md section 8](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#8-short-forms). GRCnext™, named in Sections III and VI, is a framework of this account, stated in the [grc](https://github.com/rolldabones/grc) repository; it is not doctrine, and this module adds nothing to it.
+> **Doctrine.** The three doctrines engaged here, Slow AI, Informed Intent and Final Liability, are stated normatively once, in [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) in the profile repository. This module sets them against the practice of software architecture. It does not vary them. Where a formulation below and DOCTRINE.md differ, DOCTRINE.md controls. Where this module compresses a doctrine, it copies the short forms of [DOCTRINE.md section 8](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#8-short-forms). GRCnext™, named in Sections III and VI, is a framework of this account, stated in the [GRCnext-Copilot](https://github.com/rolldabones/GRCnext-Copilot) repository; it is not doctrine, and this module adds nothing to it.
 
 > **Amendment, 23 November 2026 (KST), v1.0.1.** Section VII and Where the Reference Lands in the Method state that Step 6 confirms the owner named at Step 1, as the method does, and the license note says that short phrases are paraphrased and no passage is quoted at length. No gate, step or doctrine is added.
+>
+> **Amendment, 28 December 2026 (KST), v1.0.2.** A Switch is an authorized action and not the condition that triggers it. The link for the GRCnext™ primitives goes to GRCnext-Copilot.
 
 > **License.** The text of this module is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). Suggested attribution: "Wiszowaty's Kitchen by Son-U Michael Paik, GRC Solutions Korea, licensed under CC BY-NC-SA 4.0." The book read here is the work of its author and publisher and is excluded from this grant. It is summarized, not reproduced; short phrases are paraphrased; no passage is quoted at length.
 
@@ -117,7 +119,7 @@ This is how I review contracts. The good, the bad and the ugly: what the parties
 
 Part Six begins with Fitness Functions, from *Building Evolutionary Architectures* by Neal Ford, Rebecca Parsons and Patrick Kua. A fitness function is an automated check of an architectural property rather than a code property. It may be structural, behavioral or compliance-oriented. The reference's recipe for writing one is four questions. State the constraint. Ask how you would know it had been violated. Ask what would differ in the system if it had. Ask how to test for that difference automatically. Then fail the build when the test fails.
 
-That is a legal obligation rewritten as a test, and it is the most useful page in the reference for anyone who works in governance, risk management and compliance. Most compliance controls are reviewed by a human reading a document after the fact. A fitness function reviews the system itself, continuously, and refuses to let a violating version ship. It is the practical follow-up to a pre-mortem: the pre-mortem imagines the failure, and the fitness function makes the imagined failure impossible to deploy unnoticed. In the method this is Gate 6, verification and validation, carried from Step 8 into Step 12, the operational audit and review cycle, where review stops being an event and becomes a property of the build. In GRCnext™ terms a fitness function is a Switch: a condition that stops the pipe. The framework is read here, not varied.
+That is a legal obligation rewritten as a test, and it is the most useful page in the reference for anyone who works in governance, risk management and compliance. Most compliance controls are reviewed by a human reading a document after the fact. A fitness function reviews the system itself, continuously, and refuses to let a violating version ship. It is the practical follow-up to a pre-mortem: the pre-mortem imagines the failure, and the fitness function makes the imagined failure impossible to deploy unnoticed. In the method this is Gate 6, verification and validation, carried from Step 8 into Step 12, the operational audit and review cycle, where review stops being an event and becomes a property of the build. In GRCnext™ terms a failed fitness function is the trigger of a Switch, and the Switch is the authorized action that stops the build. The framework is read here, not varied.
 
 Then the reference turns to people, and it does so with three works that governance practitioners should know as well as architects do.
 
@@ -199,7 +201,7 @@ Cognitive Provenance asks which conclusions are the Human's and which arrived fr
 This module is part of the rolldabones ecosystem, mapped in [ECOSYSTEM.md](https://github.com/rolldabones/rolldabones/blob/main/ECOSYSTEM.md). Nearest neighbors:
 
 - [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md): the single normative statement of the three doctrines this module sets against the architect's reference. Where a formulation here and DOCTRINE.md differ, DOCTRINE.md controls.
-- [grc](https://github.com/rolldabones/grc): GRCnext™ and its five primitives, two of which, Tolerances and Switches, are read in Sections III and VI; this module adds nothing to that framework.
+- [GRCnext-Copilot](https://github.com/rolldabones/GRCnext-Copilot): GRCnext™ and its five primitives, two of which, Tolerances and Switches, are read in Sections III and VI; this module adds nothing to that framework.
 - [enterprise-ai-architecture-primer.md](./enterprise-ai-architecture-primer.md): the repository's own architecture reference, with the artifact templates this module's correspondences would be filled into.
 - [karpathys-kitchen.md](./karpathys-kitchen.md): the technical warrant: the method derived from the mechanisms of the technology.
 - [newtons-kitchen.md](./newtons-kitchen.md): the conceptual warrant: the three doctrines as three laws of consequential motion.

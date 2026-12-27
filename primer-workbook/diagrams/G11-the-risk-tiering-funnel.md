@@ -41,7 +41,7 @@ flowchart LR
     T3 --> A3
     T2 --> A2
     T1 --> A1
-    OV["OVERRIDE 1  any single dimension at 4 floors the tier at T3<br/>OVERRIDE 2  output affects legal rights, entitlements,<br/>employment, credit, health or liberty: floor T3<br/>and require human decision authority<br/>OVERRIDE 3  autonomy #gt;= 3 AND reversibility #lt;= 1: floor T4<br/>OVERRIDE 4  novelty = 4: one tier above computed for the<br/>first operating period, then re-score"]
+    OV["OVERRIDE 1  any single dimension at 4 floors the tier at T3<br/>OVERRIDE 2  output affects legal rights, entitlements,<br/>employment, credit, health or liberty: floor T3<br/>and require human decision authority<br/>OVERRIDE 3  autonomy #gt;= 3 AND reversibility #gt;= 3: floor T4<br/>OVERRIDE 4  novelty = 4: one tier above computed for the<br/>first operating period, then re-score"]
     OV --> SC
     N1["Bands before overrides: T1 0-8, T2 9-16, T3 17-24, T4 25-32<br/>Tier by what the system CAN DO without a human, not by<br/>what it is intended to do. Intent is not a control."]
     OV ~~~ N1
@@ -49,7 +49,7 @@ flowchart LR
     classDef note stroke-dasharray: 4 4
 ```
 
-*Correction: the ASCII original reads "weighted sum"; Part 4 describes the tier score as an additive sum (0 to 32), so the Mermaid reads "additive sum". The ASCII original is preserved verbatim below.*
+*Correction: the ASCII original reads "weighted sum"; Part 4 describes the tier score as an additive sum (0 to 32), so the Mermaid reads "additive sum". Override 3 in the ASCII original reads "reversibility <= 1"; on the scale of 4.2, 0 is fully reversible and 4 is irreversible, so the Mermaid reads "reversibility >= 3". The ASCII original is preserved verbatim below.*
 
 **What it shows.** Eight inputs producing a tier that determines how much of every other control applies.
 

@@ -53,7 +53,8 @@ Before AI enters, complete the strip:
 
 AI may: ___
 Within these limits: ___
-Stop or return control when: ___
+Checked by whom, how deeply and how often, and why: ___
+Stop or return control when: ___   By what stop the AI cannot change: ___
 Authorized by: ___ Date: ___
 
 The strip is Informed Intent on paper: purpose, authority, boundaries and exit, settled before action. The authorizer meets the five conditions of DOCTRINE.md section 2: Knowledge, Evidence, Authority, Time, Permission.
@@ -67,6 +68,7 @@ Paper is the cheapest place to discover that you have not yet decided what you w
 ## Recipe 1: Client Advisory
 
 **Tier 2. Capabilities: long context, file upload.**
+**Note: this tier covers a draft under review. Once the advisory states a legal, compliance or risk determination or goes to the Client as advice, it leaves starter scope and becomes Tier 3 under the full method.**
 
 **The Dish.** A written advisory that answers the Client's actual question and tells them what to do next.
 
@@ -85,11 +87,11 @@ Paper is the cheapest place to discover that you have not yet decided what you w
 - Use it for: structuring the advisory, stress-testing your reasoning, surfacing the counterargument, tightening prose.
 - Never hand it: the legal conclusion, an unverified citation, the judgment on the Client's specific facts, the decision to give comfort.
 
-**Who Signs.** The advising professional, named. A second reviewer at Tier 2.
+**Who Signs.** The advising professional, named. At Tier 2, with a named reviewer.
 
 **Plate and Taste.** Verify every authority against its source. Confirm the answer matches the question asked. Confirm assumptions are stated, not buried.
 
-**Serve.** Send within scope. Note what the Client actually did with it. That is the prep list for the next advisory.
+**Serve.** At Tier 2, pass the draft to its reviewer. Send it to the Client as advice only after the full method at Tier 3. Note what the Client actually did with it. That is the prep list for the next advisory.
 
 ---
 
@@ -114,7 +116,7 @@ Paper is the cheapest place to discover that you have not yet decided what you w
 - Use it for: compressing, reorganizing for the audience, drafting the plain-language version, building a comparison table.
 - Never hand it: which provisions are operative, whether language is mandatory, the source-of-truth reading.
 
-**Who Signs.** The function owner who will be asked whether the summary is right.
+**Who Signs.** The function owner who will be asked whether the summary is right. At Tier 2, with a named reviewer.
 
 **Plate and Taste.** Check every claimed requirement against the source text. A summary that adds or removes an obligation is not a summary.
 
@@ -144,7 +146,7 @@ Paper is the cheapest place to discover that you have not yet decided what you w
 - Use it for: drafting the flow, generating edge cases you missed, writing the step scripts, producing the diagram.
 - Never hand it: where a human must intervene, the data-minimization judgment, the routing rules tied to risk.
 
-**Who Signs.** The process owner who answers for a misrouted request.
+**Who Signs.** The process owner who answers for a misrouted request, with a named reviewer.
 
 **Plate and Taste.** Walk three real past cases through the flow. If any of them breaks it, the flow is not done.
 
@@ -173,7 +175,7 @@ Paper is the cheapest place to discover that you have not yet decided what you w
 - Use it for: structuring, tightening, pressure-testing the recommendation, generating the counter-case.
 - Never hand it: the recommendation, the judgment of what the manager needs, the choice of the decisive number.
 
-**Who Signs.** The person delivering the briefing.
+**Who Signs.** The person delivering the briefing, with a named reviewer.
 
 **Plate and Taste.** Can a busy reader get the ask in twenty seconds. Is every number sourced. If not, it is not ready.
 
@@ -203,7 +205,7 @@ Paper is the cheapest place to discover that you have not yet decided what you w
 - Use it for: broadening the risk set, challenging your scoring, surfacing second-order risks, structuring the register.
 - Never hand it: the impact judgment, the scoring rationale, owner assignment, the call on whether residual risk is acceptable.
 
-**Who Signs.** The risk owner, with a reviewer.
+**Who Signs.** The risk owner, with a named reviewer.
 
 **Plate and Taste.** Test the analysis against a known past incident. If it would not have caught that, it is not done.
 

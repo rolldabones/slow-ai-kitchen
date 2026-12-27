@@ -21,7 +21,7 @@ source: "Enterprise AI Architecture Primer, Appendix F"
 | M4 to M8 | Identity and entitlement model; knowledge layer with ingest, freshness and deletion | Knowledge assistant at full corpus with entitlements enforced, 400 users | Entitlement tested by adversarial retrieval. Deletion demonstrated across derived artifacts | Data owner |
 | M7 to M11 | Control layer with defined failure behavior; human review patterns; escalation | Contract review assistant pilot, 24 reviewers | Pre-registered thresholds met. Kill criterion not triggered | General Counsel |
 | M10 to M14 | Operating model: named owners, support path, incident process, change gates | Contract review assistant, wave one | Adoption gates by segment. Reviewer load inside the revised capacity band | Function head |
-| M12 to M16 | Enablement capability: curricula, champion network funded, internal credential | Waves two and three; configurer population licensed | Segment parity or an explicit accepted exception | Human resources with program |
+| M12 to M16 | Enablement capability: curricula, champion network funded, internal credential | Waves one and two; configurer population licensed | Segment parity or an explicit accepted exception | Human resources with program |
 | M14 to M18 | Portability and exit: second-provider evaluation, migration rehearsal, decommissioning plan | Regulated use case enters design, not build | Migration rehearsed on a real workload. Exit cost and duration stated | Chief Information Officer |
 
 ```

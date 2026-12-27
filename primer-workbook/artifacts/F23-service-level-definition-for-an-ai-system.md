@@ -16,7 +16,7 @@ source: "Enterprise AI Architecture Primer, Appendix F"
 
 | Indicator | Objective | Measured how | Measurement lag | Consequence of breach |
 | --- | --- | --- | --- | --- |
-| Availability | 99.5% monthly, pass-through of the provider minus our own | Gateway success rate | Seconds | Incident, and the disclosure that this is pass-through |
+| Availability | 99.5% monthly, pass-through: the provider's availability less our own downtime | Gateway success rate | Seconds | Incident, and the disclosure that this is pass-through |
 | Latency, time to first token | p95 under 2.5 seconds where a human is waiting | Per request at the gateway | Seconds | Investigate. Report p50, p90, p95, p99 separately, never a mean |
 | Latency, end to end | p95 under 40 seconds, segmented by task class and turn count | Per run | Seconds | A p99 that doubles with a flat p50 is a retry loop or a non-converging agent |
 | Throughput | 260 cases in the peak month, about 13 per working day, with rate-limit headroom of 40% | Gateway | Seconds | Capacity review |

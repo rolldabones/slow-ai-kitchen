@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.24.0 | 2026-12-27 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.24.1 | 2026-12-28 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
 A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, seven derivation modules and Lean AI. It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
@@ -70,7 +70,7 @@ A 12-step governed AI methodology for professional work, from individual task di
 
 **A business owner, architect or finance reviewer asking what it costs.** Read [lean-ai.md](./lean-ai.md): the cost of one accepted outcome measured with the records the Consultant Workbook already has, and the pilot that a savings claim needs. The rest is in [Lean AI: Plan, Book, Tiny Servants and Evidence](./lean-ai/README.md): the finished book, *Slow AI, Lean AI*, the plan it was written under and one sample workflow, specified and not run.
 
-**A reader who wants the derivations.** Read the seven derivation modules: [karpathys-kitchen.md](./karpathys-kitchen.md) (the principles derived from the technology's mechanisms), [newtons-kitchen.md](./newtons-kitchen.md) (the three doctrines as three laws of consequential motion), [coetzees-kitchen.md](./coetzees-kitchen.md) (the epistemics of the working session), [mondrians-kitchen.md](./mondrians-kitchen.md) (the doctrines and the GRCnext™ primitives seen as one composition, and the twelve steps as the method of reaching it), [wiszowatys-kitchen.md](./wiszowatys-kitchen.md) (a software architect's six-part practical reference set against the steps and gates, and the page it does not have) [my-kitchen.md](./my-kitchen.md) (the author's own place and its names: listening before naming, and what lies beneath a name) and [who-will-do-the-cooking.md](./who-will-do-the-cooking.md) (an actual kitchen, read through the Netflix series *Cooked*: what is handed on, what is lost with it and who answers for the meal). They change no step, gate, role or principle.
+**A reader who wants the derivations.** Read the seven derivation modules: [karpathys-kitchen.md](./karpathys-kitchen.md) (the principles derived from the technology's mechanisms), [newtons-kitchen.md](./newtons-kitchen.md) (the three doctrines as three laws of consequential motion), [coetzees-kitchen.md](./coetzees-kitchen.md) (the epistemics of the working session), [mondrians-kitchen.md](./mondrians-kitchen.md) (the doctrines and the GRCnext™ primitives seen as one composition, and the twelve steps as the method of reaching it), [wiszowatys-kitchen.md](./wiszowatys-kitchen.md) (a software architect's six-part practical reference set against the steps and gates, and the page it does not have), [my-kitchen.md](./my-kitchen.md) (the author's own place and its names: listening before naming, and what lies beneath a name) and [who-will-do-the-cooking.md](./who-will-do-the-cooking.md) (an actual kitchen, read through the Netflix series *Cooked*: what is handed on, what is lost with it and who answers for the meal). They change no step, gate, role or principle.
 
 **A reader who has finished the method.** Follow the coda sign to [coda.md](./coda.md), *Coda: An Ode to Tom Sawyer*: the closing passage, on who the method needs the reader to be. It changes no step, gate, role or principle.
 
@@ -229,9 +229,9 @@ The method uses two distinct role sets at two different levels. Task roles gover
 |---|---|---|
 | AI Owner | Accountable for AI-assisted outcomes within a specific function; carries organizational rather than task-specific accountability | Approver and Owner |
 | AI Operator | Trained and authorized to use specific tools at specific risk tiers within their function | Builder |
-| Executive Sponsor | The named executive at the top of the escalation chain; bears organizational liability for the deployment program | None; this role exists only at scale |
+| Executive Sponsor | The named executive at the top of the escalation chain; accountable for the deployment program | None; this role exists only at scale |
 
-In a small team, one person may hold multiple task roles. In a larger team, they should be distinct. In every context, the Owner cannot be the AI.
+In a small team, one person may hold multiple task roles, except in Tier 3 work, where the Reviewer, the Approver and the Owner are distinct. In a larger team, they should be distinct. In every context, the Owner cannot be the AI.
 
 ---
 
@@ -247,7 +247,7 @@ State the task clearly before work begins. Identify the objective, audience, bus
 
 ### Step 2: Mise en Place *(Gate 1: Definition of Done)*
 
-Translate the task into 3 to 7 observable pass/fail tests. These are the acceptance criteria for the work. They should cover substance, usability, constraints and sign-off. Setting these before AI is used ensures the finish line is human-defined, not machine-generated.
+Translate the task into 3 to 7 observable pass/fail tests (1 to 3 for Tier 1 work). These are the acceptance criteria for the work. They should cover substance, usability, constraints and sign-off. Setting these before AI is used ensures the finish line is human-defined, not machine-generated.
 
 Typical checks: accurate enough for intended use; tailored to the intended audience; within scope; supported by evidence or logic; includes owner and review path; fit for release or action.
 
@@ -400,6 +400,7 @@ If you want to know whether Slow AI Kitchen was properly applied, use this test:
 - [ ] AI was used in a bounded way
 - [ ] a human owner was identified
 - [ ] the deliverable was tested before reliance
+- [ ] a named human made and recorded the release decision
 - [ ] the outcome was reviewed after use
 
 For organizational deployment, add:
@@ -625,7 +626,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.24.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.24.1. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -647,8 +648,8 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.24.0 (2026-12-27)**.
-Minor release: Cooking at Home, Take-Out, Delivery & Vending Machines v1.3.0 and Consultant Workbook v1.5.0, with corrections. From 1 January 2027 the Kitchen is maintained, not extended.
+Current version: **v3.24.1 (2026-12-28)**.
+Patch release: corrections, and the authorization forms ask for the care due and for an exit the model cannot change. From 1 January 2027 the Kitchen is maintained, not extended.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 
 ---

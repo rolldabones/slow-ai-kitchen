@@ -81,6 +81,6 @@ SYSTEM / function / wave / dates
 | Configurers | Change a prompt asset within the change gate | Workshop | 1 day | Licensed to configure |
 | Managers | Read the funnel by segment, resist usage targets | Briefing | 60 minutes | None |
 
-**These four are the audiences a single wave has to enable, not the whole curriculum. 7.4 is the authority and names seven**, adding the executive, the power user and the control owner, each with its own objective and format. A wave plan that covers only these four has deferred three audiences rather than decided it does not need them, and the control owner is the one most often left deferred permanently.
+**These four are the audiences a single wave has to enable, not the whole curriculum. 7.4 is the authority and names seven**, adding the executive, the power user, the builder and the control owner, each with its own objective and format. The configurer is not one of the seven and comes from the capability ladder of 7.5. A wave plan that covers only these four has deferred four audiences rather than decided it does not need them, and the control owner is the one most often left deferred permanently.
 
 **Final Liability rests with the Human.**
