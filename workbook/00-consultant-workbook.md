@@ -13,19 +13,21 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.5.1 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see [License](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md#license-and-attribution)) |
+| v1.5.2 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see [License](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md#license-and-attribution)) |
 
 > **Five sources of this workbook were archived on 26 November 2026.** [The Definition of Done](https://github.com/rolldabones/definition-of-done), the [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool), the [AI GRC Copilot](https://github.com/rolldabones/AI-GRC-Copilot), the [GRC method](https://github.com/rolldabones/grc) and the [AI GRC Master List of Questions](https://github.com/rolldabones/AI-GRC-Master-List-of-Questions) are dated editions from that day and receive no corrections, legal ones included. The first three carry an instrument whose last test was not accepted. Use each as a dated reference, check its statements of law against a current primary source, and read its output yourself; [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md) lists what is maintained.
 
 **For:** consultants and Client delivery teams running a 30-day initial engagement on one priority workflow for a named business owner. The canonical method is the [README](https://github.com/rolldabones/slow-ai-kitchen/blob/main/README.md); this workbook adds a delivery sequence, working records, measurement rules and a fictional teaching case.
+
+**Amendment, 28 December 2026 (KST), v1.5.2.** The resource register names the version of DOCTRINE.md that W10 follows, and the amendments run newest first. No worksheet changes.
+
+**Amendment, 28 December 2026 (KST), v1.5.1.** W10 asks for the care due and for an exit held outside the model's control, as DOCTRINE.md v1.3.0 does. Day 10 records each operator's training before the rehearsal. W02 records a candidate that needs no AI without scoring it. A fifth archived source is named. No worksheet is added.
 
 **Amendment, 24 December 2026 (KST), v1.5.0.** W02 sorts each candidate's steps into rule, judgment and language work before scoring, asks which jurisdictions a Yes covers and records one of four dispositions, a refusal among them. W12 gains the shadow run. W17 states the basis of every benefit figure. W20 says what lighter review requires and revisits the written procedure. The interview guide asks about earlier attempts. Authorship and production names the source of the sorting in W02, of the shadow run and of the two changes to W20. The joints in Why one workflow and thirty days are credited to Cook Ding. Two slips are corrected: W01 is drafted at kickoff and signed on day 5, as the calendar has it, and a missing comma in W19. No gate, tier, role or principle changes; W01 to W24A keep their headings, so inbound anchors resolve.
 
 **Amendment, 18 October 2026 (KST), v1.4.0.** The workbook can now be run cold. Six delivery instruments are added: a thirty-day calendar, a discovery interview guide, a benefit scale for workflow selection, a defect severity scale, a synthetic case kit and a sponsor report. Every working record, W01 to W24A, carries a Done when line. W13 states that a model's review of its own output is not Gate 6, as the README does. The worked case's effort table uses W16's five categories; its totals are unchanged, and the rows that combined categories (manual preparation with production; review with final approval in both methods) are divided between the categories they now span. The resource register is re-verified on 18 October 2026. Links to other files in this repository are now absolute, so they resolve from the derived parts. Each section is also published as a derived part under [workbook/](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/README.md). No gate, tier, role or principle changes; W01 to W24A keep their headings, so inbound anchors resolve.
 
 **Amendment, 17 October 2026 (KST), v1.3.0.** The doctrine paragraph copies the short forms of DOCTRINE.md section 8, so Final Liability carries the canon's three attributes and no others; the resource register is re-verified against the released versions of 17 October 2026 and names the GRC Workbook's release tiering as it states it; seven headings and labels regain the hyphens and commas a conversion stripped. No record, gate or measurement rule changes.
-
-**Amendment, 28 December 2026 (KST), v1.5.1.** W10 asks for the care due and for an exit held outside the model's control, as DOCTRINE.md v1.3.0 does. Day 10 records each operator's training before the rehearsal. W02 records a candidate that needs no AI without scoring it. A fifth archived source is named. No worksheet is added.
 
 **Final Liability rests with the Human.**
 

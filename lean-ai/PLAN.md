@@ -140,6 +140,7 @@ Lean AI was worked out by trying things and letting some of them go. This table 
 | 24 December 2026 | The module, v0.5.3, and the pilot protocol, v0.3.2: a material defect in an outcome released under an authorization is an escape too, counted apart. The module's result against Proposition 5 as above. Both on the author's rulings of this day | slow-ai-kitchen v3.22.0 |
 | 27 December 2026 | The module, v0.6.0, after DOCTRINE.md v1.3.0 and as an exception to the closing: how much care is due, what an accepted risk may and may not cover, and practice rule 4, which allows a named kind of irreversible act inside a bounded class. The book is unchanged. On the author's rulings of this day | slow-ai-kitchen v3.24.0 |
 | 28 December 2026 | Corrections: the module, v0.6.1, the pilot protocol, v0.3.3, and one passage in each of the opening note and Chapters 3 and 4 of the book. An accepted risk is the management body's decision, and it does not cover an owner who has lost one of the three attributes. On the author's rulings of this day | slow-ai-kitchen v3.24.1 |
+| 28 December 2026 | Corrections: the module, v0.6.2, this folder's README and one sentence of Chapter 2 of the book, which counts qualifiers and not cases | slow-ai-kitchen v3.24.2 |
 
 ## The author's oversight log
 

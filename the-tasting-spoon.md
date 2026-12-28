@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.2 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.3 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -22,7 +22,7 @@ Founder, GRC Solutions Korea
 
 **Amendment, 24 December 2026 (KST), v1.0.1.** Section V says that the recall requirement of its worked example is that of a first trial. The worked conclusion no longer calls the bearing model's Requirement 1 supported on a lower bound below it, and loses a date that conflicted with its 90-day window. The elements of Informed Intent take the canon's words.
 
-**Amendment, 28 December 2026 (KST), v1.0.2.** A declared trigger, the Switch it throws and an Exit are told apart, as GRCnext™ Copilot defines them.
+**Amendment, 28 December 2026 (KST), v1.0.2 and v1.0.3.** The drift table names the section its steps belong to. A declared trigger, the Switch it throws and an Exit are told apart, as GRCnext™ Copilot defines them.
 
 **Scope note.** This module does not alter any step, gate, tier, role, rule or principle of the core method. It introduces no new gate, no new discipline and no new doctrine. It is a reference for Gate 6 (Verification and Validation), whose rule stands as written: the Reviewer checks against something outside the model, and a model's review of its own output does not pass the gate. The counterparty-screening and bearing-failure examples are constructed and continue from [Know Your Ingredients](./know-your-ingredients.md); neither is a Client matter.
 
@@ -297,7 +297,7 @@ Assurance is time-indexed. Evidence gathered on one date supports a claim only f
 | Context | Distribution of context labels against the ODD; share of out-of-scope inputs | The population moves outside the evidence-supported ODD |
 | Integrity | Version and configuration of model, pipeline, prompts and policy | A silent change makes the system different from the one tested |
 
-| Drift type | What changed | Response | Re-enter at step |
+| Drift type | What changed | Response | Re-enter Section II at step |
 |---|---|---|---|
 | Data drift | Inputs shift; the input-outcome relation holds | Refresh the test set; retrain within scope | 5 |
 | Concept drift | The input-outcome relation changes | Re-label; revisit zones and thresholds | 4, then 5 and 6 |

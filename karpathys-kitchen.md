@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.2.3 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.2.4 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -22,7 +22,7 @@ Founder, GRC Solutions Korea
 
 > **Amendment, 23 November 2026 (KST), v1.2.2.** The note on the blogs names microgpt as the one post since 2024 on the original blog, read against the karpathy.github.io and Bear blog indexes on 23 November 2026 (KST). No derivation or quotation changes.
 >
-> **Amendment, 28 December 2026 (KST), v1.2.3.** The link notes say which links came after the check of 24 August 2026. Two phrases are made clear. No derivation or quotation changes.
+> **Amendment, 28 December 2026 (KST), v1.2.3 and v1.2.4.** The Liability layer names Step 6 beside Steps 9 and 12, because the owner is confirmed there. The link notes say which links came after the check of 24 August 2026. Two phrases are made clear. No derivation or quotation changes.
 
 > **Attribution and independence.** This module is an independent reading of Andrej Karpathy's published work. He has no involvement in it, has not reviewed it and does not endorse it. The governance conclusions drawn from his work are the author's own and should not be attributed to him. The title is descriptive of the subject and signals no association, affiliation, sponsorship or endorsement.
 
@@ -721,7 +721,7 @@ The sequence is important.
 
 Governance begins before the prompt and ends after the output.
 
-These five layers are not a second structure standing beside the method. They are the method read at a different altitude. Intent is Step 1 and Step 2 (Gate 1). Boundary is Step 4 (Gate 3) and Step 5 (Gate 4). Authority is Step 6 (Gate 5) at task level and Steps 10 and 11 (Gates 8 and 9) at organizational level. Evidence is Step 3 (Gate 2), the human baseline, and Step 8 (Gate 6), which verifies against it. Liability is Step 9 (Gate 7) and Step 12 (Gate 10). Step 7 does not appear here because it is production work rather than a governance layer; with Step 1 it is one of the two steps the method marks as having no gate.
+These five layers are not a second structure standing beside the method. They are the method read at a different altitude. Intent is Step 1 and Step 2 (Gate 1). Boundary is Step 4 (Gate 3) and Step 5 (Gate 4). Authority is Step 6 (Gate 5) at task level and Steps 10 and 11 (Gates 8 and 9) at organizational level. Evidence is Step 3 (Gate 2), the human baseline, and Step 8 (Gate 6), which verifies against it. Liability is Step 6 again, where the owner is confirmed, Step 9 (Gate 7) and Step 12 (Gate 10). Step 7 does not appear here because it is production work rather than a governance layer; with Step 1 it is one of the two steps the method marks as having no gate.
 
 ---
 
@@ -796,7 +796,7 @@ I would approach the curriculum in three passes.
 
 ### The short pass
 
-If you have one hour rather than thirty, read these three in this order. They are short, they are recent and between them they carry most of what a governance reader needs.
+If you have one hour rather than thirty, read these three in this order. They are short and between them they carry most of what a governance reader needs.
 
 1. Verifiability: https://karpathy.bearblog.dev/verifiability/
 2. Vibe coding MenuGen: https://karpathy.bearblog.dev/vibe-coding-menugen/

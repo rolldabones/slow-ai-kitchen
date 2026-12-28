@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.1 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.2 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -100,7 +100,7 @@ The post named three moments in that work.
 
 Each sentence points at the right doctrine, and none goes as far as the doctrine does. A post may compress. A module that compresses has to say where the compression stops.
 
-**Before.** "Say what you mean" is the purpose element of Informed Intent, the same element Section I found in Define the Dish. The doctrine is wider: Informed Intent: no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets the five authorizer conditions. Saying what you mean supplies the first of those four elements. It is not yet authority to act, a boundary on the action or a way out of it, and it says nothing about whether the person saying it meets the five authorizer conditions: Knowledge, Evidence, Authority, Time, Permission. In the method, Steps 1 and 2 write down what the task is for, who owns it and what done means before anything is produced. For Tier 3 work the controls add an explicit escalation path and a remediation or rollback plan; at the scale of a single task, that is where the instrument's last two elements are found.
+**Before.** "Say what you mean" is the purpose element of Informed Intent, the same element Section I found in Define the Dish. The doctrine is wider: Informed Intent: no AI system acts without prior authorization stating its purpose, authority, boundaries and exit, given by a human who meets the five authorizer conditions. Saying what you mean supplies the first of those four elements. It is not yet authority to act, a boundary on the action or a way out of it, and it says nothing about whether the person saying it meets the five authorizer conditions: Knowledge, Evidence, Authority, Time, Permission. In the method, Steps 1 and 2 write down what the task is for, who owns it and what done means before anything is produced. For Tier 3 work the controls add an explicit escalation path and a remediation or rollback plan; at the scale of a single task, that is where the instrument's last two elements are written down most fully.
 
 **During.** "Go slowly enough to follow the line" is the sentence most likely to be misread, and DOCTRINE.md section 1 anticipates the misreading: **Slow AI** is not a speed limit. Slow AI: AI that cannot be governed, explained and audited is not deployed; the three tests are conjunctive, and the doctrine is a precondition, not a speed limit. The reading that survives is this. A line that nobody followed cannot be explained, because no one can say why it went where it went; and a drawing whose making left no record cannot be audited. Following the line is how a single piece of work is made to pass the tests of explanation and audit. The pace is a means. The three tests are the doctrine. In the method, the gates from Step 3 to Step 8 are where the tests are made to hold for one piece of work.
 

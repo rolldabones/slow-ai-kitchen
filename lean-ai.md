@@ -12,11 +12,11 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v0.6.1 | 2026-12-28 (KST) | Closed to additions: documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
+| v0.6.2 | 2026-12-28 (KST) | Closed to additions: documentary and retrospective checks only, no enterprise pilot run | CC BY-NC-SA 4.0 |
 
 **Final Liability rests with the Human.**
 
-> **Status: closed to additions, as at 28 December 2026 (KST).** It closed on 24 December 2026. This module was first issued at v0.1.0. From v0.5.3 an error of fact is corrected if one is found, and nothing is added. There is one exception: v0.6.0, of 27 December 2026 (KST), follows DOCTRINE.md v1.3.0 on the author's ruling, and v0.6.1, of the next day, corrects what that version left out of line with it. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), at v0.2.0, 25 November 2026 (KST), at v0.3.0 and v0.3.1, 29 November 2026 (KST), at v0.3.2, 4 December 2026 (KST), at v0.4.0, 6 December 2026 (KST), at v0.5.0, 16 December 2026 (KST), at v0.5.1, 21 December 2026 (KST), and at v0.5.2, 23 December 2026 (KST), that evidence is unchanged. It is unchanged at v0.5.3, at v0.6.0 and at v0.6.1 as well.
+> **Status: closed to additions, as at 28 December 2026 (KST).** It closed on 24 December 2026. This module was first issued at v0.1.0. From v0.5.3 an error of fact is corrected if one is found, and nothing is added. There is one exception: v0.6.0, of 27 December 2026 (KST), follows DOCTRINE.md v1.3.0 on the author's ruling, and v0.6.1 and v0.6.2, of the next day, correct what that version left out of line with it and four small slips. The documentary and retrospective checks described in [What the present evidence establishes](#9-what-the-present-evidence-establishes) were completed and rerun on 15 November 2026 (KST). No enterprise pilot has been run, and no saving is established. A savings claim needs a pilot run under [lean-ai/pilot-protocol.md](./lean-ai/pilot-protocol.md) and reported whatever its result. At v0.1.1, 17 November 2026 (KST), at v0.2.0, 25 November 2026 (KST), at v0.3.0 and v0.3.1, 29 November 2026 (KST), at v0.3.2, 4 December 2026 (KST), at v0.4.0, 6 December 2026 (KST), at v0.5.0, 16 December 2026 (KST), at v0.5.1, 21 December 2026 (KST), and at v0.5.2, 23 December 2026 (KST), that evidence is unchanged. It is unchanged at every version since, to v0.6.2.
 
 > **Scope note.** This module adds an economic operating practice to the Kitchen. It adds no doctrine, step, gate, tier, role or rule. The [doctrine canon](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) governs, and where a formulation below and DOCTRINE.md differ, DOCTRINE.md controls. No claim of novelty or of exclusive ownership of the term "Lean AI" is made.
 
@@ -49,6 +49,8 @@ Founder, GRC Solutions Korea
 **Amendment, 27 December 2026 (KST), v0.6.0.** On the author's rulings of the same day, after DOCTRINE.md v1.3.0, as an exception to the closing of 24 December. Section 4 gains How much care is due and says what an accepted risk may and may not cover. Practice rule 4 allows a named kind of irreversible act inside a bounded class. No measure or figure changes, and no saving is established.
 
 **Amendment, 28 December 2026 (KST), v0.6.1.** Corrections. An accepted risk is the management body's alone, in advance and on the record. Practice rule 4 asks why an irreversible act may proceed without approval of each one. Cases released under an authorization are reported apart. No measure or figure changes, and no saving is established.
+
+**Amendment, 28 December 2026 (KST), v0.6.2.** Four slips. The Owner's Ledger as a script is not planned, as the plan says; the status line covers every version; one worksheet and one date are corrected. No measure or rule changes.
 
 ## Purpose and boundary
 
@@ -84,7 +86,7 @@ Use existing records rather than creating a parallel paperwork system.
 | Interpret results | W17 Results and business value | Report cost per accepted outcome with acceptance rates and total expenditure |
 | Change and release | W20; Kitchen Gates 6 and 7 | Re-evaluate every materially changed configuration |
 | Preserve continuity | F22; W21; RedCap-00 provider exit drill (archived edition) | Rehearse loss of eligibility and an economic exit |
-| Learn from operation | Service Record; W18 and W24a | Record where apparent savings moved work or risk to someone else |
+| Learn from operation | Service Record; W18 and W24A | Record where apparent savings moved work or risk to someone else |
 
 The [Consultant Workbook](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md) is the source of record for W15 to W17 and their measurement rules. The [Enterprise AI Architecture Primer](https://github.com/rolldabones/slow-ai-kitchen/blob/main/enterprise-ai-architecture-primer.md) is the source of record for the architecture and cost guidance. Split files are reading aids, not independent authorities to ingest and count again.
 
@@ -232,7 +234,7 @@ The measures of this section and of section 5 are read together on one page: a l
 | Acceptance | What did the owner stand behind, and did it hold? | Accepted, refused, abandoned and unresolved; escapes found; cost per accepted outcome and per relied-upon outcome | Section 4; [Escapes and the relied-upon outcome](#escapes-and-the-relied-upon-outcome) |
 | Flow | Did work wait for the owner? | Oversight load D / O against the ceiling of 0.8; items waiting; the wait | [The owner as a queue](#the-owner-as-a-queue) |
 
-The time column is Drucker's record [DR1], kept for one owner. The ledger is fourth on the Servants' [slate](./lean-ai/tiny-servants/README.md#the-slate), to be built as a script with no model in it.
+The time column is Drucker's record [DR1], kept for one owner. The ledger is fourth on the Servants' [slate](./lean-ai/tiny-servants/README.md#the-slate), as a script with no model in it. The script is not planned.
 
 **The illustration again, as a ledger.** The month above, on one page. Initial review and correction are counted here as detection and final approval as acceptance. That simplifies: W16's categories are mostly, not wholly, one or the other.
 
@@ -459,6 +461,6 @@ Use the Service Record to identify who gained time and who inherited more work. 
 - [E1] [GRCnext™ prompt evaluation cases](https://github.com/rolldabones/GRCnext-Copilot/blob/main/tests/prompt-evaluation-cases.md), R2 of 27 October 2026, and associated run manifests and transcripts. The captured inventory and the calculations are under [lean-ai/evidence/](./lean-ai/README.md).
 - [Kitchen method](https://github.com/rolldabones/slow-ai-kitchen/blob/main/README.md); [F24](https://github.com/rolldabones/slow-ai-kitchen/blob/main/primer-workbook/artifacts/F24-cost-model-and-unit-economics-sheet.md); [W15](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/30-w15-measurement-protocol.md); [W16](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/31-w16-case-observation-record.md); [W17](https://github.com/rolldabones/slow-ai-kitchen/blob/main/workbook/32-w17-results-and-business-value.md); [Service Record](https://github.com/rolldabones/slow-ai-kitchen/blob/main/service-record.md); [Take-Out](https://github.com/rolldabones/slow-ai-kitchen/blob/main/take-out-delivery-and-vending-machines.md).
 - [Computational Drafting](https://github.com/rolldabones/computational-drafting); [Definition of Done: Trade-Offs](https://github.com/rolldabones/definition-of-done/blob/main/05-trade-offs.md); [GRCnext™ methodology](https://github.com/rolldabones/GRCnext-Copilot/blob/main/methodology/method-and-logic.md).
-- [*The Boundary and the Limit: Effectiveness, Lean AI and the Theory of the Governed Firm*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md), working paper, version 1.5, 17 November 2026, corrected 24 December 2026: the theory behind this module, why its unit is the accepted outcome (its Section 4), the arithmetic of the owner's hours (its Section 8) and why the power to stop comes before economy (its Section 9). On the theory, the paper governs.
+- [*The Boundary and the Limit: Effectiveness, Lean AI and the Theory of the Governed Firm*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md), working paper, version 1.5, 17 November 2026, corrected 24 and 28 December 2026: the theory behind this module, why its unit is the accepted outcome (its Section 4), the arithmetic of the owner's hours (its Section 8) and why the power to stop comes before economy (its Section 9). On the theory, the paper governs.
 
 **Final Liability rests with the Human.**

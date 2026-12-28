@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.2 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.3 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -18,7 +18,7 @@ Founder, GRC Solutions Korea
 
 > **Amendment, 23 November 2026 (KST), v1.0.1.** Section VII and Where the Reference Lands in the Method state that Step 6 confirms the owner named at Step 1, as the method does, and the license note says that short phrases are paraphrased and no passage is quoted at length. No gate, step or doctrine is added.
 >
-> **Amendment, 28 December 2026 (KST), v1.0.2.** A Switch is an authorized action and not the condition that triggers it. The link for the GRCnext™ primitives goes to GRCnext-Copilot.
+> **Amendment, 28 December 2026 (KST), v1.0.2 and v1.0.3.** Section I says which elements of Informed Intent the reference reaches. A Switch is an authorized action and not the condition that triggers it. The link for the GRCnext™ primitives goes to GRCnext-Copilot.
 
 > **License.** The text of this module is licensed under Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0). Suggested attribution: "Wiszowaty's Kitchen by Son-U Michael Paik, GRC Solutions Korea, licensed under CC BY-NC-SA 4.0." The book read here is the work of its author and publisher and is excluded from this grant. It is summarized, not reproduced; short phrases are paraphrased; no passage is quoted at length.
 
@@ -59,7 +59,7 @@ The method this repository carries was written from the governance side of that 
 
 Part One of the reference begins before architecture does. It begins with Five Whys, the Toyota practice of asking why until the stated problem gives way to the real one. An architect who accepts the first statement of a problem builds a correct solution to the wrong thing. So does a lawyer who drafts to the first statement of a Client's wish.
 
-From the real problem comes the Purpose Statement, and the reference is strict about what it may contain: why the system exists and for whom, with the measure by which success will be known. It may not contain what the system does or how. I called this **Informed Intent** by another name when I first read it, and that is a quarter right. The doctrine's instrument has four elements: purpose, authority, boundaries, exit. The Purpose Statement is the first of the four, stated the way the doctrine wants it, in terms that do not presuppose the solution and with a measure a later reviewer can apply. The method's Step 1, Define the Dish, asks the same question in the kitchen's vocabulary, and Gate 1, the Definition of Done at Step 2, is where the measure of success is written down before anything is produced. The other three elements will come up as the reference proceeds. One of them never does.
+From the real problem comes the Purpose Statement, and the reference is strict about what it may contain: why the system exists and for whom, with the measure by which success will be known. It may not contain what the system does or how. I called this **Informed Intent** by another name when I first read it, and that is a quarter right. The doctrine's instrument has four elements: purpose, authority, boundaries, exit. The Purpose Statement is the first of the four, stated the way the doctrine wants it, in terms that do not presuppose the solution and with a measure a later reviewer can apply. The method's Step 1, Define the Dish, asks the same question in the kitchen's vocabulary, and Gate 1, the Definition of Done at Step 2, is where the measure of success is written down before anything is produced. Of the other three elements, boundaries will come up as the reference proceeds. Authority never does.
 
 Part One then splits requirements. Functional requirements are what the system must do. They are buildable, testable and confirmable. Non-functional requirements are what the system must be, and here the reference makes an observation that belongs in every governance program: a non-functional requirement is present in every decision or absent everywhere. It is never ticked off. Security, auditability and explainability are not features that ship in a release. They are properties that either pervade the design or do not exist. A compliance checklist that treats them as items to be completed has misunderstood what kind of thing they are.
 

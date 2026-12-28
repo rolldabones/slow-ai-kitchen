@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.2.3 | 2026-12-28 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
+| v1.2.4 | 2026-12-28 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see the license note below) |
 
 **Final Liability rests with the Human.**
 
@@ -342,7 +342,7 @@ A practical plan has people in it. This is the usual division. Adjust it by agre
 | **Checker** | Compares each result with its source, and can refuse it | A third analyst |
 | **Challenger** | Looks for what is wrong with the recommendation | A colleague of the consultant's from outside the project |
 
-One person may hold two of these jobs. Nobody checks or challenges their own work.
+One person may hold two of these jobs. In high-stakes work, which the method calls Tier 3, the Owner, the Checker and the person who approves the release must be three different people. Nobody checks or challenges their own work.
 
 **Then, who brings what.**
 
@@ -477,7 +477,7 @@ Do this before any AI touches the work. If it is written afterwards, it will des
 **Then do this:**
 
 1. Take the three real examples. Ask the person who does the work what is wrong with the worst one. Write down what they say. That is your first test.
-2. Write five to ten tests. Make one of them a case where the right answer is to do nothing, to decline or to ask a person.
+2. Write three to seven tests. Make one of them a case where the right answer is to do nothing, to decline or to ask a person.
 3. Separate the mistakes you can live with from the ones you cannot. List the second kind by name.
 4. Time the work as it is done today, on real cases, before anything changes. You cannot measure this later.
 5. Choose one main measure, and pair it with the one that would show you had only moved the trouble. If you measure how fast summaries are written, count how many come back as well. A shorter queue at one desk can hide a longer one at the next.

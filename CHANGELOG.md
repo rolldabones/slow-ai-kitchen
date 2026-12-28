@@ -2,6 +2,17 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.24.2 (2026-12-28)
+
+Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction. No step, gate, tier or role is added or varied.
+
+- **`the-front-of-house.md`** v1.2.4: a Definition of Done takes three to seven tests, as the method says, and not five to ten; in Tier 3 work the Owner, the Checker and the person who approves the release are three people.
+- **`karpathys-kitchen.md`** v1.2.4: the Liability layer names Step 6, where the owner is confirmed, and the short pass no longer calls its three readings recent. **`know-your-ingredients.md`** v1.0.3: the owner is confirmed at Step 6 and named at Step 1. **`my-kitchen.md`** v1.0.2: every authorization has boundaries and an exit, and not only Tier 3 work.
+- **`mondrians-kitchen.md`** v1.0.5, **`wiszowatys-kitchen.md`** v1.0.3 and **`the-tasting-spoon.md`** v1.0.3: one sentence, one label and one table heading that did not describe what they point to.
+- **`consultant-workbook.md`** v1.5.2: the resource register names the version of DOCTRINE.md that W10 follows; the amendments run newest first. Its derived parts follow.
+- **`lean-ai.md`** v0.6.2, `lean-ai/README.md` and Chapter 2 of the book: the Owner's Ledger script is not planned, the folder describes finished work as finished, and ten is a count of qualifiers and not of cases. **`coda.md`** v1.0.2: a citation date.
+- README, `CITATION.cff` and the version lines of the Primer and its workbook to v3.24.2. The Primer's text does not change.
+
 ## v3.24.1 (2026-12-28)
 
 Patch release, on Michael Paik's rulings of 28 December 2026 (KST) after a full read of the twelve repositories that are not archived. No step, gate, tier or role is added or varied. A further December release, on his instruction of the same day.

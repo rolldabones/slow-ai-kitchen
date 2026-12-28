@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.4 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.5 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -218,7 +218,7 @@ The module adds no discipline and no gate. It supplies a picture of the method a
 
 **The recomposition** is the Feast. Step 10 (Plan the Menu) is the registry of planes the organization has authorized. Step 11 (Staff the Brigade) is the set of hands permitted to touch them. Step 12 (Run the Event) is the review cycle in which the composition is tested, and ten Service Records trigger a method review, which is the organization's own scroll to decompose.
 
-**The method of arriving** in Section VIII is the twelve steps in their existing order, read as observation, decomposition, composition, authorship and recomposition. It changes no step, gate, role or principle.
+**The method of arriving** in Section VIII is the twelve steps, grouped and read as observation, decomposition, composition, authorship and recomposition. It changes no step, gate, role or principle.
 
 ---
 
@@ -252,7 +252,7 @@ This module is part of the rolldabones ecosystem, mapped in [ECOSYSTEM.md](https
 - [karpathys-kitchen.md](./karpathys-kitchen.md): the technical warrant: the method derived from the mechanisms of the technology.
 - [newtons-kitchen.md](./newtons-kitchen.md): the conceptual warrant: the three doctrines as three laws of consequential motion. Newton's Kitchen governs the motion; this module governs the picture the motion must leave behind.
 - [coetzees-kitchen.md](./coetzees-kitchen.md): the epistemic warrant, and the source of the two disciplines, Return to Source and Cognitive Provenance, that the provenance note above applies to this module itself.
-- [origami-method](https://github.com/rolldabones/origami-method): the workflow-design discipline named in Section X as the second way people are taught to compose.
+- [origami-method](https://github.com/rolldabones/origami-method) (archived edition): the workflow-design discipline named in Section X as the second way people are taught to compose.
 - [README.md](./README.md): the canonical method this module serves. Every other file defers to it.
 
 ---

@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.2 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.3 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -22,7 +22,7 @@ Founder, GRC Solutions Korea
 
 **Amendment, 24 December 2026 (KST), v1.0.1.** The statement of Informed Intent takes the canon's words, and one sentence names the training algorithm and the model it speaks of.
 
-**Amendment, 28 December 2026 (KST), v1.0.2.** Final Liability attaches to the named owner who has all three attributes, and not to whoever sets a threshold.
+**Amendment, 28 December 2026 (KST), v1.0.2 and v1.0.3.** The owner is confirmed, and not first named, at Step 6. Final Liability attaches to the named owner who has all three attributes, and not to whoever sets a threshold.
 
 **Scope note.** This module does not alter any step, gate, tier, role, rule or principle of the core method. It introduces no new gate, no new discipline and no new doctrine. It is a reference for Gate 3 (Socio-Technical Context): the questions it adds are ways of answering the questions Step 4 already asks. The two running examples, counterparty screening at a steel exporter and bearing-failure prediction on a merchant fleet, are constructed; neither is a Client matter. The same two examples run through [The Tasting Spoon](./the-tasting-spoon.md), the companion module for Step 8.
 
@@ -309,7 +309,7 @@ Post hoc explanations can be gamed. Slack and co-authors built a scaffold that k
 
 - **Step 4 (Read the Kitchen), Gate 3.** The context and risk map is incomplete until the system has been taken apart into the parts above. The four questions and the checklist are how the team gets there.
 - **Step 5 (Apply Heat), Gate 4.** Bounded AI use presupposes knowing what the AI is connected to. An agent's tools and credentials are its bounds.
-- **Step 6 (Name the Chef de Partie), Gate 5.** The owner of the threshold and of each write tool is named here.
+- **Step 6 (Name the Chef de Partie), Gate 5.** The owner of the threshold and of each write tool, named at Step 1, is confirmed here.
 - **Step 8 (Taste Before Service), Gate 6.** Everything this module identifies as a configuration item is what [The Tasting Spoon](./the-tasting-spoon.md) tests and what a change re-opens.
 - **Step 10 (Plan the Menu), Gate 8.** The supply-chain map and the six vendor questions feed the authorized tool registry.
 
