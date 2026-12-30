@@ -649,7 +649,7 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 ## Changelog
 
 Current version: **v3.25.0 (2026-12-30)**.
-Patch release: corrections after a second reading of v3.24.1, which made the authorization forms ask for the care due and for an exit the model cannot change. From 1 January 2027 the Kitchen is maintained, not extended.
+Minor release: Lean AI and the Consultant Workbook follow section 4.1 of DOCTRINE.md v1.4.0, on what review has been catching and what comes before it is reduced. From 1 January 2027 the Kitchen is maintained, not extended.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 
 ---
