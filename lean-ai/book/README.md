@@ -16,7 +16,7 @@ Founder, GRC Solutions Korea
 
 **Final Liability rests with the Human.**
 
-> **Status: finished, 24 December 2026 (KST).** The book reports no measurement of any firm by its author, and no saving is established. The author has read and ruled on the whole, and the five tests on the [first page](00-what-this-book-is.md) are met; the [plan](../PLAN.md) records each one. An error of fact is corrected if one is found. Nothing is added.
+> **Status: finished, 24 December 2026 (KST).** The book reports no measurement of any firm by its author, and no saving is established. The author has read and ruled on the whole, and the five tests on the [first page](00-what-this-book-is.md) are met; the [plan](../PLAN.md) records each one. An error of fact is corrected if one is found. Nothing is added, with one exception: on 30 December 2026 (KST) Chapters 3 and 4 each gained one passage and one row, after section 4.1 of DOCTRINE.md v1.4.0, on the author's ruling of the same day.
 
 > **Scope note.** The book explains a practice. It adds no doctrine, step, gate, tier, role or rule. The [doctrine canon](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) governs on doctrine, the working paper [*The Boundary and the Limit*](https://github.com/rolldabones/AI-Governance-Academy/blob/main/the-boundary-and-the-limit.md) on the theory and the module [Lean AI](../../lean-ai.md) on the practice. No claim of novelty or of exclusive ownership of the term "Lean AI" is made; the paper's Section 9.2 records earlier uses of it.
 

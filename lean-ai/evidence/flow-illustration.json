@@ -1,7 +1,8 @@
 {
   "date": "2026-12-06 (KST)",
   "status": "invented and illustrative figures; arithmetic only; not a measurement",
-  "source": "lean-ai.md v0.4.0 and lean-ai/ledger-exercise.md",
+  "amended": "2026-12-30 (KST)",
+  "source": "lean-ai.md v0.4.0, amended at v0.7.0, and lean-ai/ledger-exercise.md",
   "formulas": {
     "cost per relied-upon outcome": "(case-processing cost + escapes x cost per escape) / outcomes accepted",
     "wait (Kingman)": "rho / (1 - rho) x (ca^2 + cs^2) / 2 x review time; ca^2 = 1 random stream, 4 batched; cs^2 = 1",
@@ -17,6 +18,14 @@
       "cost per relied-upon outcome": "80.75",
       "rise over the accepted figure": "44.8%",
       "rise from a fivefold model price": "23.3%"
+    },
+    "lean-ai.md, What the review caught": {
+      "material defects caught before acceptance": "3",
+      "escapes found": "1",
+      "detection, minutes": "150",
+      "detection, priced": "210.00",
+      "cost per escape": "200.00",
+      "the caught defects at the price of an escape": "600.00"
     },
     "lean-ai.md, The owner as a queue": {
       "reviews a day": "10",
@@ -48,7 +57,9 @@
       "cost per relied-upon outcome": "80.75",
       "oversight load": "1.14",
       "planning ceiling": "0.8",
-      "share of review minutes that was detection": "83.3%"
+      "share of review minutes that was detection": "83.3%",
+      "material defects caught before acceptance": "3",
+      "material defects known, caught and escaped": "4"
     },
     "lean-ai.md, Drawing work at the owner's rate": {
       "drafts a day": "30",

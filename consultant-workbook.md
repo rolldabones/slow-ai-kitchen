@@ -10,11 +10,13 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.5.2 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see [License](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md#license-and-attribution)) |
+| v1.5.3 | 2026-12-30 (KST) | Final | CC BY-NC-SA 4.0 (see [License](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md#license-and-attribution)) |
 
 > **Five sources of this workbook were archived on 26 November 2026.** [The Definition of Done](https://github.com/rolldabones/definition-of-done), the [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool), the [AI GRC Copilot](https://github.com/rolldabones/AI-GRC-Copilot), the [GRC method](https://github.com/rolldabones/grc) and the [AI GRC Master List of Questions](https://github.com/rolldabones/AI-GRC-Master-List-of-Questions) are dated editions from that day and receive no corrections, legal ones included. The first three carry an instrument whose last test was not accepted. Use each as a dated reference, check its statements of law against a current primary source, and read its output yourself; [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md) lists what is maintained.
 
 **For:** consultants and Client delivery teams running a 30-day initial engagement on one priority workflow for a named business owner. The canonical method is the [README](https://github.com/rolldabones/slow-ai-kitchen/blob/main/README.md); this workbook adds a delivery sequence, working records, measurement rules and a fictional teaching case.
+
+**Amendment, 30 December 2026 (KST), v1.5.3.** W10 says what the authorization states about a person whose intervention the care due depends on, and W20 says what comes before review is reduced, as section 4.1 of DOCTRINE.md v1.4.0 does. No worksheet is added.
 
 **Amendment, 28 December 2026 (KST), v1.5.2.** The resource register names the version of DOCTRINE.md that W10 follows, and the amendments run newest first. No worksheet changes.
 
@@ -850,7 +852,7 @@ Informed Intent has two limbs. Both are required and they answer different quest
 
 **The instrument: what the authorization must contain**
 
-Four elements, all required. Purpose: the specific action, workflow and version, linked to W03 and W08. Authority: on whose authority the action proceeds, with the W04 record. Boundaries: tool and data (W06), users, outputs, permitted decisions, limits and the care due: what is checked, by whom or by what, how deeply and how often, with the reasons. Exit: expiry, retraction conditions and the practical path to a lower tier, manual work or shutdown (W20, W21), held outside the model's control. An authorization missing its exit is not an authorization.
+Four elements, all required. Purpose: the specific action, workflow and version, linked to W03 and W08. Authority: on whose authority the action proceeds, with the W04 record. Boundaries: tool and data (W06), users, outputs, permitted decisions, limits and the care due: what is checked, by whom or by what, how deeply and how often, with the reasons. Where that care depends on a person stepping in, state what the person needs to know, what evidence, authority and time the person will have and that stopping in good faith carries no penalty. Exit: expiry, retraction conditions and the practical path to a lower tier, manual work or shutdown (W20, W21), held outside the model's control. An authorization missing its exit is not an authorization.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -1293,7 +1295,7 @@ Approve specified change, reject, defer or retract. Record residual risk, condit
 
 Approver/date __________  Independent reviewer/date __________  W10 reference __________
 
-No silent increase in operating tier or workflow scope. Reading a sample in place of every output raises the operating tier. Agree in advance, in writing, what evidence would justify it and what result restores full review. Outputs nobody read still need a named human's release in W13. Retraction requires a named decision-maker and a practical path to a lower tier, manual work or shutdown.
+No silent increase in operating tier or workflow scope. Reading a sample in place of every output raises the operating tier. Agree in advance, in writing, what evidence would justify it and what result restores full review. Results obtained under full review do not justify less of it by themselves ([DOCTRINE.md, section 4.1](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#41-the-conditions-of-accountability)): run the lighter review in shadow beside the full one first (W12), and record the material defects that only the full one caught. The record describes the arrangement and is not used to measure anyone. Outputs nobody read still need a named human's release in W13. Retraction requires a named decision-maker and a practical path to a lower tier, manual work or shutdown.
 
 ## W21 Stop and fallback exercise
 
@@ -1636,7 +1638,7 @@ The resources below anchor the workbook. Sources are cited by name throughout; v
 | --- | --- | --- |
 | [Slow AI Kitchen](https://github.com/rolldabones/slow-ai-kitchen/blob/main/README.md) (this repository) | Moves with this repository; the README controls | Canonical 12 steps, 10 gates, roles, risk tiers, workshop and the five institutional pillars |
 | [Service Record](https://github.com/rolldabones/slow-ai-kitchen/blob/main/service-record.md) (this repository) | Moves with this repository | One-page close-out after Gate 7; required Tier 3, recommended Tier 2, optional Tier 1 |
-| [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) | v1.2.0, 17 October 2026; W10 follows v1.3.0, 27 December 2026 | Normative statement of Slow AI, Informed Intent (two limbs) and Final Liability, with the short forms (section 8) |
+| [DOCTRINE.md](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md) | v1.2.0, 17 October 2026; W10 and W20 follow v1.4.0, 30 December 2026 | Normative statement of Slow AI, Informed Intent (two limbs) and Final Liability, with the short forms (section 8) |
 | [Definition of Done](https://github.com/rolldabones/definition-of-done) | v1.2.5, 18 October 2026; archived 26 November 2026 at v1.4.3 | Human definition and confirmation of done; four lenses for material factors |
 | [GRC Workbook](https://github.com/rolldabones/grc-workbook) | v4.3.3, 18 October 2026 | Operating cycle, the authorizer's five conditions (Module 10), release tiering from observation to autonomous operation (recorded here as the operating tier), accountability, oversight and continuing governance |
 | [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool) | v1.4.0, 18 October 2026; archived 26 November 2026 at v1.6.2 | Assessment design, evidence states (Requested, Provided, Verified, Not verified), testing, monitoring and decision records |

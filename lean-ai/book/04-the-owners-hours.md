@@ -106,6 +106,8 @@ And because the notes have become cheap, the business asks for 360.
 
 The strongest objection is that the page measures the wrong thing. Hours are easy to count and judgment is not. An owner with ten spare hours and no feel for the work is under no load at all and is no control either. The paper says so in its own list of limits: the arithmetic counts hours and not competence. I have no fix for that inside the arithmetic. The word doing the work is "qualified", and Chapter 8 is about where qualified people come from when the routine work that used to form them is delegated.
 
+Keeping them qualified has a price, and it belongs on the page. Give the panda a second standing hour, to write a proposal by hand and to read a few drafts before he sees what the checks found. At 28 proposals a week he now owes 8.8 hours, a load of 0.88. To come back under the ceiling he takes 24. Keeping his judgment costs the firm four proposals a week, and until now this chapter had not charged for it.
+
 The other objection comes from my own desk. I once ran the legal team of a group of companies and tried three times to quit. The third time, the chairman held my hand and asked me to join him for "one more trip". I left that afternoon and did not get home for three months. The deputy I had recruited for headquarters, to hold the fort, was alarmed by the volume, breadth, depth and speed of the work. We talked often by phone. I told him to deal with what he could, when he could, one thing at a time. The shit would go on raining from the sky, but one can bring an umbrella.
 
 The work was less a punch list than ping pong. You swatted a problem back so that you could deal with the next one, for now. The page in this chapter is a punch list. It counts an item once and lets it go. Where the work comes back over the net, every return is another item, and N has to count them all.
@@ -126,6 +128,7 @@ Fill in the page for one workflow and the busiest week of the last month. Use re
 | Acceptance has a floor below which errors rise | Hypothesis | Nothing that shows a floor. One supplier's test shows approvals getting worse as a session goes on (Phillippi 2026) |
 | Sort work by how bad an error would be and by whether it can be undone, before it arrives | Method, untested | This chapter; Learned Hand's three things, by analogy, in Chapter 2 |
 | One context at a time, and a servant sized to one sitting | Practice, n = 1 | The author's own desk |
+| The hours that keep an owner qualified are standing hours, and they cost items | Arithmetic, on an assumed hour; that they must be provided is doctrine | The page above; [DOCTRINE.md, section 4.1](https://github.com/rolldabones/rolldabones/blob/main/DOCTRINE.md#41-the-conditions-of-accountability) |
 | Work that comes back counts each time it returns | Method, from experience, n = 1 | The author's own desk |
 | Hours removed are capacity and not cash until someone decides what they do | Others' point, with invented figures | Jones; the Ledger exercise |
 | Even arrivals and protected blocks of reading | Recommendation, untested | Drucker and the queue, joined |

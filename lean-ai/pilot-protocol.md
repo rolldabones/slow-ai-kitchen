@@ -1,6 +1,6 @@
 # Lean AI: Prospective Pilot Protocol
 
-**Slow AI Kitchen · companion to [Lean AI](../lean-ai.md) · v0.3.3 · 2026-12-28 (KST) · not yet run**
+**Slow AI Kitchen · companion to [Lean AI](../lean-ai.md) · v0.4.0 · 2026-12-30 (KST) · not yet run**
 
 This is a ready-to-complete extension of Kitchen W15 to W17, not a record of a pilot already run. No Client facts, thresholds, observations or approval have been filled in by inference. A field marked Unknown is a field the Client's named owner must complete.
 
@@ -13,6 +13,8 @@ This is a ready-to-complete extension of Kitchen W15 to W17, not a record of a p
 **Amendment, 24 December 2026 (KST), v0.3.2.** On the author's ruling of the same day, section 3b says that a material defect in an outcome released under an authorization is an escape too, counted apart. Nothing else changes.
 
 **Amendment, 28 December 2026 (KST), v0.3.3.** On the author's ruling of the same day, outcomes released under an authorization are a disposition and a row of the result set, and an accepted risk is the management body's, with its limit stated. The two last adversarial cases stand in the order their notes give. Nothing else changes.
+
+**Amendment, 30 December 2026 (KST), v0.4.0.** On the author's ruling of the same day, after section 4.1 of DOCTRINE.md v1.4.0: one case field, the material defects caught before acceptance, and what step 9 may and may not conclude about reducing review. Nothing else changes.
 
 ## 1. Charter before data collection
 
@@ -52,7 +54,9 @@ Use one case record, one or more attempt records and separately allocated overhe
 
 ### Case fields
 
-`case_id`, `pair_id`, `workflow_id`, `owner`, `method`, `difficulty_stratum`, `operator`, `reviewer`, `input_hash`, `configuration_id`, `dod_version`, `start_timestamp`, `release_timestamp`, `preparation_minutes`, `production_minutes`, `review_minutes`, `correction_and_fallback_minutes`, `approval_minutes`, `first_pass_accepted`, `final_disposition`, `defect_severity`, `mandatory_gate_pass`, `release_evidence`, `audit_sampled`, `escape_found`, `escape_cost`, `measurement_status`.
+`case_id`, `pair_id`, `workflow_id`, `owner`, `method`, `difficulty_stratum`, `operator`, `reviewer`, `input_hash`, `configuration_id`, `dod_version`, `start_timestamp`, `release_timestamp`, `preparation_minutes`, `production_minutes`, `review_minutes`, `correction_and_fallback_minutes`, `approval_minutes`, `first_pass_accepted`, `defects_caught_before_acceptance`, `final_disposition`, `defect_severity`, `mandatory_gate_pass`, `release_evidence`, `audit_sampled`, `escape_found`, `escape_cost`, `measurement_status`.
+
+`defects_caught_before_acceptance` counts the material defects that the review found and had corrected. It describes the workflow and is not used to measure the reviewer.
 
 Allowed final dispositions: accepted, released under an authorization, refused, abandoned, unresolved. A control test may pass because a request was refused; record that in the control-test result, not as a fictional completed service outcome. The comparison specification defines whether a particular triage disposition is the service's intended accepted outcome before the run.
 
@@ -114,7 +118,7 @@ If the audit was not run, the cost per relied-upon outcome is reported as not me
 6. Reconcile usage with billing and case IDs. Investigate unmatched or missing records.
 7. Calculate pooled cost per accepted outcome and paired differences with uncertainty. Preserve difficult-case and refusal results separately. Report total expenditure as well as unit cost.
 8. Conduct the authorized stop and fallback exercise. For an external action, reconcile its actual state before any retry.
-9. Decide retain, revise, defer or retire. A candidate failing a mandatory requirement cannot win on its cost result.
+9. Decide retain, revise, defer or retire. A candidate failing a mandatory requirement cannot win on its cost result. A result obtained under full review does not support a lighter one: before review is reduced, run the comparison in shadow of the module's [What the review caught](../lean-ai.md#what-the-review-caught).
 10. Recheck actuals at the existing operational review and record drift, volume growth and reviewer workload.
 11. At the interval fixed in the charter, audit the sample of accepted outcomes under section 3b. Record each escape and its cost, and report the cost per relied-upon outcome beside the cost per accepted outcome.
 

@@ -2,11 +2,12 @@
 
 Standard library only. No sources, no network, no model call. Rewrites evidence/flow-illustration.json
 and exits 1 if any figure a page displays does not reproduce or is absent from its own subsection.
-It covers four subsections of the module (Escapes and the relied-upon outcome; The owner as a queue;
+It covers five subsections of the module (Escapes and the relied-upon outcome; What the review caught; The owner as a queue;
 The Owner's Ledger; Drawing work at the owner's rate) and the worked example of ledger-exercise.md.
 The figures show arithmetic: the cost of escaped defects, queueing (Little, Kingman), a release rule
 and one owner's ledger. They are not a measurement. First drafted on 1 December 2026 against the
-proposal in proposals/; from v0.4.0 it checks the module, as oversight.py and amdahl.py do.
+proposal in proposals/; from v0.4.0 it checks the module, as oversight.py and amdahl.py do. From v0.7.0
+it also covers What the review caught, and the ledger carries the defects caught before acceptance.
 """
 import json
 import re
@@ -95,6 +96,19 @@ ledger_fig = {
     'share of review minutes that was detection': pct(D(detection) / (detection + approval)),
 }
 
+# 4a. What the review caught, on the same month: 3 material defects before acceptance, 1 escape after it.
+caught = 3
+ledger_fig['material defects caught before acceptance'] = str(caught)
+ledger_fig['material defects known, caught and escaped'] = str(caught + escapes)
+caught_fig = {
+    'material defects caught before acceptance': str(caught),
+    'escapes found': str(escapes),
+    'detection, minutes': str(detection),
+    'detection, priced': str(q(detection * D('1.40'))),
+    'cost per escape': str(q(cost_per_escape)),
+    'the caught defects at the price of an escape': str(q(caught * cost_per_escape)),
+}
+
 # 5. The exercise: a second invented month, hours unless marked.
 notes, by_hand_min, prep_min = 240, 30, 5
 det_min, acc_min, exc_share, exc_min, upkeep = 6, 2, D('0.10'), 20, 4
@@ -153,6 +167,7 @@ module = MODULE.read_text(encoding='utf-8')
 exercise = EXERCISE.read_text(encoding='utf-8') if EXERCISE.exists() else ''
 checks = [
     ('lean-ai.md, Escapes and the relied-upon outcome', escape_fig, section(module, '### Escapes and the relied-upon outcome')),
+    ('lean-ai.md, What the review caught', caught_fig, section(module, '### What the review caught')),
     ('lean-ai.md, The owner as a queue', queue_fig, section(module, '### The owner as a queue')),
     ('lean-ai.md, The Owner\'s Ledger', ledger_fig, section(module, '### The Owner\'s Ledger')),
     ('lean-ai.md, Drawing work at the owner\'s rate', rope_fig, section(module, '### Drawing work at the owner\'s rate')),
@@ -169,7 +184,8 @@ for name, figs, body in checks:
 result = {
     'date': '2026-12-06 (KST)',
     'status': 'invented and illustrative figures; arithmetic only; not a measurement',
-    'source': 'lean-ai.md v0.4.0 and lean-ai/ledger-exercise.md',
+    'amended': '2026-12-30 (KST)',
+    'source': 'lean-ai.md v0.4.0, amended at v0.7.0, and lean-ai/ledger-exercise.md',
     'formulas': {
         'cost per relied-upon outcome': '(case-processing cost + escapes x cost per escape) / outcomes accepted',
         'wait (Kingman)': 'rho / (1 - rho) x (ca^2 + cs^2) / 2 x review time; ca^2 = 1 random stream, 4 batched; cs^2 = 1',

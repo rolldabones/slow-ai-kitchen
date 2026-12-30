@@ -2,6 +2,17 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.25.0 (2026-12-30)
+
+Minor release: Lean AI and the Consultant Workbook follow DOCTRINE.md v1.4.0, section 4.1, on Michael Paik's ruling of 30 December 2026 (KST). No step, gate, tier or role is added or varied. A further December release, on the same ruling.
+
+- **`lean-ai.md`** v0.7.0, as a second exception to its closing: What the review caught, one line in the Owner's Ledger, a comparison in shadow before review is reduced and the hours that keep an owner able to judge. The five propositions are unchanged.
+- **`lean-ai/pilot-protocol.md`** v0.4.0: one case field and one limit on step 9.
+- **The book**, Chapters 3 and 4: one passage and one row each. Chapter 3 records that Elish was read in full.
+- **`lean-ai/tools/flow.py`** and **`week.py`** recompute the new figures. `lean-ai/README.md`, the book's README and `lean-ai/PLAN.md` record the change.
+- **`consultant-workbook.md`** v1.5.3, W10 and W20: what the authorization states about a person whose intervention the care due depends on, and what comes before review is reduced. Its derived parts follow.
+- README, `CITATION.cff` and the version lines of the Primer and its workbook to v3.25.0. The Primer's text does not change.
+
 ## v3.24.2 (2026-12-28)
 
 Patch release, after a second reading of the day's earlier release, on Michael Paik's instruction of 28 December 2026 (KST). Corrections only. A further December release, on the same instruction. No step, gate, tier or role is added or varied.

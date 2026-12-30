@@ -62,6 +62,13 @@ f['week'] = {
     'reviews ahead at a load of 0.80': str(q(reviews_ahead(O * D('0.8')), '0.1')),
     'reviews ahead after eight are declined': str(q(reviews_ahead(d2), '1')),
 }
+# A second standing hour, to keep the panda able to judge.
+d3 = hours(28, A, '0.125', T, S + 1)
+k3 = int(capacity(O * D('0.8'), A, '0.125', T, S + 1))
+f['competence'] = {
+    'hours at 28 with a second standing hour': str(q(d3, '0.1')), 'load at 28 with a second standing hour': str(q(d3 / O)),
+    'K at the ceiling with a second standing hour': str(k3),
+}
 f['capacity'] = {
     # whole proposals: a part of one cannot be accepted
     'K at the start': str(int(capacity(O, A, '0.25', T, S))),
@@ -151,7 +158,8 @@ SHOWN = {
                      'load after eight are declined', 'load with no corrections at all',
                      'reading hours after the brief and the check', 'reviews ahead after the brief and the check',
                      'reviews ahead at a load of 0.80', 'reviews ahead after eight are declined']),
-           ('capacity', ['K at the start', 'K at the ceiling of 0.8', 'K after, at the ceiling'])],
+           ('capacity', ['K at the start', 'K at the ceiling of 0.8', 'K after, at the ceiling']),
+           ('competence', None)],
     '05': [('rope', None)],
     '07': [('update', None)],
 }
