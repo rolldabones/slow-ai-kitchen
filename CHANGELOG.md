@@ -2,6 +2,14 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.26.0 (2026-12-31)
+
+Minor release: one companion for the workshop, on Michael Paik's instruction of 31 December 2026 (KST). No step, gate, tier, role or rule is added or varied. A further December release, on the same instruction, and the last addition before the Kitchen is maintained and not extended.
+
+- **`the-workshop-pack.md`** v1.0.0, new: a checklist for each of the ten gates, marked by tier; a facilitator guide to the full day and the half day; step and role cards to print. It restates README.md, which controls.
+- **`README.md`**: the pack in Repository Contents, in How to Use This Repository and in The Workshop.
+- README, `CITATION.cff` and the version lines of the Primer and its workbook to v3.26.0. The Primer's text does not change.
+
 ## v3.25.1 (2026-12-31)
 
 Patch release: a same-day correction of one statement of law. No step, gate, tier or role is added or varied. A further December release, on Michael Paik's instruction of 31 December 2026 (KST).

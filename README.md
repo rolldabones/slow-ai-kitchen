@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v3.25.1 | 2026-12-31 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
+| v3.26.0 | 2026-12-31 (KST, Korea Standard Time) | Final | CC BY-NC-SA 4.0 (see [License](#license)) |
 
 A 12-step governed AI methodology for professional work, from individual task discipline through organizational deployment and institutional program governance, with the Enterprise AI Architecture Primer, seven derivation modules and Lean AI. It includes risk tiers, role architecture, a workshop guide and an addendum on sustained AI governance, risk management and compliance (GRC). It is built on one principle.
 
@@ -60,7 +60,7 @@ A 12-step governed AI methodology for professional work, from individual task di
 
 **A professional learning on your own, where work does not yet allow it.** Read [Cooking at Home](#addendum-cooking-at-home).
 
-**A team lead or trainer.** Run [The Workshop](#the-workshop). Load one of the sample kitchen prompts as the operating prompt for the exercise.
+**A team lead or trainer.** Run [The Workshop](#the-workshop) with [The Workshop Pack](./the-workshop-pack.md). Load one of the sample kitchen prompts as the operating prompt for the exercise.
 
 **A function or program owner.** Read [The Feast](#the-feast) and [Your Restaurant](#addendum-your-restaurant), then start the tool registry at Step 10. The [restaurant resources](./restaurant-resources.md) file collects the referenced standards; the [workforce AI literacy bridge](./federal-workforce-literacy-bridge.md) aligns the method with the U.S. Department of Labor's AI Literacy Framework (TEN 07-25).
 
@@ -98,6 +98,7 @@ A 12-step governed AI methodology for professional work, from individual task di
 | [who-will-do-the-cooking.md](./who-will-do-the-cooking.md) | Standalone module, the last one: chewing, bread, fermentation and The Community Kitchen, taken in the order of Michael Pollan's Netflix series *Cooked* and set against the steps and gates, with five limits of the comparison | You want the whole argument in one kitchen, or a way to ask what a firm loses when it hands its judgment on |
 | [know-your-ingredients.md](./know-your-ingredients.md) | Reference module for Step 4: what an AI system is made of (model and system, thresholds and review, generative harnesses, retrieval, agents and tool connections, the supply chain), the risks generative systems add, explanations and documentation as evidence, red flags and a Step 4 checklist | You are mapping an AI system at Gate 3 and need to know what is inside it |
 | [the-tasting-spoon.md](./the-tasting-spoon.md) | Reference module for Step 8: turning a use case into requirements with a metric, a zone and a threshold; validity; the test plan; intervals and paired comparisons with a runnable worked example; robustness; benchmarks; red teaming; monitoring and re-validation; reading a vendor's test report | You are the Reviewer at Gate 6 for an AI system, or reading someone else's test report |
+| [the-workshop-pack.md](./the-workshop-pack.md) | Companion to the workshop: a pass or fail checklist for each of the ten gates, a facilitator guide to the full day and the half day with a question for each step, and step and role cards to print; adds no rule | You are running the workshop, or you want to test a piece of work against the gates |
 | [service-record.md](./service-record.md) | One-page close-out of a single service, written by the named owner within a day of release; ten records trigger a method review (Step 12) | You have released a service and are closing it out, or you are refining the method against records rather than recollection |
 | [the-front-of-house.md](./the-front-of-house.md) | Handbook for a Client and a consultant to use together: twelve practical sections from the problem page to the handover, the four honest answers, the thirty days, teaching the people who do the work, reading the numbers, fees and contracts, six figures and nine pages to copy, one of them for a demonstration | You are about to plan AI work with someone else, from either side of the table |
 | [consultant-workbook.md](./consultant-workbook.md) | One Workflow, Thirty Days: the delivery instrument for a bounded engagement, with cadence, calendar, six instruments and twenty-six working records with Done when lines | You are delivering the method to a Client as a bounded engagement, or training the consultants who will |
@@ -520,6 +521,8 @@ A properly run workshop ends with eleven tangible artifacts:
 
 Teams leave with evidence of a process, not just slides. In a Consultant Workbook engagement the task brief, DoD checklist, first-pass notes and validated final artifact are W03, W08, W09 and W13 of [consultant-workbook.md](./consultant-workbook.md); the context and risk map is W03 and W05, the accountability record W04, the post-action review W18, the tool registry entry W06, the brigade role assignment matrix W04 (roles) and the audit and review cycle design W18 (cadence), as the Workbook's Exercise 4 records them; the AI-assisted draft is the work product W13 verifies and has no record of its own.
 
+The gate checklists, the facilitator guide and the cards to print are in [The Workshop Pack](./the-workshop-pack.md).
+
 ### Facilitator Principles
 
 Do not reward speed alone. Reward clear framing, good constraints, quality of review, the ability to spot weak outputs and the willingness to reject plausible but unfit AI output.
@@ -626,7 +629,7 @@ Entries marked archived edition are dated editions that receive no corrections; 
 
 ## How to Cite
 
-> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.25.1. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
+> Paik, Son-U Michael. *Slow AI Kitchen: Method and Workshop Guide*, v3.26.0. GRC Solutions Korea, 2026. https://github.com/rolldabones/slow-ai-kitchen
 
 A machine-readable citation is in [CITATION.cff](CITATION.cff).
 
@@ -648,8 +651,8 @@ Full license text: https://creativecommons.org/licenses/by-nc-sa/4.0/
 
 ## Changelog
 
-Current version: **v3.25.1 (2026-12-31)**.
-Patch release: a correction of law in Know Your Ingredients, on which providers of general-purpose AI models owe documentation to downstream system providers under the EU AI Act. From 1 January 2027 the Kitchen is maintained, not extended.
+Current version: **v3.26.0 (2026-12-31)**.
+Minor release: The Workshop Pack, with checklists for the ten gates, a facilitator guide and cards to print. From 1 January 2027 the Kitchen is maintained, not extended.
 The full version history is in [CHANGELOG.md](./CHANGELOG.md).
 
 ---
