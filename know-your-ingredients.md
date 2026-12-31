@@ -10,7 +10,7 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.0.3 | 2026-12-28 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
+| v1.0.4 | 2026-12-31 (KST) | Final | CC BY-NC-SA 4.0 (see the license convention below) |
 
 **Final Liability rests with the Human.**
 
@@ -23,6 +23,8 @@ Founder, GRC Solutions Korea
 **Amendment, 24 December 2026 (KST), v1.0.1.** The statement of Informed Intent takes the canon's words, and one sentence names the training algorithm and the model it speaks of.
 
 **Amendment, 28 December 2026 (KST), v1.0.2 and v1.0.3.** The owner is confirmed, and not first named, at Step 6. Final Liability attaches to the named owner who has all three attributes, and not to whoever sets a threshold.
+
+**Amendment, 31 December 2026 (KST), v1.0.4.** A same-day correction. Section X said, without qualification, that providers of general-purpose AI models must give documentation to downstream system providers. It now states the free and open-source exception of Article 53(2) and the later date in Article 111(3) for models already on the market. Read that day in the consolidated text of 27 July 2026, Articles 53 and 111.
 
 **Scope note.** This module does not alter any step, gate, tier, role, rule or principle of the core method. It introduces no new gate, no new discipline and no new doctrine. It is a reference for Gate 3 (Socio-Technical Context): the questions it adds are ways of answering the questions Step 4 already asks. The two running examples, counterparty screening at a steel exporter and bearing-failure prediction on a merchant fleet, are constructed; neither is a Client matter. The same two examples run through [The Tasting Spoon](./the-tasting-spoon.md), the companion module for Step 8.
 
@@ -247,7 +249,7 @@ Most organizations run someone else's model, so evidence, access and failure mod
 - Upstream updates change behavior with no change by the deployer. Ask whether the model version is pinned and what notice the provider gives before retiring one.
 - Many products share a few upstream providers, so one upstream fault hits many deployers at once.
 - Legal and other professional AI products sit on the same underlying models and share their limits, whatever the packaging.
-- Under the EU AI Act, providers of general-purpose AI models must give downstream system providers documentation sufficient to understand the model's capabilities and limits (Article 53(1)(b) and Annex XII). That is the statutory hook for a document request.
+- Under the EU AI Act, providers of general-purpose AI models must give downstream system providers documentation sufficient to understand the model's capabilities and limits (Article 53(1)(b) and Annex XII). That is the statutory hook for a document request, with two limits. The duty does not apply to a model released under a free and open-source license that meets the conditions of Article 53(2), unless the model poses systemic risk. The provider of a model placed on the market before 2 August 2025 has until 2 August 2027 to comply (Article 111(3)).
 
 **Six questions for any AI tool or vendor:** what data, and from where; which tasks it assists or automates; how outputs are reviewed; whether it keeps learning from inputs; what transparency it offers about how it works; what biases or risks it carries. A supplier that has not considered the risks is a red flag, and the burden then shifts to the buyer.
 
@@ -321,7 +323,7 @@ Post hoc explanations can be gamed. Slack and co-authors built a scaffold that k
 
 Read on 17 December 2026 (KST) in the respects this module relies on.
 
-- Regulation (EU) 2024/1689 (AI Act), [consolidated text of 27 July 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727): Article 3(1), Article 53(1)(b) and Annex XII; [Official Journal text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689) for Recital 12.
+- Regulation (EU) 2024/1689 (AI Act), [consolidated text of 27 July 2026](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:02024R1689-20260727): Article 3(1), Article 53(1)(b) and Annex XII, with Articles 53(2) and 111(3) read on 31 December 2026 (KST); [Official Journal text](https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401689) for Recital 12.
 - European Commission, [guidelines on the definition of an AI system](https://digital-strategy.ec.europa.eu/en/library/commission-publishes-guidelines-ai-system-definition-facilitate-first-ai-acts-rules-application) (not binding).
 - OECD, [Recommendation of the Council on Artificial Intelligence, OECD/LEGAL/0449](https://legalinstruments.oecd.org/en/instruments/OECD-LEGAL-0449).
 - NIST, [AI Risk Management Framework 1.0, Appendix B](https://airc.nist.gov/airmf-resources/airmf/appendices/app-b-how-ai-risks-differ-from-traditional-software-risks/); [NIST AI 600-1, Generative AI Profile](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf); [NIST AI 100-2 E2025, Adversarial Machine Learning](https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf). The two NIST PDFs, which do not display in a browser, were read in full text from copies downloaded from these addresses the same day.

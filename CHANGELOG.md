@@ -2,6 +2,13 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.25.1 (2026-12-31)
+
+Patch release: a same-day correction of one statement of law. No step, gate, tier or role is added or varied. A further December release, on Michael Paik's instruction of 31 December 2026 (KST).
+
+- **`know-your-ingredients.md`** v1.0.4, Section X: the duty of providers of general-purpose AI models to give documentation to downstream system providers (EU AI Act, Article 53(1)(b)) was stated without its limits. It does not apply to free and open-source models that meet Article 53(2) and pose no systemic risk, and models placed on the market before 2 August 2025 have until 2 August 2027 (Article 111(3)). Read in the consolidated text of 27 July 2026.
+- README, `CITATION.cff` and the version lines of the Primer and its workbook to v3.25.1. The Primer's text does not change.
+
 ## v3.25.0 (2026-12-30)
 
 Minor release: Lean AI and the Consultant Workbook follow DOCTRINE.md v1.4.0, section 4.1, on Michael Paik's ruling of 30 December 2026 (KST). No step, gate, tier or role is added or varied. A further December release, on the same ruling.
