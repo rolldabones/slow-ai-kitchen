@@ -2,6 +2,16 @@
 
 All notable changes to the Slow AI Kitchen repository. Versions apply to the repository as a whole; README.md carries the current version in its title block. Prior versions are superseded, never silently overwritten.
 
+## v3.26.1 (2027-01-02)
+
+Patch release: how the repository speaks of its own use, on Michael Paik's instruction of 2 January 2027 (KST). No step, gate, tier, role or rule is added or varied.
+
+- **`README.md`**: a short form under the title block. The Kitchen belongs to a body of work that is in use with Clients and still changing; use is not proof. It links to the account's one statement.
+- **`lean-ai.md`** v0.7.1, **`lean-ai/pilot-protocol.md`** v0.4.1 and **`lean-ai/README.md`**: they say that no pilot result is published here, and no longer whether a pilot has been run. No saving is claimed and no figure changes.
+- **The five propositions** are called a work in progress in `lean-ai.md` section 9, the book's README and Chapter 9. They are still hypotheses, no test of them is published and their wording does not change.
+- **`consultant-workbook.md`** v1.5.4, with its first derived part, and **`lean-ai/tiny-servants/README.md`**: an instrument whose test was not accepted is called a prototype, as ACCEPTANCE.md v1.3.0 does.
+- README, `CITATION.cff` and the version lines of the Primer and its workbook to v3.26.1. The Primer's text does not change.
+
 ## v3.26.0 (2026-12-31)
 
 Minor release: one companion for the workshop, on Michael Paik's instruction of 31 December 2026 (KST). No step, gate, tier, role or rule is added or varied. A further December release, on the same instruction, and the last addition before the Kitchen is maintained and not extended.

@@ -38,7 +38,7 @@ The test is the author's: "AI should take busywork away from the Human, not manu
 1. **Specified.** The card; the definition of done as pass or fail cases with literal, synthetic inputs; a first pass by hand on those cases; the service ticket where tools are used. No instruction text ships at this stage, so nothing is yet an instrument.
 2. **Run.** The instruction text and any script; a tests file with its critical cases named; one logged run, with the ledger filled from it; the status under [ACCEPTANCE.md](https://github.com/rolldabones/rolldabones/blob/main/ACCEPTANCE.md), stated here and in the account's instrument table.
 
-A Servant that fails its run ships as not accepted, with its failures disclosed, and the failed run stays in the record.
+A Servant that fails its run ships as a prototype, with its failures disclosed, and the failed run stays in the record.
 
 ## The slate
 

@@ -10,11 +10,13 @@ Founder, GRC Solutions Korea
 
 | Version | Date | Status | License |
 |---|---|---|---|
-| v1.5.3 | 2026-12-30 (KST) | Final | CC BY-NC-SA 4.0 (see [License](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md#license-and-attribution)) |
+| v1.5.4 | 2027-01-02 (KST) | Final | CC BY-NC-SA 4.0 (see [License](https://github.com/rolldabones/slow-ai-kitchen/blob/main/consultant-workbook.md#license-and-attribution)) |
 
-> **Five sources of this workbook were archived on 26 November 2026.** [The Definition of Done](https://github.com/rolldabones/definition-of-done), the [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool), the [AI GRC Copilot](https://github.com/rolldabones/AI-GRC-Copilot), the [GRC method](https://github.com/rolldabones/grc) and the [AI GRC Master List of Questions](https://github.com/rolldabones/AI-GRC-Master-List-of-Questions) are dated editions from that day and receive no corrections, legal ones included. The first three carry an instrument whose last test was not accepted. Use each as a dated reference, check its statements of law against a current primary source, and read its output yourself; [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md) lists what is maintained.
+> **Five sources of this workbook were archived on 26 November 2026.** [The Definition of Done](https://github.com/rolldabones/definition-of-done), the [AI Impact Assessment Tool](https://github.com/rolldabones/AI-Impact-Assessment-Tool), the [AI GRC Copilot](https://github.com/rolldabones/AI-GRC-Copilot), the [GRC method](https://github.com/rolldabones/grc) and the [AI GRC Master List of Questions](https://github.com/rolldabones/AI-GRC-Master-List-of-Questions) are dated editions from that day and receive no corrections, legal ones included. The first three carry a prototype: an instrument whose last test did not meet the account's acceptance rule. Use each as a dated reference, check its statements of law against a current primary source, and read its output yourself; [DISPOSITION.md](https://github.com/rolldabones/rolldabones/blob/main/DISPOSITION.md) lists what is maintained.
 
 **For:** consultants and Client delivery teams running a 30-day initial engagement on one priority workflow for a named business owner. The canonical method is the [README](https://github.com/rolldabones/slow-ai-kitchen/blob/main/README.md); this workbook adds a delivery sequence, working records, measurement rules and a fictional teaching case.
+
+**Amendment, 2 January 2027 (KST), v1.5.4.** The note above uses the account's new name, Prototype, for an instrument whose last test was not accepted. No worksheet changes.
 
 **Amendment, 30 December 2026 (KST), v1.5.3.** W10 says what the authorization states about a person whose intervention the care due depends on, and W20 says what comes before review is reduced, as section 4.1 of DOCTRINE.md v1.4.0 does. No worksheet is added.
 

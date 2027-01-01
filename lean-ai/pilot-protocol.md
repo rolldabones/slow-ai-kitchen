@@ -1,8 +1,8 @@
 # Lean AI: Prospective Pilot Protocol
 
-**Slow AI Kitchen · companion to [Lean AI](../lean-ai.md) · v0.4.0 · 2026-12-30 (KST) · not yet run**
+**Slow AI Kitchen · companion to [Lean AI](../lean-ai.md) · v0.4.1 · 2027-01-02 (KST) · a protocol, with no result published here**
 
-This is a ready-to-complete extension of Kitchen W15 to W17, not a record of a pilot already run. No Client facts, thresholds, observations or approval have been filled in by inference. A field marked Unknown is a field the Client's named owner must complete.
+This is a ready-to-complete extension of Kitchen W15 to W17, not a record of a pilot. No Client facts, thresholds, observations or approval have been filled in by inference. A field marked Unknown is a field the Client's named owner must complete.
 
 **Amendment, 25 November 2026 (KST), v0.2.0.** Section 3a, the record of an owner's hours, is added, with the field `owner` among the case fields, adversarial case 11 and the owner's hours among the evidence of section 6. Nothing else changes. First issued at v0.1.0 on 15 November 2026 (KST).
 
@@ -15,6 +15,8 @@ This is a ready-to-complete extension of Kitchen W15 to W17, not a record of a p
 **Amendment, 28 December 2026 (KST), v0.3.3.** On the author's ruling of the same day, outcomes released under an authorization are a disposition and a row of the result set, and an accepted risk is the management body's, with its limit stated. The two last adversarial cases stand in the order their notes give. Nothing else changes.
 
 **Amendment, 30 December 2026 (KST), v0.4.0.** On the author's ruling of the same day, after section 4.1 of DOCTRINE.md v1.4.0: one case field, the material defects caught before acceptance, and what step 9 may and may not conclude about reducing review. Nothing else changes.
+
+**Amendment, 2 January 2027 (KST), v0.4.1.** The title line says that no result is published here, in place of whether the protocol has been run. Nothing else changes.
 
 ## 1. Charter before data collection
 

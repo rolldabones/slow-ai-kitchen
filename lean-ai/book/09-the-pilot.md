@@ -102,7 +102,7 @@ Pick the AI project in your firm that everyone is proudest of. Ask what result w
 
 | Claim | Kind | Rests on |
 |---|---|---|
-| The five propositions as now worded | Hypotheses, untested. The parts that are arithmetic are named in the text | The table above; the module, section 9 |
+| The five propositions as now worded | Work in progress: hypotheses, with no test of them published. The parts that are arithmetic are named in the text | The table above; the module, section 9 |
 | All five first wordings failed as tests | The record | The plan's log |
 | The published evidence cuts both ways, and most of it is about software | Others' findings. How they bear on the propositions is the author's reading | Chen and Stratton; He and others; Lång and others; Gommers and others |
 | About 235 audited outcomes a side to show no rise within five points | A design estimate: a base rate of five in a hundred, a one-sided test at 5 percent and power of 80 percent | The testing note of 7 December 2026 |
